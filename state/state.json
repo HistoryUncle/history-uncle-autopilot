@@ -146,7 +146,15 @@
     "commons:5900722",
     "commons:15610101",
     "unsplash:oD4zvae0IDA",
-    "aic:24684"
+    "aic:24684",
+    "commons:151733618",
+    "commons:46280980",
+    "commons:114811646",
+    "commons:97501163",
+    "commons:71344917",
+    "commons:106093647",
+    "aic:21165",
+    "commons:19197417"
   ],
   "repliedComments": [],
   "drafts": {
@@ -242,7 +250,14 @@
       "createdAt": "2026-11-27T06:40:55.078Z",
       "telegramMessageId": 222,
       "approvedAt": "2026-11-27T07:54:52.833Z"
+    },
+    "20261129-063711": {
+      "status": "pending",
+      "engine": "free-resources",
+      "title": "Free History Degree",
+      "createdAt": "2026-11-29T06:41:04.194Z",
+      "telegramMessageId": 243
     }
   },
-  "lastScheduledDraft": "2026-11-27"
+  "lastScheduledDraft": "2026-11-29"
 }

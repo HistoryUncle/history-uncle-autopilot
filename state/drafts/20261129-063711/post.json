@@ -1,0 +1,280 @@
+{
+  "title": "Free History Degree",
+  "title_lead": "Build your own",
+  "dek": "Seven free places to learn, from Yale to Gresham and beyond",
+  "visual_style": "painting",
+  "cover_art_query": "Laurentius de Voltolina lecture",
+  "art_fallbacks": [
+    "medieval university lecture painting",
+    "scholar reading old master",
+    "Renaissance scholars painting"
+  ],
+  "slides": [
+    {
+      "heading": "Greek History, Taught by Kagan",
+      "body": "*Introduction to Ancient Greek History* on Open Yale Courses is Donald Kagan, historian of the Peloponnesian War, teaching real Yale undergraduates. Full video, audio and transcripts. Thucydides finally gets a guide.",
+      "source": "Open Yale Courses, CLCV 205",
+      "art_query": "Leo von Klenze Acropolis",
+      "art_alternatives": [
+        "Parthenon Athens painting",
+        "ancient Athens landscape painting"
+      ],
+      "art": {
+        "file": "art/commons-46280980.jpg",
+        "key": "commons:46280980",
+        "kind": "photo",
+        "title": "Erechtheum Acropolis Athens evening moon",
+        "artist": "Jebulon",
+        "date": "2015-10",
+        "museum": "Wikimedia Commons",
+        "license": "CC0",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.45
+        ]
+      }
+    },
+    {
+      "heading": "The Not So Dark Ages",
+      "body": "Paul Freedman's *The Early Middle Ages, 284 to 1000*, also on Open Yale Courses, follows the western Roman world turning into kingdoms, monasteries and Charlemagne's empire. The best cure for the phrase Dark Ages.",
+      "source": "Open Yale Courses, HIST 210",
+      "art_query": "Durer Charlemagne portrait",
+      "art_alternatives": [
+        "Charlemagne emperor painting",
+        "medieval monastery painting"
+      ],
+      "art": {
+        "file": "art/commons-114811646.jpg",
+        "key": "commons:114811646",
+        "kind": "painting",
+        "title": "Emperor Charlemagne",
+        "artist": "Albrecht Dürer",
+        "date": "1511",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "A Nobel Laureate on Bubbles",
+      "body": "Robert Shiller, who shared the 2013 Nobel in economics, recorded *Financial Markets* for Open Yale Courses. Banking, insurance, stock markets and their history, explained by the author of *Irrational Exuberance*.",
+      "source": "Open Yale Courses, ECON 252",
+      "art_query": "Berckheyde Amsterdam Stock Exchange",
+      "art_alternatives": [
+        "Amsterdam Exchange courtyard painting",
+        "Dutch merchants exchange painting"
+      ],
+      "art": {
+        "file": "art/commons-97501163.jpg",
+        "key": "commons:97501163",
+        "kind": "painting",
+        "title": "The Stock Exchange in Amsterdam",
+        "artist": "Berckheyde, Job Andriaensz.",
+        "date": "1675",
+        "museum": "Wikimedia Commons",
+        "license": "PDM-owner",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "MIT's Reading Lists, Free",
+      "body": "MIT OpenCourseWare publishes material from thousands of real MIT courses, history included: syllabi, lecture notes and reading lists. The reading lists alone are gold. Copy one, and a professor has planned your semester.",
+      "source": "MIT OpenCourseWare",
+      "art_query": "Rembrandt scholar in study",
+      "art_alternatives": [
+        "scholar at desk old master",
+        "Dutch interior reading painting"
+      ],
+      "art": {
+        "file": "art/commons-71344917.jpg",
+        "key": "commons:71344917",
+        "kind": "photo",
+        "title": "Een geleerde in zijn studievertrek A scholar in his study",
+        "artist": "Rembrandt",
+        "date": "1634",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "A Tudor Merchant's Gift",
+      "body": "Sir Thomas Gresham, the Tudor merchant and royal financier, left money in his will for free public lectures in London. They began in 1597. Gresham College still gives them, now online and free to watch.",
+      "source": "Gresham College",
+      "art_query": "Antonis Mor Thomas Gresham",
+      "art_alternatives": [
+        "Sir Thomas Gresham portrait",
+        "Tudor merchant portrait"
+      ],
+      "art": {
+        "file": "art/commons-106093647.jpg",
+        "key": "commons:106093647",
+        "kind": "photo",
+        "title": "Portretten van Sir Thomas Gresham en Anne Fernely",
+        "artist": "Antonis Mor",
+        "date": "1560",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.4,
+          0.25
+        ]
+      }
+    },
+    {
+      "heading": "Three Experts, One Microphone",
+      "body": "From 1998 to 2025, Melvyn Bragg gathered three academics on BBC Radio 4's *In Our Time* to unpack a single subject. The show continues, and the archive runs past a thousand episodes. A seminar you can attend while washing up.",
+      "source": "BBC Radio 4",
+      "art_query": "Raphael School of Athens",
+      "art_alternatives": [
+        "philosophers in conversation painting",
+        "scholars debating old master"
+      ],
+      "art": {
+        "file": "art/aic-21165.jpg",
+        "key": "aic:21165",
+        "kind": "painting",
+        "title": "The Conversation",
+        "artist": "Marcellin Gilbert Desboutin",
+        "date": "1875–79",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Lectures With No Diploma",
+      "body": "The Collège de France, founded in 1530 under Francis I, has an odd rule: lectures are free, open to anyone, and lead to no degree. Many are filmed and online, in French. Learning for its own sake.",
+      "source": "Collège de France",
+      "art_query": "Jean Clouet Francis I",
+      "art_alternatives": [
+        "Francis I portrait painting",
+        "French Renaissance king portrait"
+      ],
+      "art": {
+        "file": "art/commons-19197417.jpg",
+        "key": "commons:19197417",
+        "kind": "photo",
+        "title": "Portrait of Guillaume Budé",
+        "artist": "Jean Clouet",
+        "date": "1536",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "In 1597, a dead Tudor merchant started paying for free lectures in London. They are still running.\n\nNone of these give you a certificate, and that is the point. Pick one series, watch a lecture a day, and keep a notebook. The Yale and Gresham lectures come with transcripts, so you can read along or skim back later.\n\nFurther reading: Donald Kagan, *The Peloponnesian War*; Robert J. Shiller, *Irrational Exuberance*\n\noyc.yale.edu\nocw.mit.edu\ngresham.ac.uk\nbbc.co.uk/sounds\ncollege-de-france.fr\n\nComment READ and I will send you the Substack link.",
+  "urls": [
+    "https://oyc.yale.edu",
+    "https://ocw.mit.edu",
+    "https://www.gresham.ac.uk",
+    "https://www.bbc.co.uk/sounds",
+    "https://www.college-de-france.fr"
+  ],
+  "risk_notes": [
+    "'Free History Degree' could be read as offering a credential. Reply that it means the material, not the diploma, as the caption says.",
+    "Gresham College: Gresham died in 1579 and the lectures began in 1597 under his will. Do not claim they ran without any break.",
+    "Collège de France founding: 1530 is the traditional date, when Francis I appointed the royal lecturers. The institution got its current name much later.",
+    "In Our Time: Melvyn Bragg presented it from 1998 until he stepped down in 2025, and Misha Glenny took over that autumn. Say 'past a thousand' episodes rather than giving an exact number. Guests are usually three academics, but not always professors and not always exactly three.",
+    "MIT OCW: OCW has thousands of courses, but how much history material each one includes varies. Some have only syllabi and reading lists, with no video or transcripts.",
+    "Transcripts: only claim them for Open Yale Courses and Gresham College. In Our Time and most Collège de France lectures do not have them."
+  ],
+  "engine": "free-resources",
+  "kicker": "Free to Read",
+  "coverArt": {
+    "file": "art/commons-151733618.jpg",
+    "key": "commons:151733618",
+    "kind": "photo",
+    "title": "Aristotle lectures to students",
+    "artist": "Laurentius de Voltolina",
+    "date": "1350-00",
+    "museum": "Wikimedia Commons",
+    "license": "PDM-owner",
+    "fit": "fill",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  "credits": "Images: Laurentius de Voltolina, Aristotle lectures to students (1350-00); Jebulon, Erechtheum Acropolis Athens evening moon (2015-10); Albrecht Dürer, Emperor Charlemagne (1511); Berckheyde, Job Andriaensz., The Stock Exchange in Amsterdam (1675); Rembrandt, Een geleerde in zijn studievertrek A scholar in his study (1634); Antonis Mor, Portretten van Sir Thomas Gresham en Anne Fernely (1560); Marcellin Gilbert Desboutin, The Conversation (1875–79); Jean Clouet, Portrait of Guillaume Budé (1536). Via Wikimedia Commons, Art Institute of Chicago.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "dek",
+        "problem": "\"Seven free places to learn\" is wrong on the count. The carousel covers five institutions: Open Yale Courses (three slides), MIT OCW, Gresham College, BBC Radio 4 and the Collège de France. There are seven resources, but only five places. Someone in the comments will count.",
+        "severity": "medium",
+        "fix": "\"Seven free ways to learn, from Yale to Gresham and beyond\""
+      },
+      {
+        "where": "slide 6",
+        "problem": "\"Melvyn Bragg gathered three academics\" presents the format as fixed. Guests were usually three academics, but not always exactly three, and not always academics. Your own risk notes flag this.",
+        "severity": "medium",
+        "fix": "\"From 1998 to 2025, Melvyn Bragg usually gathered three academics on BBC Radio 4's *In Our Time* to unpack one subject.\" To stay at 40 words, also cut \"The show continues, and the archive runs\" down to \"The show continues; the archive runs\"."
+      },
+      {
+        "where": "slide 2",
+        "problem": "\"The best cure for the phrase Dark Ages\" is a superlative with nothing behind it. It's minor, but it's the kind of line pedants pick at.",
+        "severity": "low",
+        "fix": "\"A good cure for the phrase Dark Ages.\""
+      },
+      {
+        "where": "slide 1",
+        "problem": "\"Thucydides finally gets a guide\" suggests nobody has guided readers through Thucydides before, when there are countless commentaries. It reads as a throwaway joke, but it can be misread.",
+        "severity": "low",
+        "fix": "\"Thucydides, with a master as your guide.\""
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [
+    {
+      "url": "https://oyc.yale.edu",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://ocw.mit.edu",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.gresham.ac.uk",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.college-de-france.fr",
+      "ok": true,
+      "status": 200
+    }
+  ],
+  "rev": 1
+}
