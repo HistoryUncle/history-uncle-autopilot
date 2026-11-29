@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053197,
+  "telegramOffset": 187053198,
   "history": [
     {
       "id": "20261120-075030",
@@ -41,6 +41,13 @@
       "title": "7 Rules of a Jesuit Classroom",
       "engine": "rules",
       "publishedAt": "2026-11-27T07:54:52.833Z",
+      "manual": true
+    },
+    {
+      "id": "20261129-063711",
+      "title": "Free History Degree",
+      "engine": "free-resources",
+      "publishedAt": "2026-11-29T06:51:44.349Z",
       "manual": true
     }
   ],
@@ -252,11 +259,12 @@
       "approvedAt": "2026-11-27T07:54:52.833Z"
     },
     "20261129-063711": {
-      "status": "pending",
+      "status": "ready",
       "engine": "free-resources",
       "title": "Free History Degree",
       "createdAt": "2026-11-29T06:41:04.194Z",
-      "telegramMessageId": 243
+      "telegramMessageId": 243,
+      "approvedAt": "2026-11-29T06:51:44.349Z"
     }
   },
   "lastScheduledDraft": "2026-11-29"
