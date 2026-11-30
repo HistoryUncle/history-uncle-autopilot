@@ -161,7 +161,16 @@
     "commons:71344917",
     "commons:106093647",
     "aic:21165",
-    "commons:19197417"
+    "commons:19197417",
+    "unsplash:6zHVcnswH7E",
+    "commons:5070990",
+    "commons:129561764",
+    "unsplash:aVQIpmaU3_g",
+    "aic:25806",
+    "aic:25740",
+    "commons:155048",
+    "aic:23972",
+    "commons:160935039"
   ],
   "repliedComments": [],
   "drafts": {
@@ -265,7 +274,14 @@
       "createdAt": "2026-11-29T06:41:04.194Z",
       "telegramMessageId": 243,
       "approvedAt": "2026-11-29T06:51:44.349Z"
+    },
+    "20261130-063748": {
+      "status": "pending",
+      "engine": "rules",
+      "title": "7 Rules of the Merchant of Prato",
+      "createdAt": "2026-11-30T06:41:25.314Z",
+      "telegramMessageId": 265
     }
   },
-  "lastScheduledDraft": "2026-11-29"
+  "lastScheduledDraft": "2026-11-30"
 }

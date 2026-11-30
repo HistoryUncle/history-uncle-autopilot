@@ -1,0 +1,273 @@
+{
+  "title": "7 Rules of the Merchant of Prato",
+  "dek": "150,000 letters show how a medieval orphan built a trading empire.",
+  "visual_style": "painting",
+  "cover_art_query": "Francesco di Marco Datini portrait",
+  "art_fallbacks": [
+    "medieval Italian merchant painting",
+    "Tuscan trecento painting",
+    "Ambrogio Lorenzetti Good Government"
+  ],
+  "slides": [
+    {
+      "heading": "Write Everything Down",
+      "body": "Francesco Datini kept about 150,000 letters and hundreds of account books. In 1870 they turned up in sacks under a staircase in his Prato house. Most medieval paperwork vanished. His survived because nobody tidied up.",
+      "source": "Origo 1957",
+      "art_query": "Palazzo Datini Prato",
+      "art_alternatives": [
+        "medieval merchant letters manuscript",
+        "medieval Italian archive documents"
+      ],
+      "art": {
+        "file": "art/commons-5070990.jpg",
+        "key": "commons:5070990",
+        "kind": "photo",
+        "title": "Palazzo datini, iscrizione",
+        "artist": "sailko",
+        "date": "2008-09",
+        "museum": "Wikimedia Commons",
+        "license": "CC BY 2.5",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Go Where the Money Is",
+      "body": "The Black Death killed both his parents in 1348. As a teenager he left for Avignon, then home of the popes and their free-spending cardinals. A papal court was one of the richest markets in Europe.",
+      "source": "Origo 1957",
+      "art_query": "Palais des Papes Avignon painting",
+      "art_alternatives": [
+        "Avignon Rhone view painting",
+        "papal court medieval painting"
+      ],
+      "art": {
+        "file": "art/commons-129561764.jpg",
+        "key": "commons:129561764",
+        "kind": "photo",
+        "title": "Portrait of Pope Urban V Grimoard (by Henri Serrur) – Palais des Papes d'Avignon",
+        "artist": "Henri Auguste César Serrur",
+        "date": "1850-00",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Put God and Profit First",
+      "body": "Datini's ledgers open with the words 'In the name of God and of profit.' It sounds cynical now. To a fourteenth-century merchant it was simply honest: pray for your soul, and balance your books.",
+      "source": "Origo 1957",
+      "art_query": "medieval Italian account book",
+      "art_alternatives": [
+        "Marinus van Reymerswaele money changer",
+        "Quentin Matsys moneylender and his wife"
+      ],
+      "art": {
+        "file": "art/unsplash-aVQIpmaU3_g.jpg",
+        "key": "unsplash:aVQIpmaU3_g",
+        "kind": "photo",
+        "title": "Open illuminated manuscript in red velvet box with rosary",
+        "artist": "Photo by tommao wang",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Never Bet the Whole House",
+      "body": "Datini did not run one giant firm. His branches in Pisa, Florence, Genoa, Barcelona, Valencia and Majorca were separate partnerships with local partners. If one failed, the others were legally walled off. Clever, and very modern.",
+      "source": "Melis 1962",
+      "art_query": "medieval Genoa harbour painting",
+      "art_alternatives": [
+        "Barcelona medieval port painting",
+        "Mediterranean merchant ships painting"
+      ],
+      "art": {
+        "file": "art/aic-25806.jpg",
+        "key": "aic:25806",
+        "kind": "painting",
+        "title": "View of Genoa",
+        "artist": "Jean Baptiste Camille Corot",
+        "date": "1834",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.45,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Know Prices Before Rivals Do",
+      "body": "Branch letters carried lists of current prices and exchange rates. Clerks also noted the day each letter arrived. Centuries later, the historian Federico Melis used those scribbles to measure how fast news crossed medieval Europe.",
+      "source": "Federico Melis",
+      "art_query": "medieval courier on horseback painting",
+      "art_alternatives": [
+        "Petrus Christus goldsmith in his shop",
+        "medieval merchant reading letter"
+      ],
+      "art": {
+        "file": "art/aic-25740.jpg",
+        "key": "aic:25740",
+        "kind": "painting",
+        "title": "Scenes from the Life of Saint John the Baptist",
+        "artist": "Bartolomeo di Giovanni",
+        "date": "1490/95",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.45
+        ]
+      }
+    },
+    {
+      "heading": "Carry Paper, Not Coin",
+      "body": "Hauling gold over mountain passes invited robbers. Datini's firms used bills of exchange instead: a written order to pay a sum in another city, in another currency. The archive holds a huge hoard of them.",
+      "source": "Melis; de Roover",
+      "art_query": "Marinus van Reymerswaele money changers",
+      "art_alternatives": [
+        "Quentin Matsys moneylender",
+        "medieval banker counting coins painting"
+      ],
+      "art": {
+        "file": "art/commons-155048.jpg",
+        "key": "commons:155048",
+        "kind": "painting",
+        "title": "The Moneylender and his Wife",
+        "artist": "Quinten Massijs",
+        "date": "1514",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Sell Whatever Sells",
+      "body": "In Avignon he dealt in armour, wool cloth, spices, and even devotional paintings ordered from Florentine workshops. Specialists sank when their one market crashed. Datini kept a finger in many pies.",
+      "source": "Origo 1957",
+      "art_query": "trecento Madonna panel painting",
+      "art_alternatives": [
+        "Florentine gold ground altarpiece",
+        "medieval armour still life painting"
+      ],
+      "art": {
+        "file": "art/aic-23972.jpg",
+        "key": "aic:23972",
+        "kind": "painting",
+        "title": "Virgin and Child with the Young Saint John the Baptist",
+        "artist": "Antonio da Correggio",
+        "date": "c. 1515",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Settle Accounts With Heaven",
+      "body": "His friend, the notary Lapo Mazzei, kept writing to urge him to fret less about money and more about his soul. Datini died in 1410 and left his fortune to the poor of Prato. The charity still exists.",
+      "source": "Origo 1957",
+      "art_query": "Prato cathedral painting",
+      "art_alternatives": [
+        "Prato Tuscany old view",
+        "medieval charity giving alms painting"
+      ],
+      "art": {
+        "file": "art/commons-160935039.jpg",
+        "key": "commons:160935039",
+        "kind": "photo",
+        "title": "Prato Museo dell'Opera del Duomo Dipinto 5",
+        "artist": "Zairon",
+        "date": "2023-04",
+        "museum": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "In 1870, about 150,000 medieval business letters turned up in sacks under a staircase in Prato.\n\nThey belonged to Francesco Datini, who was rich, anxious and constantly fussing over details. Some of the best letters are to and from his wife Margherita, who ran the household while he was away. Late in life she learned to write so she could answer him herself.\n\nFurther reading: Iris Origo, *The Merchant of Prato*; Raymond de Roover, *The Rise and Decline of the Medici Bank*\n\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "The 150,000 letters figure is the one Origo and the Prato State Archive usually give. Keep it as 'about 150,000' and add that there are also several hundred account books.",
+    "The 1870 discovery in sacks under a staircase is Origo's account. If someone pushes back, say 'according to Iris Origo'.",
+    "'Clever, and very modern' about the separate branch partnerships: if a commenter objects to calling it modern, describe it as 'something like a holding company', which is how economic historians such as Melis and de Roover frame it.",
+    "Bills of exchange: don't say Datini invented them, because they're older. Say only that his archive preserves an unusually large number.",
+    "Margherita learning to write late in life comes from Origo. Many of her letters were dictated, so say 'eventually wrote some letters herself' if challenged.",
+    "The charity: Datini founded the Ceppo of Francesco di Marco for Prato's poor. It continues today as the Casa Pia dei Ceppi, so say 'the institution he founded survives' rather than claiming it still carries his name."
+  ],
+  "engine": "rules",
+  "kicker": "Principles",
+  "coverArt": {
+    "file": "art/unsplash-6zHVcnswH7E.jpg",
+    "key": "unsplash:6zHVcnswH7E",
+    "kind": "photo",
+    "title": "Portrait of a man with long hair wearing a cap",
+    "artist": "Photo by Art Institute of Chicago",
+    "date": "",
+    "museum": "Unsplash",
+    "fit": "fill",
+    "focus": [
+      0.4,
+      0.3
+    ]
+  },
+  "credits": "Images: sailko, Palazzo datini, iscrizione (2008-09) [CC BY 2.5]; Henri Auguste César Serrur, Portrait of Pope Urban V Grimoard (by Henri Serrur) – Palais des Papes d'Avignon (1850-00); Jean Baptiste Camille Corot, View of Genoa (1834); Bartolomeo di Giovanni, Scenes from the Life of Saint John the Baptist (1490/95); Quinten Massijs, The Moneylender and his Wife (1514); Antonio da Correggio, Virgin and Child with the Young Saint John the Baptist (c. 1515); Zairon, Prato Museo dell'Opera del Duomo Dipinto 5 (2023-04) [CC BY 4.0]. Via Wikimedia Commons, Art Institute of Chicago. Photos: Art Institute of Chicago, tommao wang on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 4",
+        "problem": "\"If one failed, the others were legally walled off. Clever, and very modern.\" This overclaims. Each branch was a separate partnership, which did contain some risk. But Datini was a partner in every one, and medieval partners carried unlimited personal liability, so a failure could still reach him. \"Very modern\" also treats a historians' analogy as fact.",
+        "severity": "medium",
+        "fix": "Change to: \"Each branch kept its own books and capital, so one failure did not automatically sink the rest. Historians compare it to a holding company.\""
+      },
+      {
+        "where": "caption",
+        "problem": "\"Late in life she learned to write so she could answer him herself.\" This is too strong. Many of Margherita's surviving letters were dictated to scribes, and she learned to write in middle age, not in old age.",
+        "severity": "medium",
+        "fix": "Change to: \"In her thirties she learned to write, and eventually wrote some of her letters to him herself.\""
+      },
+      {
+        "where": "slide 1",
+        "problem": "\"His survived because nobody tidied up.\" This is a glib explanation for why the archive survived. The papers stayed in the house, which passed with his estate to his charitable foundation, and that is a big part of why they survived.",
+        "severity": "low",
+        "fix": "Change to: \"His survived, forgotten in the house he left to his charity.\""
+      },
+      {
+        "where": "slide 7",
+        "problem": "\"Specialists sank when their one market crashed.\" This is a general claim with no source behind it.",
+        "severity": "low",
+        "fix": "Change to: \"Spreading across goods meant one bad market could not ruin him.\""
+      },
+      {
+        "where": "slide 5",
+        "problem": "The source line \"Federico Melis\" does not follow the Author Year format used on the other slides.",
+        "severity": "low",
+        "fix": "Change the source line to \"Melis 1962\"."
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}
