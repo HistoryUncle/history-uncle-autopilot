@@ -177,7 +177,16 @@
     "aic:25740",
     "commons:155048",
     "aic:23972",
-    "commons:160935039"
+    "commons:160935039",
+    "commons:183020",
+    "commons:60416555",
+    "unsplash:7W_H3fk_xwI",
+    "commons:60952543",
+    "aic:111736",
+    "commons:25371411",
+    "commons:159727276",
+    "commons:85081732",
+    "commons:6415375"
   ],
   "repliedComments": [],
   "drafts": {
@@ -289,7 +298,14 @@
       "createdAt": "2026-11-30T06:41:25.314Z",
       "telegramMessageId": 265,
       "approvedAt": "2026-11-30T10:14:57.131Z"
+    },
+    "20261202-063847": {
+      "status": "pending",
+      "engine": "reading-path",
+      "title": "The Fall of Rome",
+      "createdAt": "2026-12-02T06:42:44.957Z",
+      "telegramMessageId": 288
     }
   },
-  "lastScheduledDraft": "2026-11-30"
+  "lastScheduledDraft": "2026-12-02"
 }

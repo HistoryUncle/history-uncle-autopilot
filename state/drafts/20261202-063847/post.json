@@ -1,0 +1,260 @@
+{
+  "title_lead": "Where to start with",
+  "title": "The Fall of Rome",
+  "dek": "Eight books, from pots and plagues to Gibbon himself",
+  "visual_style": "painting",
+  "cover_art_query": "Thomas Cole Course of Empire Desolation",
+  "art_fallbacks": [
+    "Hubert Robert Roman ruins",
+    "Piranesi Rome ruins",
+    "Roman Forum ruins painting"
+  ],
+  "slides": [
+    {
+      "heading": "Start Here: Pots and Cows",
+      "body": "Bryan Ward-Perkins, *The Fall of Rome and the End of Civilization* (2005). Short, sharp and built on archaeology. After Rome, pottery got cruder, tiled roofs grew rare, even cattle got smaller. Comfort collapsed.",
+      "source": "Ward-Perkins 2005",
+      "art_query": "Roman amphora pottery",
+      "art_alternatives": [
+        "Roman terracotta vessels",
+        "Roman villa ruins painting"
+      ],
+      "art": {
+        "file": "art/commons-60416555.jpg",
+        "key": "commons:60416555",
+        "kind": "photo",
+        "title": "Amphora, inscribed",
+        "artist": "Unknown artist",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "CC0",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "The Page-Turner",
+      "body": "Peter Heather, *The Fall of the Roman Empire* (2005). Heather argues the Huns set off a chain reaction that pushed the Goths across the Danube in 376. The West was broken from outside.",
+      "source": "Heather 2005",
+      "art_query": "Danube river landscape painting",
+      "art_alternatives": [
+        "Roman frontier river painting",
+        "Danube valley romantic landscape"
+      ],
+      "art": {
+        "file": "art/unsplash-7W_H3fk_xwI.jpg",
+        "key": "unsplash:7W_H3fk_xwI",
+        "kind": "photo",
+        "title": "River landscape with cloudy sky and green trees",
+        "artist": "Photo by Luka Kampić",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "When Germs Make History",
+      "body": "Kyle Harper, *The Fate of Rome* (2017). Climate and disease as historical actors. Harper argues repeated pandemics and a cooling climate wore the empire down. Critics say he overstates it, which keeps it lively.",
+      "source": "Harper 2017",
+      "art_query": "Justinian mosaic Ravenna San Vitale",
+      "art_alternatives": [
+        "Emperor Justinian mosaic",
+        "San Vitale Ravenna interior"
+      ],
+      "art": {
+        "file": "art/commons-60952543.jpg",
+        "key": "commons:60952543",
+        "kind": "painting",
+        "title": "Emperor Justinian and Members of His Court",
+        "artist": "Unknown artist",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "CC0",
+        "fit": "fill",
+        "focus": [
+          0.4,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Not a Fall but a Change",
+      "body": "Peter Brown, *The World of Late Antiquity* (1971). Barely 200 pages, richly illustrated, and it helped create a whole field. Brown sees transformation, not collapse, from AD 150 to 750. Saints replace senators.",
+      "source": "Brown 1971",
+      "art_query": "Sant'Apollinare Nuovo mosaics",
+      "art_alternatives": [
+        "Ravenna procession of saints mosaic",
+        "early Christian mosaic Ravenna"
+      ],
+      "art": {
+        "file": "art/aic-111736.jpg",
+        "key": "aic:111736",
+        "kind": "painting",
+        "title": "Circassian Cavalry Awaiting their Commanding Officer at the Door of a Byzantine Monument; Memory of the Orient",
+        "artist": "Alberto Pasini",
+        "date": "1880",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Europe on Its Own Terms",
+      "body": "Chris Wickham, *The Inheritance of Rome* (2009). Europe from 400 to 1000. Wickham refuses to treat these centuries as a waiting room for later glory. Dense, generous and refreshingly full of peasants.",
+      "source": "Wickham 2009",
+      "art_query": "Durer Charlemagne portrait",
+      "art_alternatives": [
+        "Charlemagne painting",
+        "early medieval Europe painting"
+      ],
+      "art": {
+        "file": "art/commons-25371411.jpg",
+        "key": "commons:25371411",
+        "kind": "painting",
+        "title": "Evangeliarium - évangéliaire dit de Charlemagne ou de Godescalc - Jésus-Christ - BNF Galli",
+        "artist": "Godescalc",
+        "date": "781",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Argument Gets Serious",
+      "body": "Guy Halsall, *Barbarian Migrations and the Roman West* (2007). Halsall turns Heather around: Rome's own political crisis drew the barbarians in, rather than invaders smashing a healthy empire. Read the two side by side.",
+      "source": "Halsall 2007",
+      "art_query": "Mausoleum of Theodoric Ravenna",
+      "art_alternatives": [
+        "Theodoric mausoleum",
+        "Ravenna Gothic monument"
+      ],
+      "art": {
+        "file": "art/commons-159727276.jpg",
+        "key": "commons:159727276",
+        "kind": "painting",
+        "title": "Ravenna, Mausoleum of Theodoric - 12518281035",
+        "artist": "bradhostetler",
+        "date": "2014-02",
+        "museum": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Heavyweight",
+      "body": "A.H.M. Jones, *The Later Roman Empire* (1964). A vast survey of taxes, armies, bureaucrats and bishops from 284 to 602, built on the law codes. Decades later, specialists still mine it.",
+      "source": "Jones 1964",
+      "art_query": "Notitia Dignitatum manuscript",
+      "art_alternatives": [
+        "Roman law codex manuscript",
+        "late antique illuminated manuscript"
+      ],
+      "art": {
+        "file": "art/commons-85081732.jpg",
+        "key": "commons:85081732",
+        "kind": "photo",
+        "title": "Bodleian Library MS. Canon. Misc. 378, fol. 148v",
+        "artist": "Unknown author Unknown author",
+        "date": "1436",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Finish with the Original",
+      "body": "Edward Gibbon, *The History of the Decline and Fall of the Roman Empire* (1776 to 1788). Six volumes of polished irony. Gibbon famously summed it up as 'the triumph of barbarism and religion'. Dated on causes, still unbeatable as prose.",
+      "source": "Gibbon 1776",
+      "art_query": "Edward Gibbon portrait Reynolds",
+      "art_alternatives": [
+        "Edward Gibbon portrait",
+        "eighteenth century English historian portrait"
+      ],
+      "art": {
+        "file": "art/commons-6415375.jpg",
+        "key": "commons:6415375",
+        "kind": "painting",
+        "title": "Edward Gibbon",
+        "artist": "Henry Walton",
+        "date": "1773",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.4,
+          0.3
+        ]
+      }
+    }
+  ],
+  "caption": "Gibbon's first volume came out in 1776, the same year as The Wealth of Nations.\n\nThe fall of Rome is one of history's great arguments, and these books argue with each other. Heather and Halsall disagree about the barbarians. Ward-Perkins wrote partly against Brown's gentler view. Read them in pairs and you watch historians at work.\n\nFurther reading: Peter Heather, *The Fall of the Roman Empire*; Peter Brown, *The World of Late Antiquity*; Bryan Ward-Perkins, *The Fall of Rome and the End of Civilization*\n\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Ward-Perkins on smaller cattle: this is his reading of zooarchaeological evidence from Italy. Keep the wording as 'got smaller' and don't add numbers.",
+    "Harper's climate and plague thesis is disputed (e.g. Haldon et al. 2018). The slide already says critics think he overstates it, so keep 'Harper argues'.",
+    "Heather vs Halsall is a simplification. Both men allow for internal and external factors. If challenged, say 'emphasis' rather than full opposition.",
+    "Jones's Later Roman Empire was first published in several volumes. The slide doesn't give a volume count on purpose. Its full title includes the dates 284 to 602.",
+    "Gibbon's dates: volume 1 in 1776, volumes 2 and 3 in 1781, volumes 4 to 6 together in 1788. So the range is 1776 to 1788.",
+    "Gibbon quote: 'I have described the triumph of barbarism and religion' (chapter 71). The slide calls it a summing up of what he narrated, not his full theory of causes, which also takes in 'immoderate greatness', the army and decay inside the empire. If challenged, point to that framing.",
+    "Brown's World of Late Antiquity is subtitled AD 150 to 750. 'Helped create a whole field' is deliberately modest wording, not 'invented'."
+  ],
+  "engine": "reading-path",
+  "kicker": "A Reading Path",
+  "coverArt": {
+    "file": "art/commons-183020.jpg",
+    "key": "commons:183020",
+    "kind": "photo",
+    "title": "The Course of Empire . Desolation",
+    "artist": "Thomas Cole",
+    "date": "1836",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "fill",
+    "focus": [
+      0.28,
+      0.35
+    ]
+  },
+  "credits": "Images: Thomas Cole, The Course of Empire . Desolation (1836); Unknown artist, Amphora, inscribed; Unknown artist, Emperor Justinian and Members of His Court; Alberto Pasini, Circassian Cavalry Awaiting their Commanding Officer at the Door of a Byzantine Monument; Memory of the Orient (1880); Godescalc, Evangeliarium - évangéliaire dit de Charlemagne ou de Godescalc - Jésus-Christ - BNF Galli (781); bradhostetler, Ravenna, Mausoleum of Theodoric - 12518281035 (2014-02) [CC BY 2.0]; Unknown author Unknown author, Bodleian Library MS. Canon. Misc. 378, fol. 148v (1436); Henry Walton, Edward Gibbon (1773). Via Wikimedia Commons, Art Institute of Chicago. Photos: Luka Kampić on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "verdict": "publishable",
+    "issues": [
+      {
+        "where": "slide 7",
+        "problem": "'built on the law codes' makes Jones sound as if he used a single kind of source. He drew heavily on the Theodosian and Justinianic codes, but also on papyri, saints' lives, letters, inscriptions and the Notitia Dignitatum. A specialist commenter could pick at this.",
+        "severity": "low",
+        "fix": "Change to 'built on law codes, letters and papyri' or 'built on a mountain of sources'."
+      },
+      {
+        "where": "slide 8",
+        "problem": "'still unbeatable as prose' is a superlative and close to a hype word. It's a matter of taste, but it's the only unhedged superlative in the post.",
+        "severity": "low",
+        "fix": "Change to 'Dated on causes, still glorious as prose.' or 'still a joy to read.'"
+      }
+    ]
+  },
+  "links": [],
+  "rev": 1
+}
