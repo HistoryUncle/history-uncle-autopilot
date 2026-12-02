@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053199,
+  "telegramOffset": 187053200,
   "history": [
     {
       "id": "20261120-075030",
@@ -55,6 +55,13 @@
       "title": "7 Rules of the Merchant of Prato",
       "engine": "rules",
       "publishedAt": "2026-11-30T10:14:57.131Z",
+      "manual": true
+    },
+    {
+      "id": "20261202-063847",
+      "title": "The Fall of Rome",
+      "engine": "reading-path",
+      "publishedAt": "2026-12-02T06:45:31.170Z",
       "manual": true
     }
   ],
@@ -300,11 +307,12 @@
       "approvedAt": "2026-11-30T10:14:57.131Z"
     },
     "20261202-063847": {
-      "status": "pending",
+      "status": "ready",
       "engine": "reading-path",
       "title": "The Fall of Rome",
       "createdAt": "2026-12-02T06:42:44.957Z",
-      "telegramMessageId": 288
+      "telegramMessageId": 288,
+      "approvedAt": "2026-12-02T06:45:31.170Z"
     }
   },
   "lastScheduledDraft": "2026-12-02"
