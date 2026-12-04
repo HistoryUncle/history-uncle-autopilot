@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053200,
+  "telegramOffset": 187053201,
   "history": [
     {
       "id": "20261120-075030",
@@ -202,7 +202,16 @@
     "aic:80540",
     "commons:22554859",
     "commons:29697561",
-    "commons:62471222"
+    "commons:62471222",
+    "unsplash:livjwV1YJws",
+    "commons:26155936",
+    "commons:12396531",
+    "commons:97515429",
+    "commons:202957",
+    "commons:116243332",
+    "commons:77173453",
+    "commons:74901713",
+    "unsplash:WfLXLRlc_0c"
   ],
   "repliedComments": [],
   "drafts": {
@@ -324,11 +333,18 @@
       "approvedAt": "2026-12-02T06:45:31.170Z"
     },
     "20261204-063713": {
-      "status": "pending",
+      "status": "rejected",
       "engine": "lessons",
       "title": "What Genoa Knew About Debt",
       "createdAt": "2026-12-04T06:40:05.344Z",
       "telegramMessageId": 311
+    },
+    "20261204-070910": {
+      "status": "pending",
+      "engine": "free-resources",
+      "title": "7 Free Archives of Old Newspapers",
+      "createdAt": "2026-12-04T07:12:22.616Z",
+      "telegramMessageId": 323
     }
   },
   "lastScheduledDraft": "2026-12-04"

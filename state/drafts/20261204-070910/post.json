@@ -1,0 +1,310 @@
+{
+  "title": "7 Free Archives of Old Newspapers",
+  "title_lead": "Read the past daily:",
+  "dek": "Four centuries of headlines, adverts and gossip, all free online",
+  "visual_style": "painting",
+  "cover_art_query": "man reading newspaper painting",
+  "art_fallbacks": [
+    "reading the newspaper painting",
+    "19th century newspaper reader",
+    "Dutch interior man reading"
+  ],
+  "slides": [
+    {
+      "heading": "Chronicling America",
+      "body": "Run by the Library of Congress with the National Endowment for the Humanities, it holds millions of free American newspaper pages from the 1700s to 1963. Small-town papers included. Search a name, find a lost grandmother.",
+      "art_query": "American newsboy painting",
+      "art_alternatives": [
+        "19th century American town painting",
+        "Library of Congress Jefferson Building"
+      ],
+      "source": "Library of Congress",
+      "art": {
+        "file": "art/commons-26155936.jpg",
+        "key": "commons:26155936",
+        "kind": "photo",
+        "title": "Newsboy",
+        "artist": "Karl Witkowski",
+        "date": "1899",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Trove, Australia",
+      "body": "The National Library of Australia digitised its newspapers from the *Sydney Gazette* of 1803 onward. The odd part: volunteers have corrected hundreds of millions of lines of scanned text by hand. A nation proofreading its own past.",
+      "art_query": "Sydney Cove colonial painting",
+      "art_alternatives": [
+        "early Sydney harbour painting",
+        "Australian colonial landscape painting"
+      ],
+      "source": "National Library of Australia",
+      "art": {
+        "file": "art/commons-12396531.jpg",
+        "key": "commons:12396531",
+        "kind": "painting",
+        "title": "Sydney Harbour, early lighthouse for guide to shipping at Bradley's Head, Frederick Elliot",
+        "artist": "Frederick Elliott",
+        "date": "1890",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.6,
+          0.6
+        ]
+      }
+    },
+    {
+      "heading": "Papers Past, New Zealand",
+      "body": "The National Library of New Zealand offers newspapers from 1839 onward, plus magazines, letters and parliamentary papers. It also includes Māori-language newspapers, a rare window into how Māori communities reported their own news.",
+      "art_query": "Wellington harbour 19th century painting",
+      "art_alternatives": [
+        "New Zealand colonial painting",
+        "New Zealand landscape painting"
+      ],
+      "source": "National Library of New Zealand",
+      "art": {
+        "file": "art/commons-97515429.jpg",
+        "key": "commons:97515429",
+        "kind": "painting",
+        "title": "Landscape, New Zealand, Roland Hipkins, c.1935",
+        "artist": "Roland Hipkins",
+        "date": "1935",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.4,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Delpher, the Netherlands",
+      "body": "The KB, the Dutch national library, puts millions of pages online for free. Its newspapers reach back to 1618 and the *Courante uyt Italien, Duytslandt, &c.*, among the first newspapers printed in Dutch.",
+      "art_query": "Amsterdam Dam square 17th century",
+      "art_alternatives": [
+        "Dutch Golden Age man reading",
+        "Amsterdam canal painting"
+      ],
+      "source": "KB National Library",
+      "art": {
+        "file": "art/commons-202957.jpg",
+        "key": "commons:202957",
+        "kind": "photo",
+        "title": "Ansicht des \"Dam\" zu Amsterdam View of the Amsterdam Town Hall",
+        "artist": "Gerrit Adriaenszoon Berckheyde",
+        "date": "1638",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.45,
+          0.5
+        ]
+      }
+    },
+    {
+      "heading": "ANNO, Austria",
+      "body": "Austrian Newspapers Online, from the Austrian National Library, hosts the *Wiener Zeitung*, founded in 1703 as the *Wienerisches Diarium* and among the oldest newspapers in the world. Read Vienna announcing Mozart, Napoleon and the waltz.",
+      "art_query": "Vienna Stephansdom painting",
+      "art_alternatives": [
+        "Rudolf von Alt Vienna",
+        "Vienna coffee house painting"
+      ],
+      "source": "Austrian National Library",
+      "art": {
+        "file": "art/commons-116243332.jpg",
+        "key": "commons:116243332",
+        "kind": "painting",
+        "title": "Rudolf von Alt - The Interior of the Cathedral of Saint Stephen at Vienna, 1841",
+        "artist": "Rudolf von Alt",
+        "date": "1841",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Welsh Newspapers Online",
+      "body": "The National Library of Wales offers over a million free pages up to 1919, in both Welsh and English. Chapel quarrels, coal strikes and shipping notices, all searchable from your sofa.",
+      "art_query": "Welsh landscape painting 19th century",
+      "art_alternatives": [
+        "Wales coast painting",
+        "Welsh chapel painting"
+      ],
+      "source": "National Library of Wales",
+      "art": {
+        "file": "art/commons-77173453.jpg",
+        "key": "commons:77173453",
+        "kind": "photo",
+        "title": "Welsh Landscape with Cattle",
+        "artist": "Peter De Wint",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "CC0",
+        "fit": "fill",
+        "focus": [
+          0.45,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Gallica, France",
+      "body": "The Bibliothèque nationale de France puts thousands of French titles online, from *Le Petit Journal* to *Le Figaro*. Ideal for the Dreyfus Affair, the Belle Époque, or simply judging Parisian adverts.",
+      "art_query": "Daumier newspaper reader",
+      "art_alternatives": [
+        "Paris boulevard painting 19th century",
+        "French café reading newspaper painting"
+      ],
+      "source": "BnF Gallica",
+      "art": {
+        "file": "art/commons-74901713.jpg",
+        "key": "commons:74901713",
+        "kind": "painting",
+        "title": "Boulevard de la Madeleine in Paris",
+        "artist": "Frits Thaulow",
+        "date": "1896-1897",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "How to Search Like a Pro",
+      "body": "Scanned old type confuses machines, so the long s in older print can turn into an f. Try spelling variants, search exact dates, and always read the full page. The best finds sit beside your keyword.",
+      "art_query": "scholar reading by candlelight painting",
+      "art_alternatives": [
+        "man reading letter painting",
+        "old scholar study painting"
+      ],
+      "source": "Pettegree 2014",
+      "art": {
+        "file": "art/unsplash-WfLXLRlc_0c.jpg",
+        "key": "unsplash:WfLXLRlc_0c",
+        "kind": "photo",
+        "title": "Woman in dark dress reading on steps",
+        "artist": "Photo by Europeana",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.42,
+          0.45
+        ]
+      }
+    }
+  ],
+  "caption": "The first Dutch newspapers from 1618 are free online, and so is your great-grandmother's small-town paper.\nOld newspapers are the closest thing we have to time travel. You get the headlines, but you also get grain prices, ship arrivals, lost dogs and quack cures. That background clutter is often where the real history sits.\nFurther reading: Andrew Pettegree, *The Invention of News*; Mitchell Stephens, *A History of News*\nhttps://chroniclingamerica.loc.gov\nhttps://trove.nla.gov.au\nhttps://paperspast.natlib.govt.nz\nhttps://www.delpher.nl\nhttps://anno.onb.ac.at\nhttps://newspapers.library.wales\nhttps://gallica.bnf.fr\nComment READ and I will send you the Substack link.",
+  "urls": [
+    "https://chroniclingamerica.loc.gov",
+    "https://trove.nla.gov.au",
+    "https://paperspast.natlib.govt.nz",
+    "https://www.delpher.nl",
+    "https://anno.onb.ac.at",
+    "https://newspapers.library.wales",
+    "https://gallica.bnf.fr"
+  ],
+  "risk_notes": [
+    "Chronicling America's date range has been extended over time and the site is moving into loc.gov. Keep it as 'from the 1700s to 1963' and avoid quoting an exact page count.",
+    "Trove's volunteer corrections: the total number of corrected lines keeps growing. 'Hundreds of millions' matches recent reports, but 'vast numbers of lines' is the safe fallback.",
+    "Courante uyt Italien, Duytslandt, &c. (1618): call it 'among the first' Dutch newspapers. German weeklies such as the Strasbourg Relation came earlier, so do not call it the world's first newspaper.",
+    "Wiener Zeitung: say 'among the oldest'. It stopped appearing as a daily print paper in 2023, so do not call it the oldest paper still in print.",
+    "Gallica: the BnF also has a partly paid partner site, RetroNews. Make clear that Gallica itself is free.",
+    "Welsh Newspapers Online: 'over a million pages up to 1919' matches the National Library of Wales's description. If challenged, say 'roughly'."
+  ],
+  "engine": "free-resources",
+  "kicker": "Free to Read",
+  "coverArt": {
+    "file": "art/unsplash-livjwV1YJws.jpg",
+    "key": "unsplash:livjwV1YJws",
+    "kind": "photo",
+    "title": "The Artist's Father, Reading \"L'Événement\" 1866 Paul Cezanne Associated Names Paul Cezanne Artist, French, 1839 - 1906 https://www.nga.gov/artworks/52085-artists-father-reading-levenement",
+    "artist": "Photo by National Gallery of Art",
+    "date": "",
+    "museum": "Unsplash",
+    "fit": "fill",
+    "focus": [
+      0.45,
+      0.3
+    ]
+  },
+  "credits": "Images: Karl Witkowski, Newsboy (1899); Frederick Elliott, Sydney Harbour, early lighthouse for guide to shipping at Bradley's Head, Frederick Elliot (1890); Roland Hipkins, Landscape, New Zealand, Roland Hipkins, c.1935 (1935); Gerrit Adriaenszoon Berckheyde, Ansicht des \"Dam\" zu Amsterdam View of the Amsterdam Town Hall (1638); Rudolf von Alt, Rudolf von Alt - The Interior of the Cathedral of Saint Stephen at Vienna, 1841 (1841); Peter De Wint, Welsh Landscape with Cattle; Frits Thaulow, Boulevard de la Madeleine in Paris (1896-1897). Via Wikimedia Commons. Photos: National Gallery of Art, Europeana on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 3 (Papers Past)",
+        "problem": "\"a rare window into how Māori communities reported their own news\" overclaims. Many 19th-century Māori-language newspapers were produced by the colonial government or missionaries, not by Māori communities. Some were Māori-run, such as Te Hokioi and Te Pipiwharauroa, but not all. A historian of Aotearoa would point this out in the comments.",
+        "severity": "medium",
+        "fix": "Change to: \"It also includes Māori-language newspapers, some run by Māori themselves, others by government and missionaries, a rare window into nineteenth-century debates.\" Keep the body within 22 to 40 words."
+      },
+      {
+        "where": "slide 8 (How to Search Like a Pro)",
+        "problem": "The slide cites \"Pettegree 2014\", but Pettegree's The Invention of News is about early modern news culture. It does not give OCR or database search tips such as the long s being read as an f, so the citation doesn't support the slide's content.",
+        "severity": "low",
+        "fix": "Change the source to the archives' own search help pages, for example \"Trove and Chronicling America search help\". You could also drop the source line on this tips slide."
+      },
+      {
+        "where": "slide 7 (Gallica)",
+        "problem": "The post promises \"all free\", but this slide never says Gallica is free. Some of the BnF's newspaper material is also offered through RetroNews, which is partly paid. Readers who land on RetroNews may say the post is misleading.",
+        "severity": "low",
+        "fix": "Change to: \"The Bibliothèque nationale de France puts thousands of French titles online free on Gallica, from Le Petit Journal to Le Figaro.\""
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [
+    {
+      "url": "https://chroniclingamerica.loc.gov",
+      "ok": false,
+      "status": 403
+    },
+    {
+      "url": "https://trove.nla.gov.au",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://paperspast.natlib.govt.nz",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.delpher.nl",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://anno.onb.ac.at",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://newspapers.library.wales",
+      "ok": false,
+      "status": 403
+    },
+    {
+      "url": "https://gallica.bnf.fr",
+      "ok": false,
+      "status": 403
+    }
+  ],
+  "rev": 1
+}
