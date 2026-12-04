@@ -1,0 +1,265 @@
+{
+  "title": "What Genoa Knew About Debt",
+  "dek": "How a small republic financed an empire and kept getting paid",
+  "visual_style": "painting",
+  "cover_art_query": "Genoa harbour view painting",
+  "art_fallbacks": [
+    "Genoa painting",
+    "Van Dyck Genoese portrait",
+    "Renaissance bankers painting"
+  ],
+  "slides": [
+    {
+      "heading": "The Creditors Took the Keys",
+      "body": "In 1407 Genoa's public creditors merged their debt funds into one body, the Casa di San Giorgio. In return, they collected the republic's taxes themselves. The lenders didn't just wait to be repaid. They held the till.",
+      "source": "Felloni, San Giorgio archive",
+      "art_query": "Palazzo San Giorgio Genoa",
+      "art_alternatives": [
+        "Palazzo San Giorgio painting",
+        "Genoa old port painting"
+      ],
+      "art": {
+        "file": "art/commons-2429076.jpg",
+        "key": "commons:2429076",
+        "kind": "painting",
+        "title": "Allegoria dell' Abbondanza",
+        "artist": "Lodovico Pogliaghi",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "CC BY 2.5",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "A State Within a State",
+      "body": "Machiavelli was fascinated. In his *Florentine Histories* he described San Giorgio as a well-run republic living inside a badly run one. The Casa even governed Corsica and Genoa's Black Sea colonies for a time.",
+      "source": "Machiavelli, Florentine Histories",
+      "art_query": "Santi di Tito Machiavelli portrait",
+      "art_alternatives": [
+        "Niccolo Machiavelli portrait",
+        "Corsica coast painting"
+      ],
+      "art": {
+        "file": "art/commons-9578897.jpg",
+        "key": "commons:9578897",
+        "kind": "photo",
+        "title": "Portrait of Niccolò Machiavelli",
+        "artist": "Santi di Tito",
+        "date": "1550",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.2
+        ]
+      }
+    },
+    {
+      "heading": "Debt You Could Sell",
+      "body": "Shares in San Giorgio, called luoghi, could be bought, sold and inherited. Their prices rose and fell with confidence in Genoa. Economic historians treat them as one of Europe's early markets in public debt.",
+      "source": "Felloni; Fratianni",
+      "art_query": "Marinus van Reymerswaele money changers",
+      "art_alternatives": [
+        "Quentin Matsys moneylender wife",
+        "Renaissance money changer painting"
+      ],
+      "art": {
+        "file": "art/commons-77825942.jpg",
+        "key": "commons:77825942",
+        "kind": "painting",
+        "title": "The Moneychangers",
+        "artist": "Marinus van Reymerswaele",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "The Age of the Genoese",
+      "body": "Fernand Braudel gave the years 1557 to 1627 a name: the age of the Genoese. In *The Perspective of the World*, he shows a small circle of Genoese bankers quietly running the finances of the Spanish Empire.",
+      "source": "Braudel 1979",
+      "art_query": "Van Dyck Genoese nobleman portrait",
+      "art_alternatives": [
+        "Van Dyck Marchesa Brignole Sale",
+        "Genoese aristocrat portrait painting"
+      ],
+      "art": {
+        "file": "art/commons-83793402.jpg",
+        "key": "commons:83793402",
+        "kind": "photo",
+        "title": "Genoese Nobleman",
+        "artist": "Anthony van Dyck",
+        "date": "1640",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.2
+        ]
+      }
+    },
+    {
+      "heading": "Silver Into Soldiers",
+      "body": "Spain's American silver landed in Seville. Its armies were fighting in Flanders, far to the north. Genoese contracts called asientos closed the gap, paying out cash in the Low Countries in exchange for silver in Spain.",
+      "source": "Parker, The Army of Flanders",
+      "art_query": "View of Seville Sanchez Coello",
+      "art_alternatives": [
+        "Seville port sixteenth century painting",
+        "Guadalquivir Seville painting"
+      ],
+      "art": {
+        "file": "art/aic-80540.jpg",
+        "key": "aic:80540",
+        "kind": "painting",
+        "title": "Portrait of Don Juan of Austria",
+        "artist": "Alonso Sánchez Coello",
+        "date": "1559–60",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Settling Millions With Little Coin",
+      "body": "Several times a year, a few dozen bankers met at the exchange fairs, first at Besançon and later at Piacenza. They netted their bills of exchange against each other, so huge sums changed hands with hardly any coin. Braudel loved this.",
+      "source": "Braudel 1979",
+      "art_query": "Renaissance merchants counting house painting",
+      "art_alternatives": [
+        "Holbein Georg Gisze",
+        "merchant bill of exchange painting"
+      ],
+      "art": {
+        "file": "art/commons-22554859.jpg",
+        "key": "commons:22554859",
+        "kind": "painting",
+        "title": "Der Kaufmann Georg Gisze The Merchant Georg Gisze",
+        "artist": "Hans Holbein the Younger",
+        "date": "1532",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "Lending to a Serial Defaulter",
+      "body": "Philip II stopped payments to his bankers four times: 1557, 1560, 1575 and 1596. Mauricio Drelichman and Hans-Joachim Voth crunched the contracts. Their verdict: across his reign, lending to the king still paid well.",
+      "source": "Drelichman & Voth 2014",
+      "art_query": "Titian Philip II portrait",
+      "art_alternatives": [
+        "Sofonisba Anguissola Philip II",
+        "Philip II of Spain portrait"
+      ],
+      "art": {
+        "file": "art/commons-29697561.jpg",
+        "key": "commons:29697561",
+        "kind": "photo",
+        "title": "King Philip II of Spain",
+        "artist": "Titian",
+        "date": "1550",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "Contracts That Expected Bad News",
+      "body": "Many loans came with escape clauses, for instance if the silver fleet came in late. The bankers also lent in interlocking groups, so a king who stiffed one stiffed them all. Default, in other words, was priced in.",
+      "source": "Drelichman & Voth 2014",
+      "art_query": "Spanish galleons at sea painting",
+      "art_alternatives": [
+        "Hendrick Vroom ships painting",
+        "sixteenth century fleet painting"
+      ],
+      "art": {
+        "file": "art/commons-62471222.jpg",
+        "key": "commons:62471222",
+        "kind": "painting",
+        "title": "A Dutch Whaling Fleet",
+        "artist": "Jacob Feyt de Vries",
+        "date": "1640-1660",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "Philip II stopped paying his bankers four times. The Genoese still made money lending to him.\nGenoa was small, short on land and surrounded by stronger neighbours. So it turned money into its empire. When the Genoese bankers finally gave way to Amsterdam, the lessons stayed behind: spread the risk, plan for default and own the collection system.\nFurther reading: Mauricio Drelichman and Hans-Joachim Voth, *Lending to the Borrower from Hell*; Fernand Braudel, *The Perspective of the World*.\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Profitability of lending to Philip II is Drelichman and Voth's argument. Some historians dispute how they measure returns, so if challenged, reply 'they argue' or 'by their reconstruction'.",
+    "The 1557 to 1627 dates come from Braudel and are a historian's framing, not a precise period. Attribute them to him.",
+    "Calling luoghi 'early' tradable public debt: Venetian prestiti and other Italian city debts were older or came at the same time, so never write 'first'.",
+    "Bank operations of San Giorgio were suspended from 1444 and resumed in the sixteenth century. The slides talk about the Casa as a body of creditors, not a continuously running bank.",
+    "San Giorgio ran Corsica and the Black Sea colonies for limited periods, roughly from 1453. Keep the 'for a time' wording.",
+    "Machiavelli's comment on San Giorgio is paraphrased, not quoted."
+  ],
+  "engine": "lessons",
+  "kicker": "Lessons",
+  "coverArt": {
+    "file": "art/commons-110822346.jpg",
+    "key": "commons:110822346",
+    "kind": "photo",
+    "title": "Harbour view from Genoa.",
+    "artist": "Holger Lübbers",
+    "date": "1885",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "frame",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  "credits": "Images: Holger Lübbers, Harbour view from Genoa. (1885); Lodovico Pogliaghi, Allegoria dell' Abbondanza [CC BY 2.5]; Santi di Tito, Portrait of Niccolò Machiavelli (1550); Marinus van Reymerswaele, The Moneychangers; Anthony van Dyck, Genoese Nobleman (1640); Alonso Sánchez Coello, Portrait of Don Juan of Austria (1559–60); Hans Holbein the Younger, Der Kaufmann Georg Gisze The Merchant Georg Gisze (1532); Titian, King Philip II of Spain (1550); Jacob Feyt de Vries, A Dutch Whaling Fleet (1640-1660). Via Wikimedia Commons, Art Institute of Chicago.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "caption",
+        "problem": "\"The Genoese still made money lending to him\" states Drelichman and Voth's profitability finding as settled fact. Your own risk notes say other historians dispute how they measure returns, and the caption is the line people will quote back at you in the comments.",
+        "severity": "medium",
+        "fix": "Change to: \"By one major reconstruction, the Genoese still made money lending to him.\" Or: \"Two economic historians argue the Genoese still made money lending to him.\""
+      },
+      {
+        "where": "slide 8",
+        "problem": "\"Default, in other words, was priced in\" and \"a king who stiffed one stiffed them all\" present Drelichman and Voth's interpretation (contingency clauses and lender coalitions) as plain fact. The slide also no longer names them, even though it continues their argument from slide 7.",
+        "severity": "medium",
+        "fix": "Change the last sentence to: \"Default, they argue, was priced in.\""
+      },
+      {
+        "where": "slide 6",
+        "problem": "The body is 41 words, which is over the 40-word house limit. \"Braudel loved this\" is also a filler aside that tells readers nothing.",
+        "severity": "low",
+        "fix": "Cut \"Braudel loved this.\" The body becomes 38 words. Or replace it with something useful, for example \"Paper did the work.\" (42 words, so trim elsewhere)."
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}

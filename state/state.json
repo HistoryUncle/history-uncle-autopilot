@@ -193,7 +193,16 @@
     "commons:25371411",
     "commons:159727276",
     "commons:85081732",
-    "commons:6415375"
+    "commons:6415375",
+    "commons:110822346",
+    "commons:2429076",
+    "commons:9578897",
+    "commons:77825942",
+    "commons:83793402",
+    "aic:80540",
+    "commons:22554859",
+    "commons:29697561",
+    "commons:62471222"
   ],
   "repliedComments": [],
   "drafts": {
@@ -313,7 +322,14 @@
       "createdAt": "2026-12-02T06:42:44.957Z",
       "telegramMessageId": 288,
       "approvedAt": "2026-12-02T06:45:31.170Z"
+    },
+    "20261204-063713": {
+      "status": "pending",
+      "engine": "lessons",
+      "title": "What Genoa Knew About Debt",
+      "createdAt": "2026-12-04T06:40:05.344Z",
+      "telegramMessageId": 311
     }
   },
-  "lastScheduledDraft": "2026-12-02"
+  "lastScheduledDraft": "2026-12-04"
 }
