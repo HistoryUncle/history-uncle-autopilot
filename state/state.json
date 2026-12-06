@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053202,
+  "telegramOffset": 187053203,
   "history": [
     {
       "id": "20261120-075030",
@@ -69,6 +69,13 @@
       "title": "7 Free Archives of Old Newspapers",
       "engine": "free-resources",
       "publishedAt": "2026-12-04T07:54:42.527Z",
+      "manual": true
+    },
+    {
+      "id": "20261206-063706",
+      "title": "7 Old Ideas That Explain the Economy",
+      "engine": "concepts",
+      "publishedAt": "2026-12-06T06:41:55.315Z",
       "manual": true
     }
   ],
@@ -363,11 +370,12 @@
       "approvedAt": "2026-12-04T07:54:42.527Z"
     },
     "20261206-063706": {
-      "status": "pending",
+      "status": "ready",
       "engine": "concepts",
       "title": "7 Old Ideas That Explain the Economy",
       "createdAt": "2026-12-06T06:39:47.390Z",
-      "telegramMessageId": 345
+      "telegramMessageId": 345,
+      "approvedAt": "2026-12-06T06:41:55.315Z"
     }
   },
   "lastScheduledDraft": "2026-12-06"
