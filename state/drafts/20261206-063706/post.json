@@ -1,0 +1,251 @@
+{
+  "title": "7 Old Ideas That Explain the Economy",
+  "dek": "From Potosí silver to Weimar banknotes, patterns that keep returning",
+  "visual_style": "painting",
+  "cover_art_query": "Quentin Matsys Moneylender and his Wife",
+  "art_fallbacks": [
+    "Flemish money changers painting",
+    "Dutch merchant counting coins",
+    "old master banker portrait"
+  ],
+  "slides": [
+    {
+      "heading": "More Silver, Higher Prices",
+      "body": "After 1545, a mountain in Bolivia called Potosí poured silver into Spain. Prices climbed for a century, roughly quadrupling in Spain. When money gets plentiful, money gets cheap. Historians still argue how much population growth helped.",
+      "source": "Hamilton 1934",
+      "art_query": "Cerro Rico Potosi painting",
+      "art_alternatives": [
+        "Potosi silver mountain colonial painting",
+        "Spanish treasure fleet galleon"
+      ],
+      "art": {
+        "file": "art/aic-76571.jpg",
+        "key": "aic:76571",
+        "kind": "painting",
+        "title": "View of Cotopaxi",
+        "artist": "Frederic Edwin Church",
+        "date": "1857",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.3,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Bad Money Drives Out Good",
+      "body": "Henry VIII stripped silver from his coins to pay for wars. As the thin silver wore off, copper showed on his nose, and people called him Old Coppernose. Everyone spent the bad coins and hoarded the good.",
+      "source": "The Great Debasement, 1544 to 1551",
+      "art_query": "Holbein Henry VIII portrait",
+      "art_alternatives": [
+        "Henry VIII testoon coin",
+        "Tudor king portrait"
+      ],
+      "art": {
+        "file": "art/commons-13359000.jpg",
+        "key": "commons:13359000",
+        "kind": "painting",
+        "title": "Portrait of Henry VIII",
+        "artist": "Hans Holbein the Younger",
+        "date": "1537",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "You Cannot Order Prices Down",
+      "body": "In 301 AD Diocletian fixed maximum prices for over a thousand goods, from wheat to a barber's shave. Lactantius, a hostile Christian writer, claimed goods vanished from markets. The edict was soon quietly ignored.",
+      "source": "Edict on Maximum Prices, 301",
+      "art_query": "Diocletian marble portrait head",
+      "art_alternatives": [
+        "Diocletian's Palace Split",
+        "Roman emperor marble bust"
+      ],
+      "art": {
+        "file": "art/commons-128290883.jpg",
+        "key": "commons:128290883",
+        "kind": "photo",
+        "title": "Head of Diocletian, Getty Museum",
+        "artist": "Getty Museum",
+        "date": "295",
+        "museum": "Wikimedia Commons",
+        "license": "CC0",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Trade Pays Even the Best",
+      "body": "David Ricardo imagined Portugal making both wine and cloth more cheaply than England. Trade still paid: each country should make what it is relatively best at. That one example, from 1817, still anchors arguments for free trade.",
+      "source": "Ricardo, *On the Principles of Political Economy and Taxation*",
+      "art_query": "Thomas Phillips David Ricardo portrait",
+      "art_alternatives": [
+        "Lisbon harbour ships painting",
+        "Portuguese port wine barrels painting"
+      ],
+      "art": {
+        "file": "art/commons-62545353.jpg",
+        "key": "commons:62545353",
+        "kind": "painting",
+        "title": "Ships, Galleys and Other Vessels off an Italian Port",
+        "artist": "Jacob Knijff",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.4,
+          0.5
+        ]
+      }
+    },
+    {
+      "heading": "The Malthusian Trap",
+      "body": "For most of history, a good harvest meant more babies, not richer people. After the Black Death killed perhaps a third of Europeans, survivors' wages rose. Malthus described the trap in 1798, just as industry began breaking it.",
+      "source": "Malthus 1798; Clark 2007",
+      "art_query": "John Linnell Thomas Malthus portrait",
+      "art_alternatives": [
+        "Bruegel harvesters",
+        "medieval peasants harvest painting"
+      ],
+      "art": {
+        "file": "art/commons-20104291.jpg",
+        "key": "commons:20104291",
+        "kind": "painting",
+        "title": "The Harvesters",
+        "artist": "Pieter Bruegel the Elder",
+        "date": "1565",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Printing Money Has Limits",
+      "body": "By November 1923, one US dollar bought 4.2 trillion German marks. Some workers were paid twice a day and ran to the shops before prices rose again. Trust in money, once gone, leaves fast.",
+      "source": "Fergusson, *When Money Dies*",
+      "art_query": "German inflation banknotes 1923",
+      "art_alternatives": [
+        "Reichsbank Berlin 1920s",
+        "Weimar Republic mark banknote"
+      ],
+      "art": {
+        "file": "art/commons-276442.jpg",
+        "key": "commons:276442",
+        "kind": "photo",
+        "title": "Notgeld der Stadt Bochum 1923 - 500 000 DM - Vorderseite",
+        "artist": "Unknown artist",
+        "date": "1923",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Panics Need a Lender",
+      "body": "When the London bank Overend, Gurney collapsed in 1866, the whole City wobbled. Walter Bagehot drew the lesson in *Lombard Street*: in a panic, lend freely, at a high rate, against good security. Central banks still do.",
+      "source": "Bagehot 1873",
+      "art_query": "Bank of England Threadneedle Street painting",
+      "art_alternatives": [
+        "Walter Bagehot portrait",
+        "Victorian London City bank painting"
+      ],
+      "art": {
+        "file": "art/aic-28086.jpg",
+        "key": "aic:28086",
+        "kind": "painting",
+        "title": "James McNeill Whistler",
+        "artist": "Walter Greaves",
+        "date": "1869",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    }
+  ],
+  "caption": "Henry VIII debased his coins so badly that copper showed through on his own nose.\n\nThat nickname, Old Coppernose, is a perfect lesson in what people do with bad money. Funny detail: Thomas Gresham never stated \"Gresham's law\". A Victorian economist, Henry Dunning Macleod, pinned his name on it in 1858. Nicole Oresme and Copernicus had noticed the pattern long before.\n\nFurther reading: Niall Ferguson, *The Ascent of Money*; Adam Fergusson, *When Money Dies*; Gregory Clark, *A Farewell to Alms*\n\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Price Revolution: the American-silver explanation is contested; many historians stress population growth and faster circulation. The slide already hedges with 'historians still argue'. The fourfold rise refers to Spain over the 16th century, following Hamilton.",
+    "Old Coppernose: a nickname widely reported for Henry VIII's debased testoons. If challenged, say 'was nicknamed' and point to the 1544 to 1551 Great Debasement.",
+    "Diocletian's edict: Lactantius is hostile and may exaggerate, which is why the slide flags his bias. The item count is usually given as over a thousand. Keep it as 'over a thousand' and don't give an exact number.",
+    "Black Death mortality: estimates run from about a third to half of Europe. 'Perhaps a third' is the cautious end.",
+    "Weimar workers paid twice a day: attested in accounts of 1923 (e.g. Fergusson). 'Some workers' keeps it defensible.",
+    "Bagehot's rule is paraphrased, not quoted. Some argue modern central banks lend at low rather than penalty rates. 'Still do' refers to lending freely in panics."
+  ],
+  "engine": "concepts",
+  "kicker": "Ideas",
+  "coverArt": {
+    "file": "art/commons-128741232.jpg",
+    "key": "commons:128741232",
+    "kind": "painting",
+    "title": "Metsys, Quentin - Le prêteur et sa femme, 1514, INV 1444 ; MR 821",
+    "artist": "Quinten Massijs",
+    "date": "",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "fill",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  "credits": "Images: Quinten Massijs, Metsys, Quentin - Le prêteur et sa femme, 1514, INV 1444 ; MR 821; Frederic Edwin Church, View of Cotopaxi (1857); Hans Holbein the Younger, Portrait of Henry VIII (1537); Getty Museum, Head of Diocletian, Getty Museum (295); Jacob Knijff, Ships, Galleys and Other Vessels off an Italian Port; Pieter Bruegel the Elder, The Harvesters (1565); Unknown artist, Notgeld der Stadt Bochum 1923 - 500 000 DM - Vorderseite (1923); Walter Greaves, James McNeill Whistler (1869). Via Wikimedia Commons, Art Institute of Chicago.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 7",
+        "problem": "\"Central banks still do.\" follows the full rule: lend freely, at a high rate, against good security. Many modern central banks lent at low rates in 2008 and 2020, not penalty rates. The risk note admits this, but a reader will take the slide as saying the whole rule is still followed.",
+        "severity": "medium",
+        "fix": "Change to: \"Central banks still lend freely in panics, though rarely at a high rate.\" (body stays within 22 to 40 words)"
+      },
+      {
+        "where": "slide 3",
+        "problem": "\"The edict was soon quietly ignored\" claims more than the sources show. Our main source is Lactantius, who says the law was dropped after bloodshed, not quietly. The sources don't support the word \"quietly\". Also, \"over a thousand goods\" includes wages and services, such as the barber's fee, as well as goods.",
+        "severity": "medium",
+        "fix": "Change to: \"Over a thousand goods and services, from wheat to a barber's shave\" and \"The edict seems to have been dropped within a few years.\""
+      },
+      {
+        "where": "slide 7",
+        "problem": "Calling Overend, Gurney \"the London bank\" is loose. It was a discount house (a bill broker), and a historian may point this out in the comments.",
+        "severity": "low",
+        "fix": "Change to: \"When the giant London discount house Overend, Gurney collapsed in 1866...\""
+      },
+      {
+        "where": "slide 2",
+        "problem": "\"Everyone spent the bad coins and hoarded the good\" is an absolute that goes beyond the evidence.",
+        "severity": "low",
+        "fix": "Change to: \"People spent the bad coins and hoarded the good.\""
+      },
+      {
+        "where": "caption",
+        "problem": "\"a perfect lesson\" is a mild hype word under house style.",
+        "severity": "low",
+        "fix": "Change to: \"is a neat lesson in what people do with bad money.\""
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}

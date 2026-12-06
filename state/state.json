@@ -218,7 +218,15 @@
     "commons:116243332",
     "commons:77173453",
     "commons:74901713",
-    "unsplash:WfLXLRlc_0c"
+    "unsplash:WfLXLRlc_0c",
+    "commons:128741232",
+    "aic:76571",
+    "commons:13359000",
+    "commons:128290883",
+    "commons:62545353",
+    "commons:20104291",
+    "commons:276442",
+    "aic:28086"
   ],
   "repliedComments": [],
   "drafts": {
@@ -353,7 +361,14 @@
       "createdAt": "2026-12-04T07:12:22.616Z",
       "telegramMessageId": 323,
       "approvedAt": "2026-12-04T07:54:42.527Z"
+    },
+    "20261206-063706": {
+      "status": "pending",
+      "engine": "concepts",
+      "title": "7 Old Ideas That Explain the Economy",
+      "createdAt": "2026-12-06T06:39:47.390Z",
+      "telegramMessageId": 345
     }
   },
-  "lastScheduledDraft": "2026-12-04"
+  "lastScheduledDraft": "2026-12-06"
 }
