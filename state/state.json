@@ -233,7 +233,16 @@
     "commons:62545353",
     "commons:20104291",
     "commons:276442",
-    "aic:28086"
+    "aic:28086",
+    "commons:983375",
+    "commons:29856397",
+    "commons:68210",
+    "commons:9107376",
+    "commons:154184",
+    "commons:1292995",
+    "commons:153058",
+    "commons:15395045",
+    "aic:16568"
   ],
   "repliedComments": [],
   "drafts": {
@@ -376,7 +385,14 @@
       "createdAt": "2026-12-06T06:39:47.390Z",
       "telegramMessageId": 345,
       "approvedAt": "2026-12-06T06:41:55.315Z"
+    },
+    "20261207-063723": {
+      "status": "pending",
+      "engine": "reading-path",
+      "title": "Where to Start with the Industrial Revolution",
+      "createdAt": "2026-12-07T06:40:18.929Z",
+      "telegramMessageId": 367
     }
   },
-  "lastScheduledDraft": "2026-12-06"
+  "lastScheduledDraft": "2026-12-07"
 }

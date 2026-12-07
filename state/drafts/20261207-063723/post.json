@@ -1,0 +1,288 @@
+{
+  "title": "Where to Start with the Industrial Revolution",
+  "dek": "Eight books, from pocket guide to the great debates",
+  "visual_style": "painting",
+  "cover_art_query": "Turner Rain Steam and Speed",
+  "art_fallbacks": [
+    "Joseph Wright of Derby industrial painting",
+    "eighteenth century English industry painting",
+    "Turner steam painting"
+  ],
+  "slides": [
+    {
+      "heading": "Begin in Your Pocket",
+      "body": "Robert C. Allen's *The Industrial Revolution: A Very Short Introduction* (2017) covers the whole story in about 150 pages. It asks one clean question: why Britain, and why then? Every other book on this list argues with that question.",
+      "source": "Allen 2017",
+      "art_query": "Wright of Derby An Iron Forge",
+      "art_alternatives": [
+        "Joseph Wright of Derby forge",
+        "eighteenth century iron forge painting"
+      ],
+      "art": {
+        "file": "art/commons-29856397.jpg",
+        "key": "commons:29856397",
+        "kind": "painting",
+        "title": "An Iron Forge",
+        "artist": "Joseph Wright of Derby",
+        "date": "1772",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Factories Need an Empire",
+      "body": "Eric Hobsbawm's *Industry and Empire* (1968) follows British industry from its rise to its slow loss of the lead. His point: cotton mills ran on overseas markets and colonial raw materials. You can't tell the story of one without the other.",
+      "source": "Hobsbawm 1968",
+      "art_query": "Turner The Fighting Temeraire",
+      "art_alternatives": [
+        "Turner steam tug painting",
+        "British ship harbour painting 19th century"
+      ],
+      "art": {
+        "file": "art/commons-68210.jpg",
+        "key": "commons:68210",
+        "kind": "painting",
+        "title": "The Fighting Temeraire tugged to her last berth to be broken up, 1838",
+        "artist": "J. M. W. Turner",
+        "date": "1839",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.3,
+          0.5
+        ]
+      }
+    },
+    {
+      "heading": "The People Who Lived It",
+      "body": "E. P. Thompson's *The Making of the English Working Class* (1963) is long, angry and brilliant. He set out to rescue weavers and Luddites from what he called \"the enormous condescension of posterity.\" Few history books have a better mission statement.",
+      "source": "Thompson 1963",
+      "art_query": "handloom weaver painting",
+      "art_alternatives": [
+        "Van Gogh weaver at loom",
+        "weaver at loom 19th century painting"
+      ],
+      "art": {
+        "file": "art/commons-9107376.jpg",
+        "key": "commons:9107376",
+        "kind": "painting",
+        "title": "Weaver at the loom (from front)",
+        "artist": "Vincent van Gogh",
+        "date": "1884",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.42,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Expensive Workers, Cheap Coal",
+      "body": "Robert C. Allen's *The British Industrial Revolution in Global Perspective* (2009) makes the boldest economic case. British wages were high and coal was cheap, so machines that swapped labour for fuel paid off there first. Elsewhere, they mostly didn't.",
+      "source": "Allen 2009",
+      "art_query": "Loutherbourg Coalbrookdale by Night",
+      "art_alternatives": [
+        "Coalbrookdale painting",
+        "ironworks at night painting"
+      ],
+      "art": {
+        "file": "art/commons-154184.jpg",
+        "key": "commons:154184",
+        "kind": "photo",
+        "title": "Coalbrookdale by Night",
+        "artist": "Philip James de Loutherbourg",
+        "date": "1801",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Ideas Built the Machines",
+      "body": "Joel Mokyr's *The Enlightened Economy* (2009) is the strongest reply to Allen. Mokyr says culture mattered more than prices. He calls it an \"Industrial Enlightenment\": tinkerers and scientists shared useful knowledge, and they believed progress was possible.",
+      "source": "Mokyr 2009",
+      "art_query": "Wright of Derby Philosopher Lecturing on the Orrery",
+      "art_alternatives": [
+        "Joseph Wright of Derby orrery",
+        "Wright of Derby air pump experiment"
+      ],
+      "art": {
+        "file": "art/commons-1292995.jpg",
+        "key": "commons:1292995",
+        "kind": "photo",
+        "title": "Untitled, known as A Philosopher Giving that Lecture on the Orrery, in which a Lamp is put",
+        "artist": "Joseph Wright of Derby",
+        "date": "1766",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "heading": "Why Not China",
+      "body": "Kenneth Pomeranz's *The Great Divergence* (2000) argues that the Yangtze delta looked a lot like England until about 1800. What tipped things? Coal close to hand, plus land and resources from the Americas. Historians still argue over his numbers.",
+      "source": "Pomeranz 2000",
+      "art_query": "Qing dynasty river scroll painting",
+      "art_alternatives": [
+        "Chinese silk production painting",
+        "Yangtze river landscape Chinese painting"
+      ],
+      "art": {
+        "file": "art/commons-153058.jpg",
+        "key": "commons:153058",
+        "kind": "painting",
+        "title": "Court Ladies Preparing Newly Woven Silk",
+        "artist": "Emperor Huizong of Song / After Zhang Xuan",
+        "date": "1100",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Households Changed First",
+      "body": "Jan de Vries's *The Industrious Revolution* (2008) moves the story back in time, and indoors. From the later 1600s, families in northwest Europe worked longer hours to buy more goods: tea, sugar, cloth, clocks. Demand was there before the factories.",
+      "source": "de Vries 2008",
+      "art_query": "Pieter de Hooch Dutch interior",
+      "art_alternatives": [
+        "Dutch Golden Age household painting",
+        "Vermeer domestic interior"
+      ],
+      "art": {
+        "file": "art/commons-15395045.jpg",
+        "key": "commons:15395045",
+        "kind": "photo",
+        "title": "Leisure Time in an Elegant Setting",
+        "artist": "Pieter de Hooch",
+        "date": "1663",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Escaping the Sunlight Limit",
+      "body": "E. A. Wrigley's *Energy and the English Industrial Revolution* (2010) zooms out to the widest view. Before coal, nearly all energy came from plants growing on limited land. Coal was buried sunlight, and it broke that ceiling for good.",
+      "source": "Wrigley 2010",
+      "art_query": "Turner Keelmen Heaving in Coals by Moonlight",
+      "art_alternatives": [
+        "Turner Keelmen painting",
+        "coal ships river night painting"
+      ],
+      "art": {
+        "file": "art/aic-16568.jpg",
+        "key": "aic:16568",
+        "kind": "painting",
+        "title": "Water Lilies",
+        "artist": "Claude Monet",
+        "date": "1906",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "The Industrial Revolution still has no agreed cause. Coal, wages, ideas and empire all have their champions.\nThat's why reading path beats a single textbook here. Read Allen and Mokyr back to back and you are watching a live argument between two top economic historians. Then add Pomeranz, and suddenly Britain looks less inevitable.\nFurther reading: Robert C. Allen, *The British Industrial Revolution in Global Perspective*; Joel Mokyr, *The Enlightened Economy*; Kenneth Pomeranz, *The Great Divergence*\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Pomeranz's comparison of the Yangtze delta and England has been disputed, e.g. by Broadberry and others using wage and GDP data; the slide already says historians still argue over his numbers.",
+    "Allen's high-wage thesis is contested (Humphries, Kelly, Mokyr and Ó Gráda question how high British wages really were). If challenged, describe it as 'Allen's argument' rather than settled fact.",
+    "Hobsbawm's emphasis on colonial markets is one interpretation. If pushed, say 'Hobsbawm argued' and point out that the share of growth owed to empire is still debated.",
+    "De Vries dates the industrious revolution roughly to 1650 to 1850. 'From the later 1600s' is a safe approximation.",
+    "The Thompson quote, 'the enormous condescension of posterity', comes from the preface to the 1963 book and is well attested."
+  ],
+  "engine": "reading-path",
+  "kicker": "A Reading Path",
+  "coverArt": {
+    "file": "art/commons-983375.jpg",
+    "key": "commons:983375",
+    "kind": "photo",
+    "title": "Rain, Steam and Speed – The Great Western Railway ; the painting depicts an early locomoti",
+    "artist": "J. M. W. Turner",
+    "date": "1844",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "frame",
+    "focus": [
+      0.68,
+      0.6
+    ]
+  },
+  "credits": "Images: J. M. W. Turner, Rain, Steam and Speed – The Great Western Railway ; the painting depicts an early locomoti (1844); Joseph Wright of Derby, An Iron Forge (1772); J. M. W. Turner, The Fighting Temeraire tugged to her last berth to be broken up, 1838 (1839); Vincent van Gogh, Weaver at the loom (from front) (1884); Philip James de Loutherbourg, Coalbrookdale by Night (1801); Joseph Wright of Derby, Untitled, known as A Philosopher Giving that Lecture on the Orrery, in which a Lamp is put (1766); Emperor Huizong of Song / After Zhang Xuan, Court Ladies Preparing Newly Woven Silk (1100); Pieter de Hooch, Leisure Time in an Elegant Setting (1663); Claude Monet, Water Lilies (1906). Via Wikimedia Commons, Art Institute of Chicago.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 2",
+        "problem": "Body is 41 words, over the 40-word limit. \"Colonial raw materials\" is also misleading: after 1783 most raw cotton came from the slave plantations of the independent United States, not from colonies. Hobsbawm stressed slave-grown cotton and colonial and overseas markets. \"You can't tell the story of one without the other\" turns his interpretation into settled fact, when the empire's share of British growth is still debated.",
+        "severity": "medium",
+        "fix": "\"Eric Hobsbawm's *Industry and Empire* (1968) follows British industry from its rise to its slow loss of the lead. He argued that cotton mills ran on overseas markets and slave-grown cotton, so industry and empire belong in one story.\" (37 words)"
+      },
+      {
+        "where": "slide 3",
+        "problem": "Body is 41 words, over the 40-word limit.",
+        "severity": "low",
+        "fix": "Cut one word: \"Few books have a better mission statement.\""
+      },
+      {
+        "where": "slide 4",
+        "problem": "\"makes the boldest economic case\" is an unsourced superlative. \"British wages were high and coal was cheap\" states Allen's high-wage thesis as fact, but Humphries, Kelly, Mokyr and Ó Gráda dispute how high British wages really were. Your own risk notes flag this.",
+        "severity": "medium",
+        "fix": "\"...(2009) makes a bold economic case. He argues British wages were high and coal was cheap, so machines that swapped labour for fuel paid off there first. Elsewhere, they mostly didn't.\""
+      },
+      {
+        "where": "slide 5",
+        "problem": "\"is the strongest reply to Allen\" is an unsourced superlative, and the timeline is misleading. *The Enlightened Economy* came out the same year as Allen's book, 2009, and was not written as a reply to it. Mokyr's case grows out of his earlier work, such as *The Gifts of Athena* (2002).",
+        "severity": "medium",
+        "fix": "\"Joel Mokyr's *The Enlightened Economy* (2009) is the main rival to Allen's view.\""
+      },
+      {
+        "where": "slide 1",
+        "problem": "\"Every other book on this list argues with that question\" overclaims. Thompson (1963) is about working-class experience, not why Britain industrialised first, and de Vries is about Europe-wide household demand. Several of these books also came out decades before Allen's 2017 introduction.",
+        "severity": "low",
+        "fix": "\"Most books on this list offer a different answer.\""
+      },
+      {
+        "where": "slide 7",
+        "problem": "The industrious revolution is de Vries's thesis, and it is debated, but the slide states it as plain fact.",
+        "severity": "low",
+        "fix": "\"From the later 1600s, he argues, families in northwest Europe worked longer hours to buy more goods...\" (keep the slide at 40 words or fewer, e.g. by dropping \"and indoors\")"
+      },
+      {
+        "where": "caption",
+        "problem": "Grammar slip: \"That's why reading path beats a single textbook here\" is missing an article.",
+        "severity": "low",
+        "fix": "\"That's why a reading path beats a single textbook here.\""
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}
