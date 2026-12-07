@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053203,
+  "telegramOffset": 187053204,
   "history": [
     {
       "id": "20261120-075030",
@@ -76,6 +76,13 @@
       "title": "7 Old Ideas That Explain the Economy",
       "engine": "concepts",
       "publishedAt": "2026-12-06T06:41:55.315Z",
+      "manual": true
+    },
+    {
+      "id": "20261207-063723",
+      "title": "Where to Start with the Industrial Revolution",
+      "engine": "reading-path",
+      "publishedAt": "2026-12-07T15:19:12.396Z",
       "manual": true
     }
   ],
@@ -387,11 +394,12 @@
       "approvedAt": "2026-12-06T06:41:55.315Z"
     },
     "20261207-063723": {
-      "status": "pending",
+      "status": "ready",
       "engine": "reading-path",
       "title": "Where to Start with the Industrial Revolution",
       "createdAt": "2026-12-07T06:40:18.929Z",
-      "telegramMessageId": 367
+      "telegramMessageId": 367,
+      "approvedAt": "2026-12-07T15:19:12.396Z"
     }
   },
   "lastScheduledDraft": "2026-12-07"
