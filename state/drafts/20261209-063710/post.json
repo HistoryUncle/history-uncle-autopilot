@@ -1,0 +1,240 @@
+{
+  "title": "7 Battlefield Ideas That Explain the World",
+  "dek": "Old lessons from war that still run budgets, offices and nations",
+  "visual_style": "painting",
+  "cover_art_query": "Uccello Battle of San Romano",
+  "art_fallbacks": [
+    "classical military history painting",
+    "antique map fortifications",
+    "historic naval painting calm sea"
+  ],
+  "slides": [
+    {
+      "heading": "The Victory That Ruins You",
+      "body": "Pyrrhus of Epirus beat Rome twice, in 280 and 279 BC. Plutarch says he grumbled that one more such win would finish him. Rome could replace its legions. He could not replace his veterans.",
+      "source": "Plutarch, *Life of Pyrrhus*",
+      "art_query": "Pyrrhus of Epirus bust",
+      "art_alternatives": [
+        "Pyrrhus king marble bust Naples",
+        "Hellenistic king marble portrait"
+      ],
+      "art": {
+        "file": "art/commons-16918828.jpg",
+        "key": "commons:16918828",
+        "kind": "photo",
+        "title": "Pyrrhus MAN Napoli Inv6150 n03",
+        "artist": "Marie-Lan Nguyen",
+        "date": "2011",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.4,
+          0.33
+        ]
+      }
+    },
+    {
+      "heading": "The Man Called Delayer",
+      "body": "After Hannibal crushed a Roman army in 217 BC, Fabius Maximus shadowed him but refused a pitched battle. Romans mocked him as Cunctator, the Delayer. Once his term ended, they risked battle at Cannae. The insult became an honour.",
+      "source": "Livy, *History of Rome*",
+      "art_query": "Fabius Maximus statue",
+      "art_alternatives": [
+        "Quintus Fabius Maximus Cunctator",
+        "Roman general marble statue"
+      ],
+      "art": {
+        "file": "art/commons-79993918.jpg",
+        "key": "commons:79993918",
+        "kind": "painting",
+        "title": "Quintus Fabius Maximus Before the Senate of Carthage",
+        "artist": "Giovanni Battista Tiepolo",
+        "date": "1725",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Why Nothing Goes to Plan",
+      "body": "Clausewitz called it friction: in war everything is simple, yet the simplest thing is difficult. Rain, a lost order, a lame horse. Small troubles pile up. Every late building project is quietly proving him right.",
+      "source": "Clausewitz, *On War*, 1832",
+      "art_query": "Carl von Clausewitz portrait",
+      "art_alternatives": [
+        "Clausewitz Prussian officer portrait",
+        "Prussian officer portrait 1820s"
+      ],
+      "art": {
+        "file": "art/commons-159756001.jpg",
+        "key": "commons:159756001",
+        "kind": "photo",
+        "title": "Carl von Clausewitz (1780–1831)",
+        "artist": "Wilhelm Wach",
+        "date": "1850-00",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "Armies Run on Bread",
+      "body": "Napoleon took well over 400,000 men into Russia in 1812. Huge numbers were lost to heat, typhus, hunger and desertion in summer, long before the snow. Martin van Creveld made the case that supply quietly shapes what armies can do.",
+      "source": "van Creveld, *Supplying War*, 1977",
+      "art_query": "Napoleon 1812 Russia painting",
+      "art_alternatives": [
+        "Napoleon army Niemen crossing",
+        "Napoleonic army baggage wagons painting"
+      ],
+      "art": {
+        "file": "art/commons-74410301.jpg",
+        "key": "commons:74410301",
+        "kind": "photo",
+        "title": "Museum 4A7A3219 Vereshchagin (36480902906)",
+        "artist": "Ninara from Helsinki, Finland",
+        "date": "2017-07",
+        "museum": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Cannons Built the Tax Office",
+      "body": "Gunpowder brought star-shaped fortresses, longer sieges and much bigger armies. Somebody had to pay. Historians like Michael Roberts and Geoffrey Parker argue this pushed states to build tax systems and public debt. The timing is still debated.",
+      "source": "Parker, *The Military Revolution*, 1988",
+      "art_query": "Palmanova star fortress map",
+      "art_alternatives": [
+        "star fort engraving bird's eye view",
+        "Naarden fortress old map"
+      ],
+      "art": {
+        "file": "art/aic-8097.jpg",
+        "key": "aic:8097",
+        "kind": "painting",
+        "title": "Landscape with Rock and Fortress",
+        "artist": "Domenico Gargiuli (Micco Spadaro)",
+        "date": "c. 1645",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Whoever Rules the Sea",
+      "body": "In 1890 an American naval officer, Alfred Thayer Mahan, argued that great powers rise on navies and trade. Theodore Roosevelt praised it. Wilhelm II read it eagerly. Navalists everywhere quoted him as battleship budgets grew on both sides of the Atlantic.",
+      "source": "Mahan, *The Influence of Sea Power upon History*, 1890",
+      "art_query": "Alfred Thayer Mahan portrait",
+      "art_alternatives": [
+        "Mahan naval officer photograph",
+        "Great White Fleet painting"
+      ],
+      "art": {
+        "file": "art/commons-319599.jpg",
+        "key": "commons:319599",
+        "kind": "photo",
+        "title": "Alfred-Thayer-Mahan",
+        "artist": "J. E. Purdy, Boston, Massachusetts",
+        "date": "1904",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Every Shield Looks Like a Sword",
+      "body": "In 1950 John Herz named the security dilemma: your safety frightens your neighbour. Germany built a fleet for leverage. Britain saw a threat, outbuilt it after HMS Dreadnought in 1906, and settled old quarrels with France (1904) and Russia (1907).",
+      "source": "Herz, *World Politics*, 1950",
+      "art_query": "HMS Dreadnought 1906 painting",
+      "art_alternatives": [
+        "Edwardian battleship painting",
+        "Royal Navy fleet review painting"
+      ],
+      "art": {
+        "file": "art/commons-24259900.jpg",
+        "key": "commons:24259900",
+        "kind": "photo",
+        "title": "British Battleships of the First World War; HMS Dreadnought Q38705",
+        "artist": "Symonds &amp; Co",
+        "date": "1907",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.45
+        ]
+      }
+    }
+  ],
+  "caption": "Pyrrhus beat Rome twice, was checked at Beneventum in 275 BC and sailed home with nothing to show for it.\nHis name has been a warning ever since. Some of these ideas came from people who saw war up close. Clausewitz served against Napoleon and never finished his book. His widow, Marie, published it after he died.\nFurther reading: Carl von Clausewitz, *On War*; Geoffrey Parker, *The Military Revolution*; Martin van Creveld, *Supplying War*.\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Napoleon 1812 numbers: estimates for the invasion force vary (roughly 450,000 to 600,000 including all contingents). Keep to 'well over 400,000' and 'huge numbers' rather than an exact figure for summer losses. Van Creveld also stresses how much Napoleon prepared his supply, so do not frame 1812 as simple negligence.",
+    "Pyrrhus quote: it comes from Plutarch, written centuries later, so call it a report ('Plutarch says'), not a verified quotation. Beneventum (275 BC) is variously described as a Roman victory or a draw; 'checked' covers both readings.",
+    "Military revolution: Roberts's thesis and Parker's version are actively contested (Jeremy Black and others question the timing and the causation). The slide already says the timing is debated. Add that in replies if challenged.",
+    "Security dilemma: Herz coined the term in 1950, and Butterfield described the idea around the same time. Credit both if someone pushes. Dreadnought also owed much to Fisher's technical push and lessons of the Russo-Japanese War; the 1907 Russian deal was mainly about Asian colonial disputes.",
+    "Mahan: present him as an influence and a source of arguments, not the cause of naval spending. Industrial, political and imperial drivers mattered at least as much, and Tirpitz's programme had its own logic.",
+    "Fabius: Cannae came after his six-month dictatorship ended. He was not in command there, and his men did skirmish with Hannibal while shadowing him."
+  ],
+  "engine": "concepts",
+  "kicker": "Ideas",
+  "coverArt": {
+    "file": "art/commons-7745117.jpg",
+    "key": "commons:7745117",
+    "kind": "photo",
+    "title": "The Battle of San Romano",
+    "artist": "Paolo Uccello",
+    "date": "1438",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "frame",
+    "focus": [
+      0.47,
+      0.5
+    ]
+  },
+  "credits": "Images: Paolo Uccello, The Battle of San Romano (1438); Marie-Lan Nguyen, Pyrrhus MAN Napoli Inv6150 n03 (2011); Giovanni Battista Tiepolo, Quintus Fabius Maximus Before the Senate of Carthage (1725); Wilhelm Wach, Carl von Clausewitz (1780–1831) (1850-00); Ninara from Helsinki, Finland, Museum 4A7A3219 Vereshchagin (36480902906) (2017-07) [CC BY 2.0]; Domenico Gargiuli (Micco Spadaro), Landscape with Rock and Fortress (c. 1645); J. E. Purdy, Boston, Massachusetts, Alfred-Thayer-Mahan (1904); Symonds &amp; Co, British Battleships of the First World War; HMS Dreadnought Q38705 (1907). Via Wikimedia Commons, Art Institute of Chicago.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 7",
+        "problem": "\"Britain saw a threat, outbuilt it after HMS Dreadnought in 1906, and settled old quarrels with France (1904) and Russia (1907)\" puts these in a confused order. It makes the 1904 Entente Cordiale sound like it came after Dreadnought (1906) and was a reaction to the German fleet. The 1904 deal was mostly about colonial disputes such as Egypt and Morocco. The 1907 deal with Russia was mostly about Persia, Afghanistan and Tibet. How much either was driven by the German naval threat is debated.",
+        "severity": "medium",
+        "fix": "Fix the order and soften the cause: \"Britain saw a threat and outbuilt it after HMS Dreadnought in 1906. Old quarrels with France (1904) and Russia (1907) were settled too, partly with Germany in mind.\""
+      },
+      {
+        "where": "slide 6",
+        "problem": "The body is 41 words, one over the 40-word limit.",
+        "severity": "low",
+        "fix": "Cut \"everywhere\": \"Navalists quoted him as battleship budgets grew on both sides of the Atlantic.\""
+      },
+      {
+        "where": "cover title",
+        "problem": "\"7 Battlefield Ideas That Explain the World\" is a slightly hype-style claim that seven ideas explain the world.",
+        "severity": "low",
+        "fix": "Tone it down: \"7 Battlefield Ideas That Still Shape the World\"."
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}

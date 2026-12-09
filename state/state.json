@@ -249,7 +249,15 @@
     "commons:1292995",
     "commons:153058",
     "commons:15395045",
-    "aic:16568"
+    "aic:16568",
+    "commons:7745117",
+    "commons:16918828",
+    "commons:79993918",
+    "commons:159756001",
+    "commons:74410301",
+    "aic:8097",
+    "commons:319599",
+    "commons:24259900"
   ],
   "repliedComments": [],
   "drafts": {
@@ -400,7 +408,14 @@
       "createdAt": "2026-12-07T06:40:18.929Z",
       "telegramMessageId": 367,
       "approvedAt": "2026-12-07T15:19:12.396Z"
+    },
+    "20261209-063710": {
+      "status": "pending",
+      "engine": "concepts",
+      "title": "7 Battlefield Ideas That Explain the World",
+      "createdAt": "2026-12-09T06:40:59.917Z",
+      "telegramMessageId": 389
     }
   },
-  "lastScheduledDraft": "2026-12-07"
+  "lastScheduledDraft": "2026-12-09"
 }
