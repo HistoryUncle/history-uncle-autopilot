@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053204,
+  "telegramOffset": 187053205,
   "history": [
     {
       "id": "20261120-075030",
@@ -83,6 +83,13 @@
       "title": "Where to Start with the Industrial Revolution",
       "engine": "reading-path",
       "publishedAt": "2026-12-07T15:19:12.396Z",
+      "manual": true
+    },
+    {
+      "id": "20261209-063710",
+      "title": "7 Battlefield Ideas That Explain the World",
+      "engine": "concepts",
+      "publishedAt": "2026-12-09T07:33:33.952Z",
       "manual": true
     }
   ],
@@ -410,11 +417,12 @@
       "approvedAt": "2026-12-07T15:19:12.396Z"
     },
     "20261209-063710": {
-      "status": "pending",
+      "status": "ready",
       "engine": "concepts",
       "title": "7 Battlefield Ideas That Explain the World",
       "createdAt": "2026-12-09T06:40:59.917Z",
-      "telegramMessageId": 389
+      "telegramMessageId": 389,
+      "approvedAt": "2026-12-09T07:33:33.952Z"
     }
   },
   "lastScheduledDraft": "2026-12-09"
