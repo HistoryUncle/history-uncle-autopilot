@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053206,
+  "telegramOffset": 187053207,
   "history": [
     {
       "id": "20261120-075030",
@@ -90,6 +90,13 @@
       "title": "7 Battlefield Ideas That Explain the World",
       "engine": "concepts",
       "publishedAt": "2026-12-09T07:33:33.952Z",
+      "manual": true
+    },
+    {
+      "id": "20261211-073538",
+      "title": "7 Free Databases of Economic History",
+      "engine": "free-resources",
+      "publishedAt": "2026-12-11T08:10:30.127Z",
       "manual": true
     }
   ],
@@ -450,11 +457,12 @@
       "telegramMessageId": 411
     },
     "20261211-073538": {
-      "status": "pending",
+      "status": "ready",
       "engine": "free-resources",
       "title": "7 Free Databases of Economic History",
       "createdAt": "2026-12-11T07:39:11.339Z",
-      "telegramMessageId": 423
+      "telegramMessageId": 423,
+      "approvedAt": "2026-12-11T08:10:30.127Z"
     }
   },
   "lastScheduledDraft": "2026-12-11"
