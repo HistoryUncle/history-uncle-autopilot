@@ -1,0 +1,319 @@
+{
+  "title": "7 Free Databases of Economic History",
+  "title_lead": "Prices, wages, GDP:",
+  "dek": "Where historians go to count the past, all free",
+  "visual_style": "painting",
+  "cover_art_query": "Quentin Massys Moneylender and his Wife",
+  "art_fallbacks": [
+    "Dutch money changer painting",
+    "merchant counting house painting",
+    "Flemish banker portrait"
+  ],
+  "slides": [
+    {
+      "heading": "The Maddison Project",
+      "body": "The economist Angus Maddison spent decades estimating how rich the world was, country by country, some series back to Roman times. Since his death in 2010, the University of Groningen has kept the numbers updated.",
+      "art_query": "Blaeu world map",
+      "art_alternatives": [
+        "Vermeer The Geographer",
+        "antique world map painting"
+      ],
+      "source": "University of Groningen",
+      "art": {
+        "file": "art/commons-14683930.jpg",
+        "key": "commons:14683930",
+        "kind": "photo",
+        "title": "Gviana siue Amazonvm Regio.",
+        "artist": "Willem Blaeu",
+        "date": "1635",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "A Millennium in One Spreadsheet",
+      "body": "The Bank of England publishes *A Millennium of Macroeconomic Data*, a free spreadsheet of British prices, wages, interest rates and output. Some series start in the Middle Ages. Your grandparents' inflation complaints now have competition.",
+      "art_query": "Bank of England Threadneedle Street painting",
+      "art_alternatives": [
+        "Bank of England 18th century",
+        "London Royal Exchange painting"
+      ],
+      "source": "Bank of England",
+      "art": {
+        "file": "art/commons-149221510.jpg",
+        "key": "commons:149221510",
+        "kind": "photo",
+        "title": "John Houblon Governor Bank of England",
+        "artist": "Jojagal",
+        "date": "2024-06",
+        "museum": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "What Was It Really Worth",
+      "body": "MeasuringWorth, built by economists Lawrence Officer and Samuel Williamson, converts old sums into modern money. Its quiet lesson: there is no single answer. A price, a wage and a share of the economy all tell different stories.",
+      "art_query": "Marinus van Reymerswaele money changer",
+      "art_alternatives": [
+        "still life with coins painting",
+        "Flemish tax collectors painting"
+      ],
+      "source": "MeasuringWorth",
+      "art": {
+        "file": "art/aic-95998.jpg",
+        "key": "aic:95998",
+        "kind": "painting",
+        "title": "Old Man with a Gold Chain",
+        "artist": "Rembrandt van Rijn",
+        "date": "1631",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "The Fed's Digital Attic",
+      "body": "The Federal Reserve Bank of St. Louis runs FRASER, a free library of old bulletins, statistics and central bank documents. Its sister site FRED hosts long data series, including the NBER Macrohistory Database.",
+      "art_query": "Holbein Georg Gisze",
+      "art_alternatives": [
+        "merchant with letters painting",
+        "ledger still life painting"
+      ],
+      "source": "Federal Reserve Bank of St. Louis",
+      "art": {
+        "file": "art/aic-154496.jpg",
+        "key": "aic:154496",
+        "kind": "painting",
+        "title": "Rack Picture for Dr. Nones",
+        "artist": "William A. Mitchell",
+        "date": "1879",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "What Bread Cost in 1600",
+      "body": "The Global Price and Income History Group, led by Peter Lindert at UC Davis, gathers prices and wages that historians dug out of archives worldwide. Real people, real loaves, real pay packets, centuries deep.",
+      "art_query": "Bruegel The Harvesters",
+      "art_alternatives": [
+        "Pieter Aertsen market stall",
+        "Dutch market painting"
+      ],
+      "source": "UC Davis",
+      "art": {
+        "file": "art/commons-22554956.jpg",
+        "key": "commons:22554956",
+        "kind": "photo",
+        "title": "The Harvesters",
+        "artist": "Pieter Bruegel the Elder",
+        "date": "1565",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Clio Infra in Amsterdam",
+      "body": "Clio Infra, hosted by the International Institute of Social History, collects long-run indicators for many countries: wages, literacy, inequality, even human height. Height matters because hungry children grow shorter, and skeletons cannot lie about it.",
+      "art_query": "Berckheyde Dam Square Amsterdam",
+      "art_alternatives": [
+        "Amsterdam canal painting 17th century",
+        "Dutch Golden Age city painting"
+      ],
+      "source": "IISH Amsterdam",
+      "art": {
+        "file": "art/unsplash-zLK4I-FjvnQ.jpg",
+        "key": "unsplash:zLK4I-FjvnQ",
+        "kind": "photo",
+        "title": "brown and gray house",
+        "artist": "Photo by Irena Carpaccio",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.4,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Our World in Data",
+      "body": "Founded by Max Roser and based at the University of Oxford, Our World in Data turns long-run statistics into clear charts you can download. The best starting point, as long as you read the source notes.",
+      "art_query": "Oxford Radcliffe Camera painting",
+      "art_alternatives": [
+        "Turner Oxford view",
+        "Oxford colleges painting"
+      ],
+      "source": "University of Oxford",
+      "art": {
+        "file": "art/unsplash-IzFslwSOoxs.jpg",
+        "key": "unsplash:IzFslwSOoxs",
+        "kind": "photo",
+        "title": "A bicycle parked in front of an old stone building",
+        "artist": "Photo by Annie Spratt",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.4,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Read the Footnotes First",
+      "body": "Old numbers are reconstructions, not readings from a meter. Before quoting any figure, check who built it, from which sources, and how many gaps were filled by guesswork. The footnotes are where the real history lives.",
+      "art_query": "Rembrandt scholar in his study",
+      "art_alternatives": [
+        "Vermeer The Astronomer",
+        "scholar reading painting"
+      ],
+      "source": "Historical method",
+      "art": {
+        "file": "art/commons-116806430.jpg",
+        "key": "commons:116806430",
+        "kind": "painting",
+        "title": "The Astronomer",
+        "artist": "Johannes Vermeer",
+        "date": "1668",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.45
+        ]
+      }
+    }
+  ],
+  "caption": "The Bank of England publishes a free spreadsheet of British prices and wages reaching back to the Middle Ages.\nMost of these databases exist because a few patient scholars spent careers copying numbers out of account books, tax rolls and hospital ledgers. You get their life's work in a download. Start with one question, like what a labourer earned, and follow it.\nFurther reading: Robert C. Allen, *Global Economic History: A Very Short Introduction*; Angus Maddison, *Contours of the World Economy*; Gregory Clark, *A Farewell to Alms*\nhttps://www.rug.nl/ggdc/\nhttps://www.bankofengland.co.uk/\nhttps://www.measuringworth.com/\nhttps://fraser.stlouisfed.org/\nhttps://fred.stlouisfed.org/\nhttps://gpih.ucdavis.edu/\nhttps://clio-infra.eu/\nhttps://ourworldindata.org/\nComment READ and I will send you the Substack link.",
+  "urls": [
+    "https://www.rug.nl/ggdc/",
+    "https://www.bankofengland.co.uk/",
+    "https://www.measuringworth.com/",
+    "https://fraser.stlouisfed.org/",
+    "https://fred.stlouisfed.org/",
+    "https://gpih.ucdavis.edu/",
+    "https://clio-infra.eu/",
+    "https://ourworldindata.org/"
+  ],
+  "risk_notes": [
+    "Maddison's early estimates (Roman era, medieval) are heavily debated; the slide says 'some series' and the final slide flags reconstructions. If challenged, reply: 'Agreed, pre-1820 figures are informed estimates, not measurements.'",
+    "BoE Millennium dataset start dates vary by series; we say 'some series start in the Middle Ages' rather than a specific year.",
+    "Height as a welfare proxy is contested (disease, inequality also matter). Defensive phrasing: 'height tracks childhood nutrition and health, among other things.'",
+    "GPIH may no longer be actively updated; if raised, note it remains a free archive of compiled price and wage series.",
+    "Our World in Data relies on secondary sources, some of them Maddison; encourage readers to check its source notes."
+  ],
+  "engine": "free-resources",
+  "kicker": "Free to Read",
+  "coverArt": {
+    "file": "art/commons-15497756.jpg",
+    "key": "commons:15497756",
+    "kind": "photo",
+    "title": "The Moneylender and his Wife",
+    "artist": "Quinten Massijs",
+    "date": "1514",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "frame",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  "credits": "Images: Quinten Massijs, The Moneylender and his Wife (1514); Willem Blaeu, Gviana siue Amazonvm Regio. (1635); Jojagal, John Houblon Governor Bank of England (2024-06) [CC BY 4.0]; Rembrandt van Rijn, Old Man with a Gold Chain (1631); William A. Mitchell, Rack Picture for Dr. Nones (1879); Pieter Bruegel the Elder, The Harvesters (1565); Johannes Vermeer, The Astronomer (1668). Via Wikimedia Commons, Art Institute of Chicago. Photos: Irena Carpaccio, Annie Spratt on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 6",
+        "problem": "\"Height matters because hungry children grow shorter, and skeletons cannot lie about it\" overclaims in two ways. Most long-run height series, including Clio Infra's, come from military, conscription and prison records, not skeletons. Adult height also reflects disease burden and the health environment, not just hunger, and its use as a welfare proxy is debated. Your own risk note flags this, but the slide states it as settled.",
+        "severity": "medium",
+        "fix": "Change to: \"Height matters because it tracks childhood nutrition and health, among other things, and army recruiting records kept measuring it for centuries.\""
+      },
+      {
+        "where": "slide 7",
+        "problem": "\"The best starting point\" is an unsourced superlative. It also clashes with your risk note that OWID relies on secondary sources, including Maddison.",
+        "severity": "low",
+        "fix": "Change to: \"A great starting point, as long as you read the source notes.\""
+      },
+      {
+        "where": "title / slide 4",
+        "problem": "The title promises 7 databases, but the post lists 8 sites (FRASER and FRED are separate) and the caption gives 8 URLs. A pedantic commenter will count them.",
+        "severity": "low",
+        "fix": "Either say on slide 4 that FRASER and FRED count as one St. Louis Fed entry (e.g. heading \"The St. Louis Fed's Two Archives\"), or retitle to \"8 Free Databases\"."
+      },
+      {
+        "where": "caption",
+        "problem": "The Bank of England link goes to the homepage, not the Millennium of Macroeconomic Data page, so readers will have to hunt for it.",
+        "severity": "low",
+        "fix": "Replace it with the direct dataset page URL after checking it works. The current path is under bankofengland.co.uk/statistics/research-datasets."
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [
+    {
+      "url": "https://www.rug.nl/ggdc/",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.bankofengland.co.uk/",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.measuringworth.com/",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://fraser.stlouisfed.org/",
+      "ok": false,
+      "status": "This operation was aborted"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/",
+      "ok": false,
+      "status": "This operation was aborted"
+    },
+    {
+      "url": "https://gpih.ucdavis.edu/",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://clio-infra.eu/",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://ourworldindata.org/",
+      "ok": true,
+      "status": 200
+    }
+  ],
+  "rev": 1
+}

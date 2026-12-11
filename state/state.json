@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053205,
+  "telegramOffset": 187053206,
   "history": [
     {
       "id": "20261120-075030",
@@ -273,7 +273,16 @@
     "commons:158487274",
     "aic:108850",
     "unsplash:RGs943xcH-E",
-    "aic:76869"
+    "aic:76869",
+    "commons:15497756",
+    "commons:14683930",
+    "commons:149221510",
+    "aic:95998",
+    "aic:154496",
+    "commons:22554956",
+    "unsplash:zLK4I-FjvnQ",
+    "unsplash:IzFslwSOoxs",
+    "commons:116806430"
   ],
   "repliedComments": [],
   "drafts": {
@@ -434,11 +443,18 @@
       "approvedAt": "2026-12-09T07:33:33.952Z"
     },
     "20261211-063741": {
-      "status": "pending",
+      "status": "rejected",
       "engine": "reading-path",
       "title": "Where to Start with the Mongols",
       "createdAt": "2026-12-11T06:42:02.745Z",
       "telegramMessageId": 411
+    },
+    "20261211-073538": {
+      "status": "pending",
+      "engine": "free-resources",
+      "title": "7 Free Databases of Economic History",
+      "createdAt": "2026-12-11T07:39:11.339Z",
+      "telegramMessageId": 423
     }
   },
   "lastScheduledDraft": "2026-12-11"
