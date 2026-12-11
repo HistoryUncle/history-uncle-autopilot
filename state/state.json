@@ -264,7 +264,16 @@
     "commons:74410301",
     "aic:8097",
     "commons:319599",
-    "commons:24259900"
+    "commons:24259900",
+    "commons:4126191",
+    "unsplash:dTtOZxjTrwA",
+    "aic:87310",
+    "aic:110561",
+    "commons:158444800",
+    "commons:158487274",
+    "aic:108850",
+    "unsplash:RGs943xcH-E",
+    "aic:76869"
   ],
   "repliedComments": [],
   "drafts": {
@@ -423,7 +432,14 @@
       "createdAt": "2026-12-09T06:40:59.917Z",
       "telegramMessageId": 389,
       "approvedAt": "2026-12-09T07:33:33.952Z"
+    },
+    "20261211-063741": {
+      "status": "pending",
+      "engine": "reading-path",
+      "title": "Where to Start with the Mongols",
+      "createdAt": "2026-12-11T06:42:02.745Z",
+      "telegramMessageId": 411
     }
   },
-  "lastScheduledDraft": "2026-12-09"
+  "lastScheduledDraft": "2026-12-11"
 }

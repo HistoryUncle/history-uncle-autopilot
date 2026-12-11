@@ -1,0 +1,260 @@
+{
+  "title": "Where to Start with the Mongols",
+  "dek": "Eight books, from a fireside read to the scholar's shelf.",
+  "visual_style": "painting",
+  "cover_art_query": "Yuan portrait Genghis Khan",
+  "art_fallbacks": [
+    "Jami al-Tawarikh Mongol miniature",
+    "Mongol Empire Persian miniature",
+    "Kublai Khan portrait"
+  ],
+  "slides": [
+    {
+      "heading": "Start with the Big Story",
+      "body": "Jack Weatherford, *Genghis Khan and the Making of the Modern World* (2004). An anthropologist's page-turner arguing the Mongols wired Eurasia together through trade, post roads and religious tolerance. A wonderful gateway. Specialists find it too rosy, so keep reading.",
+      "art_query": "Mongol horsemen Persian miniature",
+      "art_alternatives": [
+        "Jami al-Tawarikh horsemen",
+        "Mongol riders miniature painting"
+      ],
+      "source": "Weatherford 2004",
+      "art": {
+        "file": "art/unsplash-dTtOZxjTrwA.jpg",
+        "key": "unsplash:dTtOZxjTrwA",
+        "kind": "photo",
+        "title": "Historical painting shows a ruler on a throne with courtiers",
+        "artist": "Photo by The Metropolitan Museum of Art",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Classic Short Guide",
+      "body": "David Morgan, *The Mongols* (1986, revised 2007). Short, clear and quietly funny, it has been the standard first textbook for decades. Morgan is especially good on how a steppe confederation actually governed what it conquered.",
+      "art_query": "Jami al-Tawarikh Mongol court",
+      "art_alternatives": [
+        "Ilkhanid court miniature",
+        "Mongol khan enthroned miniature"
+      ],
+      "source": "Morgan 1986",
+      "art": {
+        "file": "art/aic-76869.jpg",
+        "key": "aic:76869",
+        "kind": "painting",
+        "title": "Royal Horse Inspection",
+        "artist": "'Aliquli Jabbadar",
+        "date": "Safavid dynasty (1501–1722), late 17th century",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Hear Them Tell It",
+      "body": "*The Secret History of the Mongols*, translated by Igor de Rachewiltz (2004). The Mongols telling their own story, probably in the 1200s: a hungry boyhood, blood oaths, betrayals. The surviving text spells out Mongolian sounds in Chinese characters.",
+      "art_query": "Genghis Khan enthroned miniature",
+      "art_alternatives": [
+        "Temujin proclaimed khan miniature",
+        "Genghis Khan Jami al-Tawarikh"
+      ],
+      "source": "de Rachewiltz 2004",
+      "art": {
+        "file": "art/aic-87310.jpg",
+        "key": "aic:87310",
+        "kind": "painting",
+        "title": "Al-Mu'tazz Sends Gifts to Abdulla ibn Abdulla, from a copy of the Tarikh-i Alfi",
+        "artist": "Mughal",
+        "date": "c. 1592-1594",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "A Friar at Karakorum",
+      "body": "*The Mission of Friar William of Rubruck*, translated by Peter Jackson with David Morgan (1990). A Flemish friar reaches the Mongol capital in 1254 and describes a silver fountain-tree pouring four drinks, built by a captured Parisian goldsmith.",
+      "art_query": "Karakorum silver tree engraving",
+      "art_alternatives": [
+        "William of Rubruck illumination",
+        "medieval friar traveller manuscript"
+      ],
+      "source": "Jackson and Morgan 1990",
+      "art": {
+        "file": "art/aic-110561.jpg",
+        "key": "aic:110561",
+        "kind": "painting",
+        "title": "A Silver Morning",
+        "artist": "George Inness",
+        "date": "1886",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.35,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "The Careful Biography",
+      "body": "Paul Ratchnevsky, *Genghis Khan: His Life and Legacy* (German 1983, English 1991). Ratchnevsky weighs the Persian, Chinese and Mongol sources one by one and tells you plainly where the legend outruns the evidence.",
+      "art_query": "Genghis Khan National Palace Museum portrait",
+      "art_alternatives": [
+        "Genghis Khan Persian miniature",
+        "Mongol khan portrait painting"
+      ],
+      "source": "Ratchnevsky 1991",
+      "art": {
+        "file": "art/commons-158444800.jpg",
+        "key": "commons:158444800",
+        "kind": "painting",
+        "title": "Genghis Khan with Persian merchants. (Bibliothèque nationale de France, Supplément Persan ",
+        "artist": "1423 artist",
+        "date": "1423",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.3,
+          0.38
+        ]
+      }
+    },
+    {
+      "heading": "Rethinking the Golden Horde",
+      "body": "Marie Favereau, *The Horde: How the Mongols Changed the World* (2021). Favereau argues the Golden Horde was no mere Russian nightmare but a working nomadic state that ran trade from the Black Sea to Central Asia for generations.",
+      "art_query": "Batu Khan Golden Horde miniature",
+      "art_alternatives": [
+        "Golden Horde khan miniature",
+        "Mongol camp yurts miniature"
+      ],
+      "source": "Favereau 2021",
+      "art": {
+        "file": "art/commons-158487274.jpg",
+        "key": "commons:158487274",
+        "kind": "painting",
+        "title": "Sham Ghazan, mausoleum of Ghazan in Tabriz (also called Gunbad-i 'Âlî) (BNF, Supplément Pe",
+        "artist": "1438 artist",
+        "date": "1435",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Empire as Knowledge Broker",
+      "body": "Thomas Allsen, *Culture and Conquest in Mongol Eurasia* (2001). Allsen follows Bolad, a Mongol official in Iran, and the historian Rashid al-Din as they traded Chinese and Persian learning: medicine, maps, astronomy, farming and food.",
+      "art_query": "Rashid al-Din manuscript illustration",
+      "art_alternatives": [
+        "Jami al-Tawarikh page",
+        "Ilkhanid manuscript painting"
+      ],
+      "source": "Allsen 2001",
+      "art": {
+        "file": "art/aic-108850.jpg",
+        "key": "aic:108850",
+        "kind": "painting",
+        "title": "Page from a Copy of The Qur'an",
+        "artist": "Islamic",
+        "date": "16th/17th century",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Deep End",
+      "body": "Peter Jackson, *The Mongols and the West, 1221-1410* (2005). How Latin Europe panicked in 1241, sent friars east, dreamed of a Mongol alliance against Islam, and mostly misunderstood what it was dealing with.",
+      "art_query": "Mongol envoys medieval manuscript",
+      "art_alternatives": [
+        "Marco Polo Kublai Khan miniature",
+        "Livre des merveilles Great Khan"
+      ],
+      "source": "Jackson 2005",
+      "art": {
+        "file": "art/unsplash-RGs943xcH-E.jpg",
+        "key": "unsplash:RGs943xcH-E",
+        "kind": "photo",
+        "title": "group of men in yellow and blue traditional dress",
+        "artist": "Photo by McGill Library",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.25
+        ]
+      }
+    }
+  ],
+  "caption": "The only Mongol epic of Genghis Khan survives in Chinese characters, probably copied to train interpreters.\n\nThat is the Mongol story in a nutshell: most of what we know comes from people they conquered, traded with or scared. Read in this order, though, and you hear the Mongols themselves, their guests and their victims. Primary sources first if you are brave.\n\nFurther reading: David Morgan, *The Mongols*; Timothy May, *The Mongol Conquests in World History*; Marie Favereau, *The Horde*\n\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Weatherford's book is popular but criticised by specialists as too favourable to the Mongols; the slide flags this directly.",
+    "Date of the Secret History is debated (1228, 1240 and later dates are proposed); keep 'probably in the 1200s'.",
+    "Rubruck's silver tree: made by Guillaume Boucher, a Parisian goldsmith captured in Hungary; the four drinks were wine, kumis (mare's milk), rice drink and mead. Arrival at Karakorum was in 1254.",
+    "Ratchnevsky's German original appeared in 1983, the English translation by Thomas Nivison Haining in 1991.",
+    "Favereau's positive reassessment of the Golden Horde is her argument, not consensus; the slide attributes it to her ('Favereau argues').",
+    "Caption hook: the Ming-era transcription is commonly thought to have been made for interpreter training; 'probably' covers it. Some material also survives in the 17th-century Altan Tobchi, so the hook refers to the full epic."
+  ],
+  "engine": "reading-path",
+  "kicker": "A Reading Path",
+  "coverArt": {
+    "file": "art/commons-4126191.jpg",
+    "key": "commons:4126191",
+    "kind": "photo",
+    "title": "《元代帝半身像册-元太祖皇帝像》 Simplified Chinese: 《元代帝半身像册-元太祖皇帝像》",
+    "artist": "Unknown author Unknown author",
+    "date": "1350-00",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "fill",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  "credits": "Images: Unknown author Unknown author, 《元代帝半身像册-元太祖皇帝像》 Simplified Chinese: 《元代帝半身像册-元太祖皇帝像》 (1350-00); 'Aliquli Jabbadar, Royal Horse Inspection (Safavid dynasty (1501–1722), late 17th century); Mughal, Al-Mu'tazz Sends Gifts to Abdulla ibn Abdulla, from a copy of the Tarikh-i Alfi (c. 1592-1594); George Inness, A Silver Morning (1886); 1423 artist, Genghis Khan with Persian merchants. (Bibliothèque nationale de France, Supplément Persan  (1423); 1438 artist, Sham Ghazan, mausoleum of Ghazan in Tabriz (also called Gunbad-i 'Âlî) (BNF, Supplément Pe (1435); Islamic, Page from a Copy of The Qur'an (16th/17th century). Via Wikimedia Commons, Art Institute of Chicago. Photos: The Metropolitan Museum of Art, McGill Library on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "caption",
+        "problem": "\"The only Mongol epic of Genghis Khan survives in Chinese characters\" overclaims and could mislead. About two-thirds of the Secret History also survives in Mongolian script, inside Lubsangdanzin's 17th-century Altan Tobchi. Your risk note says the hook means the full epic, but the caption doesn't say so. Readers may also take \"in Chinese characters\" to mean the text is in Chinese, when it is Mongolian spelled out with Chinese characters. Calling it an \"epic\" is also loose: it is usually described as a chronicle or dynastic history.",
+        "severity": "medium",
+        "fix": "Rewrite as: \"The Mongols' own story of Genghis Khan survives complete only as Mongolian words spelled out in Chinese characters, probably copied to train interpreters.\""
+      },
+      {
+        "where": "caption",
+        "problem": "The caption gives two different reading orders. \"Read in this order\" points to the carousel sequence, which starts with Weatherford. The next line says \"Primary sources first if you are brave.\" A commenter could point out the mismatch.",
+        "severity": "low",
+        "fix": "Make the two lines agree, for example: \"Read in this order and you hear the Mongols themselves, their guests and their victims. Or jump straight to slides 3 and 4 if you want the primary sources first.\""
+      },
+      {
+        "where": "caption",
+        "problem": "The further reading list repeats Morgan and Favereau, who are already in the carousel. Only Timothy May adds anything new, so the list feels padded.",
+        "severity": "low",
+        "fix": "Keep Timothy May, *The Mongol Conquests in World History* (2012), and swap the repeats for new titles, for example Peter Jackson, *The Mongols and the Islamic World* (2017), or Michal Biran, *Chinggis Khan* (2007)."
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}
