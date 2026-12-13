@@ -289,7 +289,16 @@
     "commons:22554956",
     "unsplash:zLK4I-FjvnQ",
     "unsplash:IzFslwSOoxs",
-    "commons:116806430"
+    "commons:116806430",
+    "commons:34779301",
+    "commons:28175698",
+    "commons:164569913",
+    "commons:103624987",
+    "commons:10157917",
+    "commons:203176250",
+    "commons:120641611",
+    "commons:77761213",
+    "commons:81326529"
   ],
   "repliedComments": [],
   "drafts": {
@@ -463,7 +472,14 @@
       "createdAt": "2026-12-11T07:39:11.339Z",
       "telegramMessageId": 423,
       "approvedAt": "2026-12-11T08:10:30.127Z"
+    },
+    "20261213-063744": {
+      "status": "pending",
+      "engine": "difference",
+      "title": "Coins and Money",
+      "createdAt": "2026-12-13T06:41:15.181Z",
+      "telegramMessageId": 446
     }
   },
-  "lastScheduledDraft": "2026-12-11"
+  "lastScheduledDraft": "2026-12-13"
 }

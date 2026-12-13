@@ -1,0 +1,280 @@
+{
+  "title": "Coins and Money",
+  "title_lead": "The difference between",
+  "dek": "Why Europe counted for centuries in money nobody could hold",
+  "visual_style": "painting",
+  "cover_art_query": "Quentin Matsys moneylender and his wife",
+  "art_fallbacks": [
+    "money changer painting",
+    "medieval coins",
+    "merchant counting coins painting"
+  ],
+  "slides": [
+    {
+      "heading": "Charlemagne's Invisible Pound",
+      "body": "Charlemagne's reforms in the 790s settled a ladder: 1 pound = 20 shillings = 240 pennies. Only the silver penny was actually struck. The pound and the shilling were pure arithmetic. You could count them, never hold them.",
+      "source": "Spufford 1988",
+      "art_query": "Carolingian silver denier Charlemagne",
+      "art_alternatives": [
+        "Durer Emperor Charlemagne",
+        "Charlemagne portrait"
+      ],
+      "art": {
+        "file": "art/commons-28175698.jpg",
+        "key": "commons:28175698",
+        "kind": "painting",
+        "title": "Bildnis Kaiser Karls des Großen im Krönungsornat Emperor Charlemagne",
+        "artist": "Albrecht Dürer",
+        "date": "2013",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "A Coin Is a Lump of Metal",
+      "body": "A coin was a physical thing: so much silver or gold, of so much purity, stamped by a ruler. Clip it, wear it, debase it, and it quietly became less. Peter Spufford's *Money and its Use in Medieval Europe* follows that drift.",
+      "source": "Spufford 1988",
+      "art_query": "Marinus van Reymerswaele money changer",
+      "art_alternatives": [
+        "money changer weighing coins painting",
+        "medieval silver coins"
+      ],
+      "art": {
+        "file": "art/commons-164569913.jpg",
+        "key": "commons:164569913",
+        "kind": "photo",
+        "title": "Der Geldwechsler The Money Changer",
+        "artist": "Marinus van Reymerswaele",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.42,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Einaudi's Imaginary Money",
+      "body": "In 1936 the economist Luigi Einaudi gave it a name: imaginary money. It was the pound you kept your books in, separate from the coins you paid with. He later became President of Italy, a rare economist who got promoted.",
+      "source": "Einaudi 1936",
+      "art_query": "Luigi Einaudi portrait",
+      "art_alternatives": [
+        "merchant account book painting",
+        "Renaissance merchant ledger"
+      ],
+      "art": {
+        "file": "art/commons-103624987.jpg",
+        "key": "commons:103624987",
+        "kind": "photo",
+        "title": "Luigi Einaudi, 1919",
+        "artist": "Vittorio Ecclesia",
+        "date": "1919",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Florin That Kept Climbing",
+      "body": "Florence struck its gold florin in 1252, worth one pound of local silver money. The silver coins kept getting debased, so the florin's price kept rising. By the late 1400s it fetched roughly seven lire. Same coin, new number.",
+      "source": "Goldthwaite 2009",
+      "art_query": "Florentine gold florin coin",
+      "art_alternatives": [
+        "Florence Renaissance painting",
+        "Ghirlandaio Florence merchants"
+      ],
+      "art": {
+        "file": "art/commons-10157917.jpg",
+        "key": "commons:10157917",
+        "kind": "painting",
+        "title": "Giotto._saint-stephen-1320-25_Florence,_Museo_Horne",
+        "artist": "Giotto",
+        "date": "1320",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Crying Up the Coin",
+      "body": "A king could change a coin's value without touching it, simply by decreeing it worth more units of account. Philip IV of France tampered so often that Dante accused him of falsifying the coinage. Around 1360, Nicole Oresme's *De moneta* argued money belonged to the community, not the prince.",
+      "source": "Oresme c. 1360",
+      "art_query": "Philip IV of France portrait",
+      "art_alternatives": [
+        "Nicole Oresme manuscript",
+        "medieval French king miniature"
+      ],
+      "art": {
+        "file": "art/commons-203176250.jpg",
+        "key": "commons:203176250",
+        "kind": "painting",
+        "title": "Aristote, Politiques , et Economiques, traduction française par Nicole Oresme",
+        "artist": "Aristote",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "The Problem of Small Change",
+      "body": "Thomas Sargent and François Velde's *The Big Problem of Small Change* shows Europe struggling for centuries to keep pennies circulating. Too valuable and they vanished, too cheap and they flooded in. The lasting fix, state-backed token coins, came only in the 1800s.",
+      "source": "Sargent & Velde 2002",
+      "art_query": "copper coins still life painting",
+      "art_alternatives": [
+        "market stall old painting",
+        "Dutch market scene painting"
+      ],
+      "art": {
+        "file": "art/commons-120641611.jpg",
+        "key": "commons:120641611",
+        "kind": "photo",
+        "title": "Still life with copper pans, utensils and plums on a stone ledge",
+        "artist": "Floris van Schooten",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "When the Pound Became Real",
+      "body": "England counted in pounds for roughly seven centuries before it struck one. Henry VII's gold sovereign of 1489 was the first coin worth a full pound. The idea came first. The metal caught up later.",
+      "source": "Spufford 1988",
+      "art_query": "Michel Sittow Henry VII portrait",
+      "art_alternatives": [
+        "Henry VII gold sovereign coin",
+        "Tudor king portrait"
+      ],
+      "art": {
+        "file": "art/commons-77761213.jpg",
+        "key": "commons:77761213",
+        "kind": "painting",
+        "title": "Sovereign",
+        "artist": "Unknown artist",
+        "date": "1504",
+        "museum": "Wikimedia Commons",
+        "license": "CC0",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Why the Distinction Matters",
+      "body": "In an old will, \"ten pounds\" may not mean any single coin at all. The euro played the same trick: a unit of account from 1999, cash only from 2002. Money is the measure before it is the metal.",
+      "source": "Einaudi 1936",
+      "art_query": "Gerrit Dou old woman weighing gold",
+      "art_alternatives": [
+        "Vermeer woman holding a balance",
+        "woman weighing coins painting"
+      ],
+      "art": {
+        "file": "art/commons-81326529.jpg",
+        "key": "commons:81326529",
+        "kind": "painting",
+        "title": "Woman Holding a Balance",
+        "artist": "Johannes Vermeer",
+        "date": "1664",
+        "museum": "Wikimedia Commons",
+        "license": "CC0",
+        "fit": "fill",
+        "focus": [
+          0.65,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "For roughly seven hundred years, the English counted in pounds without ever owning a pound coin.\n\nMedieval account books are full of sums that no purse ever held. Merchants added up imaginary pounds and settled with whatever mixed handful of real coins was going around. Most of the arithmetic of trade happened between those two worlds.\n\nFurther reading: Peter Spufford, *Money and its Use in Medieval Europe*; Thomas J. Sargent and François R. Velde, *The Big Problem of Small Change*.\n\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Charlemagne's reform date: the heavier penny is usually dated to around 793/4, and the 1:20:240 ratio was set during the Carolingian era. Keep it as 'reforms in the 790s', not one exact year.",
+    "Florin reaching about seven lire: the figures vary by source and by decade. Keep 'roughly seven' and 'late 1400s'. Goldthwaite's tables give about this level.",
+    "Philip IV: Dante (Paradiso XIX) accuses him of falsifying the coinage. Don't present 'counterfeiter king' as an official title.",
+    "First pound coin: the sovereign of 1489 is standard. If anyone brings up earlier gold coins, say none of them was valued at a full pound.",
+    "'Roughly seven centuries': counting in pounds in England goes back to Anglo-Saxon times. Keep 'roughly'.",
+    "Token coinage in the 1800s: Britain's 1816 recoinage is the usual milestone, and timing differed from country to country. 'Lasting fix' and '1800s' cover this."
+  ],
+  "urls": [],
+  "engine": "difference",
+  "kicker": "A Distinction",
+  "coverArt": {
+    "file": "art/commons-34779301.jpg",
+    "key": "commons:34779301",
+    "kind": "painting",
+    "title": "Quinten Metsys-Banquier et sa femme",
+    "artist": "Sailko",
+    "date": "2016-03",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "fill",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  "credits": "Images: Sailko, Quinten Metsys-Banquier et sa femme (2016-03); Albrecht Dürer, Bildnis Kaiser Karls des Großen im Krönungsornat Emperor Charlemagne (2013); Marinus van Reymerswaele, Der Geldwechsler The Money Changer; Vittorio Ecclesia, Luigi Einaudi, 1919 (1919); Giotto, Giotto._saint-stephen-1320-25_Florence,_Museo_Horne (1320); Aristote, Aristote, Politiques , et Economiques, traduction française par Nicole Oresme; Floris van Schooten, Still life with copper pans, utensils and plums on a stone ledge; Unknown artist, Sovereign (1504); Johannes Vermeer, Woman Holding a Balance (1664). Via Wikimedia Commons.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 3",
+        "problem": "\"Luigi Einaudi gave it a name: imaginary money\" says Einaudi invented the term. He didn't. \"Moneta immaginaria\" and \"monnaie imaginaire\" were phrases used by early modern writers. What Einaudi's 1936 essay did was explain the concept and give it its classic analysis. A historian in the comments would point this out.",
+        "severity": "medium",
+        "fix": "Change to: \"In 1936 the economist Luigi Einaudi explained what old writers called imaginary money: the pound you kept your books in, separate from the coins you paid with. He later became President of Italy, a rare economist who got promoted.\""
+      },
+      {
+        "where": "slide 5",
+        "problem": "The body is about 49 words, which is over the 40-word limit.",
+        "severity": "low",
+        "fix": "Cut to: \"A king could change a coin's value without touching it, just by decree. Dante accused Philip IV of France of falsifying the coinage. Around 1360, Nicole Oresme's *De moneta* argued money belonged to the community, not the prince.\""
+      },
+      {
+        "where": "slide 6",
+        "problem": "The body is about 42 words, which is over the 40-word limit.",
+        "severity": "low",
+        "fix": "Cut to: \"Thomas Sargent and François Velde's *The Big Problem of Small Change* shows Europe struggling for centuries to keep pennies circulating. Too valuable and they vanished, too cheap and they flooded in. The lasting fix, token coins, came in the 1800s.\""
+      },
+      {
+        "where": "slide 8",
+        "problem": "\"cash only from 2002\" can be read as \"from 2002 there was only cash\". It's also odd to cite Einaudi 1936 as the source for a sentence about the euro.",
+        "severity": "low",
+        "fix": "Change to \"a unit of account from 1999, with notes and coins arriving only in 2002\". Either cite Einaudi just for the general point or give a separate source for the euro dates."
+      },
+      {
+        "where": "slide 5",
+        "problem": "body is 49 words (max 40)",
+        "severity": "low",
+        "fix": "tighten"
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}
