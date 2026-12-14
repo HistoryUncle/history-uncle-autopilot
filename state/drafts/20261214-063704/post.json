@@ -1,0 +1,242 @@
+{
+  "title": "7 Old Ideas That Explain Cities",
+  "title_lead": "Why you live where you do:",
+  "dek": "Rivers, graveyards, firewood and a broken pump handle",
+  "visual_style": "painting",
+  "cover_art_query": "Canaletto Thames London view",
+  "art_fallbacks": [
+    "old city view painting",
+    "18th century city panorama",
+    "Dutch cityscape painting"
+  ],
+  "slides": [
+    {
+      "heading": "Where Cargo Has to Stop",
+      "body": "Cities love the spot where goods must switch: ship to wagon, river to sea. Sociologist Charles Cooley said so in 1894. On America's Fall Line, rapids stopped the boats. Richmond and Trenton sit right there.",
+      "art_query": "James River Richmond painting",
+      "art_alternatives": [
+        "river falls mill town painting",
+        "river barges unloading painting"
+      ],
+      "source": "Cooley 1894",
+      "art": {
+        "file": "art/commons-22208382.jpg",
+        "key": "commons:22208382",
+        "kind": "photo",
+        "title": "Te Reinga, Falls of the Wairoa. Hawke's Bay",
+        "artist": "J. C. Richmond",
+        "date": "1867",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.45
+        ]
+      }
+    },
+    {
+      "heading": "Water Was the Real Highway",
+      "body": "Imperial Rome, perhaps a million people, ate grain shipped from Egypt and Africa. Reading Diocletian's Price Edict of 301, historian A.H.M. Jones worked out that carting wheat 300 miles could double its price. The sea was far cheaper.",
+      "art_query": "Roman harbour grain ships painting",
+      "art_alternatives": [
+        "Claude Lorrain seaport",
+        "ancient Mediterranean port painting"
+      ],
+      "source": "Jones, The Later Roman Empire",
+      "art": {
+        "file": "art/commons-15494376.jpg",
+        "key": "commons:15494376",
+        "kind": "painting",
+        "title": "Seaport with the Embarkation of the Queen of Sheba",
+        "artist": "Claude Lorrain",
+        "date": "1648",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The City as Graveyard",
+      "body": "In 1662 a London haberdasher, John Graunt, studied the weekly *Bills of Mortality*. Year after year, burials beat christenings. London grew anyway, because country migrants kept pouring in. Cities pulled people in and buried them.",
+      "art_query": "London Bills of Mortality",
+      "art_alternatives": [
+        "John Graunt Observations Bills of Mortality",
+        "17th century London engraving"
+      ],
+      "source": "Graunt 1662",
+      "art": {
+        "file": "art/commons-170480823.jpg",
+        "key": "commons:170480823",
+        "kind": "photo",
+        "title": "Bills of Mortality 1665",
+        "artist": "Unknown typesetter",
+        "date": "1666",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Rings Around the Market",
+      "body": "Johann Heinrich von Thünen farmed in Mecklenburg and asked why crops grow where they do. *The Isolated State* (1826) gave the answer: milk and vegetables near town, then firewood forest, then grain, with cattle farthest out.",
+      "art_query": "Johann Heinrich von Thunen portrait",
+      "art_alternatives": [
+        "19th century German farm landscape painting",
+        "market garden town edge painting"
+      ],
+      "source": "von Thünen 1826",
+      "art": {
+        "file": "art/commons-66335995.jpg",
+        "key": "commons:66335995",
+        "kind": "painting",
+        "title": "Bauernhaus mit Kühen und Schafen",
+        "artist": "Alexander Joseph Daiwaille",
+        "date": "1866",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.45
+        ]
+      }
+    },
+    {
+      "heading": "City Air Makes You Free",
+      "body": "Many medieval towns would free a runaway serf who lived there a year and a day without being claimed. The famous slogan was coined by 19th-century German historians. The rule itself appears in real town charters.",
+      "art_query": "medieval German town gate painting",
+      "art_alternatives": [
+        "Lubeck Holstentor painting",
+        "medieval walled town painting"
+      ],
+      "source": "Medieval town charters",
+      "art": {
+        "file": "art/unsplash-O3jVn-yfgVc.jpg",
+        "key": "unsplash:O3jVn-yfgVc",
+        "kind": "photo",
+        "title": "A cobblestone street seen through a stone archway in a historic town",
+        "artist": "Photo by Dawid Tkocz",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.6,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Fire Writes the Building Code",
+      "body": "The Great Fire of 1666 burned for four days and gutted the City of London. The Rebuilding Act of 1667 ordered new houses in brick or stone. Wren's grand new street plan never happened. Owners simply rebuilt on their old plots.",
+      "art_query": "Great Fire of London 1666 painting",
+      "art_alternatives": [
+        "Wren St Paul's Cathedral painting",
+        "Canaletto St Paul's London"
+      ],
+      "source": "Rebuilding Act 1667",
+      "art": {
+        "file": "art/commons-1303944.jpg",
+        "key": "commons:1303944",
+        "kind": "photo",
+        "title": "The Great Fire of London",
+        "artist": "Unknown artist Unknown artist",
+        "date": "1675",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "heading": "The Map That Found the Pump",
+      "body": "When cholera hit Soho in 1854, Dr John Snow marked the deaths on a map. They clustered around the Broad Street water pump, and the parish took off its handle. The outbreak was already fading. The idea lasted.",
+      "art_query": "John Snow cholera map 1854",
+      "art_alternatives": [
+        "John Snow portrait",
+        "Victorian London street pump"
+      ],
+      "source": "Snow 1855",
+      "art": {
+        "file": "art/commons-163415632.jpg",
+        "key": "commons:163415632",
+        "kind": "painting",
+        "title": "Joseph Wright of Derby - An experiment on a bird with an air pump - 1768",
+        "artist": "kitmasterbloke",
+        "date": "2025-04",
+        "museum": "Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "In 1662 a London haberdasher showed that his city buried more people than it baptised.\n\nLondon still kept growing, which tells you how strong the pull of a city was. Every idea here shows the same thing: cities are shaped less by grand plans than by transport costs, death rates, fires and water. Wren drew a beautiful London. Landlords rebuilt the old one.\n\nFurther reading: Lewis Mumford, *The City in History*; Steven Johnson, *The Ghost Map*\n\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Rome's population: keep it at 'perhaps a million'. Estimates run from about 500,000 to over a million.",
+    "Price Edict doubling: this is A.H.M. Jones's calculation from the Edict's rates, not a figure stated in the Edict. Say it was 'worked out' from the rates.",
+    "'Stadtluft macht frei': the slide already says the slogan is modern. The year-and-a-day rule varied from town to town and was not universal, hence 'many towns'.",
+    "Snow and the pump handle: cases were already falling when the handle came off. Snow's map supported the idea that cholera spreads through water, but full acceptance came years later.",
+    "Graunt: some argue William Petty helped write the Observations. Graunt is still the usual attribution.",
+    "Fall Line: the point is that cities sit where river travel stopped. Waterpower at the rapids also mattered."
+  ],
+  "urls": [],
+  "engine": "concepts",
+  "kicker": "Ideas",
+  "coverArt": {
+    "file": "art/commons-555076.jpg",
+    "key": "commons:555076",
+    "kind": "painting",
+    "title": "The Thames from the Terrace of Somerset House Looking Towards St. Paul's, c.1750",
+    "artist": "Giovanni Antonio Canal",
+    "date": "1750",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "frame",
+    "focus": [
+      0.35,
+      0.6
+    ]
+  },
+  "credits": "Images: Giovanni Antonio Canal, The Thames from the Terrace of Somerset House Looking Towards St. Paul's, c.1750 (1750); J. C. Richmond, Te Reinga, Falls of the Wairoa. Hawke's Bay (1867); Claude Lorrain, Seaport with the Embarkation of the Queen of Sheba (1648); Unknown typesetter, Bills of Mortality 1665 (1666); Alexander Joseph Daiwaille, Bauernhaus mit Kühen und Schafen (1866); Unknown artist Unknown artist, The Great Fire of London (1675); kitmasterbloke, Joseph Wright of Derby - An experiment on a bird with an air pump - 1768 (2025-04) [CC BY 2.0]. Via Wikimedia Commons. Photos: Dawid Tkocz on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 7",
+        "problem": "The heading \"The Map That Found the Pump\" and the body \"Dr John Snow marked the deaths on a map. They clustered around the Broad Street water pump, and the parish took off its handle\" put the events in the wrong order. Snow already suspected the pump. He persuaded the Board of Guardians on 7 September 1854 using his list of deaths, and the handle came off the next day. The famous dot map was drawn afterwards and published in the 1855 edition of his book. Historians of the episode regularly point out that the map did not find the pump.",
+        "severity": "medium",
+        "fix": "Retitle the slide \"The Pump and the Map\" and rewrite the body: \"When cholera hit Soho in 1854, Dr John Snow traced the deaths to the Broad Street water pump, and the parish took off its handle. The outbreak was already fading. His later map made the case unforgettable.\" (36 words)"
+      },
+      {
+        "where": "slide 6",
+        "problem": "The body is 41 words, one over the 40-word house limit.",
+        "severity": "low",
+        "fix": "Delete \"simply\": \"Owners rebuilt on their old plots.\" That brings it to 40 words."
+      },
+      {
+        "where": "caption",
+        "problem": "\"Landlords rebuilt the old one\" is looser than the slide, which correctly says \"owners\". Many people who rebuilt were freeholders or leaseholders, not landlords.",
+        "severity": "low",
+        "fix": "Change it to \"Property owners rebuilt the old one.\""
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}

@@ -305,7 +305,15 @@
     "commons:203176250",
     "commons:120641611",
     "commons:77761213",
-    "commons:81326529"
+    "commons:81326529",
+    "commons:555076",
+    "commons:22208382",
+    "commons:15494376",
+    "commons:170480823",
+    "commons:66335995",
+    "unsplash:O3jVn-yfgVc",
+    "commons:1303944",
+    "commons:163415632"
   ],
   "repliedComments": [],
   "drafts": {
@@ -487,7 +495,14 @@
       "createdAt": "2026-12-13T06:41:15.181Z",
       "telegramMessageId": 446,
       "approvedAt": "2026-12-13T06:54:57.743Z"
+    },
+    "20261214-063704": {
+      "status": "pending",
+      "engine": "concepts",
+      "title": "7 Old Ideas That Explain Cities",
+      "createdAt": "2026-12-14T06:39:41.671Z",
+      "telegramMessageId": 468
     }
   },
-  "lastScheduledDraft": "2026-12-13"
+  "lastScheduledDraft": "2026-12-14"
 }
