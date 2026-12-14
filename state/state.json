@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053208,
+  "telegramOffset": 187053209,
   "history": [
     {
       "id": "20261120-075030",
@@ -104,6 +104,13 @@
       "title": "Coins and Money",
       "engine": "difference",
       "publishedAt": "2026-12-13T06:54:57.743Z",
+      "manual": true
+    },
+    {
+      "id": "20261214-063704",
+      "title": "7 Old Ideas That Explain Cities",
+      "engine": "concepts",
+      "publishedAt": "2026-12-14T11:33:34.803Z",
       "manual": true
     }
   ],
@@ -497,11 +504,12 @@
       "approvedAt": "2026-12-13T06:54:57.743Z"
     },
     "20261214-063704": {
-      "status": "pending",
+      "status": "ready",
       "engine": "concepts",
       "title": "7 Old Ideas That Explain Cities",
       "createdAt": "2026-12-14T06:39:41.671Z",
-      "telegramMessageId": 468
+      "telegramMessageId": 468,
+      "approvedAt": "2026-12-14T11:33:34.803Z"
     }
   },
   "lastScheduledDraft": "2026-12-14"
