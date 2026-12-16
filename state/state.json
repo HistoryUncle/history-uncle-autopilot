@@ -320,7 +320,15 @@
     "commons:66335995",
     "unsplash:O3jVn-yfgVc",
     "commons:1303944",
-    "commons:163415632"
+    "commons:163415632",
+    "commons:50592857",
+    "unsplash:xzir-fCqSV8",
+    "unsplash:1ZZCQ19kKaQ",
+    "unsplash:N9VYOmX-cgs",
+    "unsplash:NVSzd_Wttd4",
+    "unsplash:GD2FxhKCbbI",
+    "unsplash:DvUDEzXgeXM",
+    "commons:176805246"
   ],
   "repliedComments": [],
   "drafts": {
@@ -510,7 +518,14 @@
       "createdAt": "2026-12-14T06:39:41.671Z",
       "telegramMessageId": 468,
       "approvedAt": "2026-12-14T11:33:34.803Z"
+    },
+    "20261216-063745": {
+      "status": "pending",
+      "engine": "rules",
+      "title": "7 Rules of a Roman Army Camp",
+      "createdAt": "2026-12-16T06:40:50.493Z",
+      "telegramMessageId": 489
     }
   },
-  "lastScheduledDraft": "2026-12-14"
+  "lastScheduledDraft": "2026-12-16"
 }

@@ -1,0 +1,247 @@
+{
+  "title": "7 Rules of a Roman Army Camp",
+  "dek": "How Rome built, guarded and dismantled a town every night",
+  "visual_style": "photo",
+  "cover_art_query": "Roman fort ruins Hadrian's Wall",
+  "art_fallbacks": [
+    "Roman legion relief",
+    "Roman fort ruins",
+    "Trajan's Column detail"
+  ],
+  "slides": [
+    {
+      "heading": "Build the Same Town Nightly",
+      "body": "On campaign, a legion built a fortified camp every evening. An advance party marked the commander's tent with a white flag, and everything else followed one fixed plan. Polybius says soldiers found their tents like citizens walking home.",
+      "source": "Polybius, *Histories* 6.27-41",
+      "art_query": "Trajan's Column Roman camp relief",
+      "art_alternatives": [
+        "Roman legionary camp reconstruction",
+        "Trajan's Column detail"
+      ],
+      "art": {
+        "file": "art/unsplash-xzir-fCqSV8.jpg",
+        "key": "unsplash:xzir-fCqSV8",
+        "kind": "photo",
+        "title": "group of men in brown and green camouflage uniform standing on gray sand during daytime",
+        "artist": "Photo by Heinz Schneider",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.4,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Leave 200 Feet of Nothing",
+      "body": "Between the rampart and the first tents, Polybius describes an empty band about 200 Roman feet wide. It let troops form up and march out, held captured cattle, and kept night javelins away from sleeping men.",
+      "source": "Polybius, *Histories* 6.31",
+      "art_query": "Roman fort rampart ditch",
+      "art_alternatives": [
+        "Housesteads Roman fort aerial",
+        "Roman fort earthworks"
+      ],
+      "art": {
+        "file": "art/unsplash-1ZZCQ19kKaQ.jpg",
+        "key": "unsplash:1ZZCQ19kKaQ",
+        "kind": "photo",
+        "title": "Ancient stone fortress walls with a grassy moat",
+        "artist": "Photo by Filipe Nobre",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Send the Password on Wood",
+      "body": "Each evening a soldier from the farthest tents collected a wooden tablet, the tessera, carrying the night's watchword. It passed from unit to unit and had to be back before dark. A missing tablet showed exactly who failed.",
+      "source": "Polybius, *Histories* 6.34",
+      "art_query": "Vindolanda wooden writing tablet",
+      "art_alternatives": [
+        "Roman wooden tablet",
+        "Roman writing tablet museum"
+      ],
+      "art": {
+        "file": "art/unsplash-N9VYOmX-cgs.jpg",
+        "key": "unsplash:N9VYOmX-cgs",
+        "kind": "photo",
+        "title": "A stone block sitting on top of a wooden table",
+        "artist": "Photo by Josh Withers",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Make Every Sentry Prove It",
+      "body": "Sentries received tokens. Through the night, cavalry patrols visited each post and collected them, with witnesses. A sentry found asleep faced the fustuarium: his comrades beat him with clubs, Polybius says usually to death.",
+      "source": "Polybius, *Histories* 6.35-37",
+      "art_query": "Roman fort gate tower reconstruction",
+      "art_alternatives": [
+        "Saalburg Roman fort gate",
+        "Roman watchtower ruins"
+      ],
+      "art": {
+        "file": "art/unsplash-NVSzd_Wttd4.jpg",
+        "key": "unsplash:NVSzd_Wttd4",
+        "kind": "photo",
+        "title": "a large brick tower with a flag on top of it",
+        "artist": "Photo by ben benjamin",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Punish the Unit, Not the Man",
+      "body": "If a whole unit fled, the commander could draw lots and execute one man in ten. This was decimation, and it was rare. Survivors ate barley instead of wheat and slept outside the camp's protection.",
+      "source": "Polybius, *Histories* 6.38",
+      "art_query": "Roman legionary helmet museum",
+      "art_alternatives": [
+        "Roman soldier statue",
+        "Roman legion armour display"
+      ],
+      "art": {
+        "file": "art/unsplash-GD2FxhKCbbI.jpg",
+        "key": "unsplash:GD2FxhKCbbI",
+        "kind": "photo",
+        "title": "A statue of a man holding a spear",
+        "artist": "Photo by Adrian Botica",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Reward Bravery Nobody Ordered",
+      "body": "Polybius notes prizes went to men who fought when nobody ordered it. Save a fellow citizen and you won a crown, later the famous oak-leaf civic crown. The man you saved honoured you like a father for life.",
+      "source": "Polybius, *Histories* 6.39",
+      "art_query": "Roman bust oak leaf crown",
+      "art_alternatives": [
+        "Augustus corona civica statue",
+        "marble Roman bust wreath"
+      ],
+      "art": {
+        "file": "art/unsplash-DvUDEzXgeXM.jpg",
+        "key": "unsplash:DvUDEzXgeXM",
+        "kind": "photo",
+        "title": "A marble bust of a woman with a crown",
+        "artist": "Photo by Ardalan Ameli",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Pack Up in Three Calls",
+      "body": "Josephus watched the army leave camp. First trumpet: strike tents. Second: load the mules. Third: march. A herald asked three times if they were ready, and the men shouted back, right hands raised.",
+      "source": "Josephus, *The Jewish War* 3.5",
+      "art_query": "Masada Roman siege camp",
+      "art_alternatives": [
+        "Roman siege camp ruins Israel",
+        "Roman cornu trumpet"
+      ],
+      "art": {
+        "file": "art/commons-176805246.jpg",
+        "key": "commons:176805246",
+        "kind": "painting",
+        "title": "138477 the northwestern roman camp PikiWiki Israel",
+        "artist": "יוסי רון",
+        "date": "2025",
+        "museum": "Wikimedia Commons",
+        "license": "CC BY 2.5",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "A Roman legion built a fortified town every evening, then burned what it left behind at dawn.\nOur best eyewitness is Polybius, a Greek hostage who rode with Roman commanders in the 2nd century BC. Some marching camps still show their ditches today, from Scotland to the desert around Masada.\nFurther reading: Polybius, *The Histories*; Josephus, *The Jewish War*; Adrian Goldsworthy, *The Complete Roman Army*.\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Polybius describes the mid-Republican camp of the 2nd century BC; imperial camps (Pseudo-Hyginus) differed. If challenged: 'This is the camp as Polybius saw it, layouts evolved later.'",
+    "200 feet is Polybius's figure for the intervallum; archaeological camps vary. Phrase as 'Polybius describes'.",
+    "Decimation was rare and attested only occasionally; the slide already says so.",
+    "Polybius does not name the crown as oak; the slide says 'later' the civic crown to stay safe.",
+    "Fustuarium being 'usually' fatal is Polybius's claim, attributed to him in the slide.",
+    "Josephus describes the 1st-century AD army, not Polybius's; both are sourced separately."
+  ],
+  "engine": "rules",
+  "kicker": "Principles",
+  "coverArt": {
+    "file": "art/commons-50592857.jpg",
+    "key": "commons:50592857",
+    "kind": "photo",
+    "title": "Hadrian's Wall-2007 4",
+    "artist": "User:Fryslan0109",
+    "date": "2007",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "fill",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  "credits": "Images: User:Fryslan0109, Hadrian's Wall-2007 4 (2007); יוסי רון, 138477 the northwestern roman camp PikiWiki Israel (2025) [CC BY 2.5]. Via Wikimedia Commons. Photos: Heinz Schneider, Filipe Nobre, Josh Withers, ben benjamin, Adrian Botica, Ardalan Ameli on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "dek",
+        "problem": "\"How Rome built, guarded and dismantled a town every night\" gets the timing wrong. The camp went up in the evening and came down the next morning when the army marched (slide 7, and 'at dawn' in the caption). Nobody dismantled it at night.",
+        "severity": "medium",
+        "fix": "\"How Rome built a town every evening, guarded it all night and tore it down at dawn\""
+      },
+      {
+        "where": "slide 6",
+        "problem": "\"later the famous oak-leaf civic crown\" suggests the crown only became oak after Polybius's time. Polybius just doesn't say what it was made of, while other sources (Pliny, Gellius) describe the corona civica as oak. 'Later' invents a change nobody records. 'Famous' is also close to a hype word.",
+        "severity": "medium",
+        "fix": "\"Save a fellow citizen and you won a crown, the one later writers call the oak-leaf civic crown.\""
+      },
+      {
+        "where": "slide 7",
+        "problem": "\"Josephus watched the army leave camp\" claims he was an eyewitness to this exact scene. In Jewish War 3.5 he gives a general account of Roman army routine. He did spend time with Titus's army later as a prisoner, but the passage isn't a first-hand report of one march.",
+        "severity": "medium",
+        "fix": "\"Josephus, who knew Titus's army from the inside, describes how it left camp.\""
+      },
+      {
+        "where": "caption",
+        "problem": "\"Some marching camps still show their ditches today, from Scotland to the desert around Masada.\" The Masada camps are siege camps with stone walls, not overnight marching camps with ditches. Lumping them together will draw a correction in the comments.",
+        "severity": "medium",
+        "fix": "\"Roman camps still mark the landscape today, from marching-camp ditches in Scotland to the stone siege camps around Masada.\""
+      },
+      {
+        "where": "caption",
+        "problem": "\"then burned what it left behind at dawn\" comes from Josephus (1st century AD), but the next sentence calls Polybius 'our best eyewitness', so readers will think Polybius said it. He doesn't.",
+        "severity": "low",
+        "fix": "\"A Roman legion built a fortified town every evening, and by Josephus's day it set fire to what was left when it marched out at dawn.\""
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}
