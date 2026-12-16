@@ -1,0 +1,275 @@
+{
+  "title": "Where to Start with the Roman Republic",
+  "dek": "Eight books, from first swipe to the seminar room",
+  "visual_style": "painting",
+  "cover_art_query": "Maccari Cicero Denounces Catiline",
+  "art_fallbacks": [
+    "Roman Senate painting",
+    "ancient Rome Forum painting",
+    "Roman Republic history painting"
+  ],
+  "slides": [
+    {
+      "heading": "Start Wide with Mary Beard",
+      "body": "Mary Beard's *SPQR* (2015) covers a thousand years, from Romulus to 212 CE, when Caracalla made almost every free man in the empire a citizen. Witty, sceptical, and honest about what we cannot know.",
+      "source": "Beard 2015",
+      "art_query": "Rubens Romulus and Remus",
+      "art_alternatives": [
+        "Capitoline she-wolf painting",
+        "founding of Rome painting"
+      ],
+      "art": {
+        "file": "art/commons-22491489.jpg",
+        "key": "commons:22491489",
+        "kind": "photo",
+        "title": "Romulus and Remus",
+        "artist": "Peter Paul Rubens",
+        "date": "1615 - 1616",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.45,
+          0.45
+        ]
+      }
+    },
+    {
+      "heading": "Then Read It Like a Thriller",
+      "body": "Tom Holland's *Rubicon* (2003) tells the Republic's last century as pure story: ambition, bribery, rivalry, and Caesar at the river. It hooked a whole generation of readers on Rome.",
+      "source": "Holland 2003",
+      "art_query": "Caesar crossing the Rubicon painting",
+      "art_alternatives": [
+        "Julius Caesar history painting",
+        "Roman general on horseback painting"
+      ],
+      "art": {
+        "file": "art/commons-101137022.jpg",
+        "key": "commons:101137022",
+        "kind": "photo",
+        "title": "Gustave Boulanger, Jules-César arrivé au Rubicon, 1854, Musée Picardie",
+        "artist": "Gustave Boulanger",
+        "date": "1854",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "heading": "The Storm Before Caesar",
+      "body": "Mike Duncan's *The Storm Before the Storm* (2017) covers 146 to 78 BC: the Gracchi brothers, Marius, Sulla. The man behind *The History of Rome* podcast shows that the norms broke long before the Republic did.",
+      "source": "Duncan 2017",
+      "art_query": "Kauffman Cornelia Mother of the Gracchi",
+      "art_alternatives": [
+        "Cornelia mother of Gracchi painting",
+        "Roman matron with children painting"
+      ],
+      "art": {
+        "file": "art/commons-85566653.jpg",
+        "key": "commons:85566653",
+        "kind": "painting",
+        "title": "Ca' Rezzonico - Cornelia madre dei Gracchi (Inv.039) - Alessandro Varotari",
+        "artist": "Didier Descouens",
+        "date": "2019",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.38,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Hear From a Greek Hostage",
+      "body": "Polybius arrived in Rome as a Greek hostage in 167 BC. His *Histories* ask how Rome conquered most of the known world in under 53 years. Book 6, on Rome's mixed constitution, was later read closely by John Adams.",
+      "source": "Polybius, 2nd c. BC",
+      "art_query": "Polybius stele relief",
+      "art_alternatives": [
+        "Carle Vernet Triumph of Aemilius Paulus",
+        "Roman triumph procession painting"
+      ],
+      "art": {
+        "file": "art/unsplash-_MBoNmjsTmw.jpg",
+        "key": "unsplash:_MBoNmjsTmw",
+        "kind": "photo",
+        "title": "a stone carving of a man and woman",
+        "artist": "Photo by Tugce Gul",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Follow the Land and Debt",
+      "body": "P. A. Brunt's *Social Conflicts in the Roman Republic* (1971) is short and unsentimental. It follows land, debt, grain and soldiers' pay, and asks who actually suffered while senators made speeches.",
+      "source": "Brunt 1971",
+      "art_query": "Roman peasants countryside painting",
+      "art_alternatives": [
+        "Roman Campagna shepherds painting",
+        "Italian farmers classical landscape"
+      ],
+      "art": {
+        "file": "art/commons-115545947.jpg",
+        "key": "commons:115545947",
+        "kind": "photo",
+        "title": "Tête de paysan de la campagne romaine Head of a Peasant from the Roman Countryside (Giacom",
+        "artist": "Jean-Léon Gérôme",
+        "date": "1843",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Classic That Changed Everything",
+      "body": "Ronald Syme published *The Roman Revolution* in 1939, with dictators ruling Europe. He read Augustus as a faction boss and called the Roman constitution a screen and a sham. By tracing families and networks, he changed the field.",
+      "source": "Syme 1939",
+      "art_query": "Augustus of Prima Porta",
+      "art_alternatives": [
+        "Augustus marble statue",
+        "Roman emperor portrait bust"
+      ],
+      "art": {
+        "file": "art/commons-388210.jpg",
+        "key": "commons:388210",
+        "kind": "painting",
+        "title": "Statue-Augustus",
+        "artist": "Till Niermann",
+        "date": "2007",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Case Against Inevitable Doom",
+      "body": "Erich Gruen's *The Last Generation of the Roman Republic* (1974) pushes back. Courts sat, elections ran, the Senate kept working. On his reading, the Republic did not die of old age. Civil war killed it.",
+      "source": "Gruen 1974",
+      "art_query": "Maccari Roman Senate fresco",
+      "art_alternatives": [
+        "Roman senators debate painting",
+        "Palazzo Madama Senate fresco"
+      ],
+      "art": {
+        "file": "art/aic-100350.jpg",
+        "key": "aic:100350",
+        "kind": "painting",
+        "title": "Chariot Race",
+        "artist": "Jean Léon Gérôme",
+        "date": "1876",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Finish With Many Republics",
+      "body": "Harriet Flower's *Roman Republics* (2010) argues there was never just one. She counts several distinct republics and suggests the classic one was already gone by Sulla's era. A perfect last read: it reorders everything before it.",
+      "source": "Flower 2010",
+      "art_query": "Sulla marble bust Munich",
+      "art_alternatives": [
+        "Roman Republican portrait bust",
+        "Roman statesman marble head"
+      ],
+      "art": {
+        "file": "art/commons-62268163.jpg",
+        "key": "commons:62268163",
+        "kind": "photo",
+        "title": "Bust of Sulla (loan from Ny Carlsberg Glyptotek) - Glyptothek - Munich - Germany 2017",
+        "artist": "José Luiz",
+        "date": "2017-07",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    }
+  ],
+  "caption": "Ronald Syme published his great book on Augustus in 1939, while Europe watched dictators rise.\n\nThat timing is no accident, and it is a good reminder that every history of Rome is also a portrait of its own decade. Read these in order and you will feel the arguments shift under you. Gruen answers Syme. Flower questions the very idea of one Republic.\n\nFurther reading: Mary Beard, *SPQR*; Ronald Syme, *The Roman Revolution*; Harriet Flower, *Roman Republics*\n\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Polybius and John Adams: Adams discussed Polybius in his Defence of the Constitutions; keep it as 'read closely by' rather than claiming direct constitutional influence.",
+    "Syme's 'screen and a sham' is his own opening-chapter line about the constitution; if challenged, note it is paraphrased from his famous sentence, not a quote from an ancient source.",
+    "Flower's periodisation: she sees the traditional republic of the nobles broken in Sulla's era, with Sulla's own order a separate, short-lived republic. Say 'suggests', not 'proves'.",
+    "Polybius' 53 years: his own framing (roughly 220 to 167 BC); attribute it to him rather than stating it as fact.",
+    "Gruen's thesis is debated; framing it as 'on his reading' keeps it fair."
+  ],
+  "engine": "reading-path",
+  "kicker": "A Reading Path",
+  "coverArt": {
+    "file": "art/commons-132651272.jpg",
+    "key": "commons:132651272",
+    "kind": "photo",
+    "title": "Cicerone denuncia Catilina Cicero Denounces Catiline",
+    "artist": "Cesare Maccari",
+    "date": "1889",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "frame",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  "credits": "Images: Cesare Maccari, Cicerone denuncia Catilina Cicero Denounces Catiline (1889); Peter Paul Rubens, Romulus and Remus (1615 - 1616); Gustave Boulanger, Gustave Boulanger, Jules-César arrivé au Rubicon, 1854, Musée Picardie (1854); Didier Descouens, Ca' Rezzonico - Cornelia madre dei Gracchi (Inv.039) - Alessandro Varotari (2019); Jean-Léon Gérôme, Tête de paysan de la campagne romaine Head of a Peasant from the Roman Countryside (Giacom (1843); Till Niermann, Statue-Augustus (2007); Jean Léon Gérôme, Chariot Race (1876); José Luiz, Bust of Sulla (loan from Ny Carlsberg Glyptotek) - Glyptothek - Munich - Germany 2017 (2017-07). Via Wikimedia Commons, Art Institute of Chicago. Photos: Tugce Gul on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 1",
+        "problem": "\"made almost every free man in the empire a citizen\" is wrong. The Constitutio Antoniniana of 212 CE covered free inhabitants, women included, not just men. Beard herself puts it in terms of free inhabitants.",
+        "severity": "medium",
+        "fix": "\"when Caracalla made almost every free inhabitant of the empire a citizen.\""
+      },
+      {
+        "where": "slide 2",
+        "problem": "\"It hooked a whole generation of readers on Rome\" is a sweeping claim with no source behind it.",
+        "severity": "medium",
+        "fix": "\"It became a bestseller and pulled many new readers into Rome.\""
+      },
+      {
+        "where": "slides 1, 3, 4, 6 and caption",
+        "problem": "The dating style is mixed. Slide 1 uses \"212 CE\" but slides 3 and 4 use \"BC\". Pick one system and use it everywhere.",
+        "severity": "low",
+        "fix": "Change slide 1 to \"AD 212\", or change every \"BC\" to \"BCE\"."
+      },
+      {
+        "where": "slide 6 heading",
+        "problem": "\"The Classic That Changed Everything\" overstates it and reads as hype. The body's more modest \"he changed the field\" is accurate.",
+        "severity": "low",
+        "fix": "\"The Classic That Changed the Field\""
+      },
+      {
+        "where": "caption",
+        "problem": "\"That timing is no accident\" asserts intent. Most scholars agree Syme wrote with 1930s dictatorships in mind, but a gentler wording is safer.",
+        "severity": "low",
+        "fix": "\"That timing shows in every chapter\""
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}

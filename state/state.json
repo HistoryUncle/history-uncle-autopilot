@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053209,
+  "telegramOffset": 187053210,
   "history": [
     {
       "id": "20261120-075030",
@@ -328,7 +328,16 @@
     "unsplash:NVSzd_Wttd4",
     "unsplash:GD2FxhKCbbI",
     "unsplash:DvUDEzXgeXM",
-    "commons:176805246"
+    "commons:176805246",
+    "commons:132651272",
+    "commons:22491489",
+    "commons:101137022",
+    "commons:85566653",
+    "unsplash:_MBoNmjsTmw",
+    "commons:115545947",
+    "commons:388210",
+    "aic:100350",
+    "commons:62268163"
   ],
   "repliedComments": [],
   "drafts": {
@@ -520,11 +529,18 @@
       "approvedAt": "2026-12-14T11:33:34.803Z"
     },
     "20261216-063745": {
-      "status": "pending",
+      "status": "rejected",
       "engine": "rules",
       "title": "7 Rules of a Roman Army Camp",
       "createdAt": "2026-12-16T06:40:50.493Z",
       "telegramMessageId": 489
+    },
+    "20261216-064203": {
+      "status": "pending",
+      "engine": "reading-path",
+      "title": "Where to Start with the Roman Republic",
+      "createdAt": "2026-12-16T06:44:57.637Z",
+      "telegramMessageId": 501
     }
   },
   "lastScheduledDraft": "2026-12-16"
