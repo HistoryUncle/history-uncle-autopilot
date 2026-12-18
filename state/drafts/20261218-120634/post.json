@@ -1,0 +1,266 @@
+{
+  "title": "What Bagehot Knew About Bank Panics",
+  "dek": "Victorian London worked out how to stop a bank run",
+  "visual_style": "painting",
+  "cover_art_query": "Bank of England Threadneedle Street painting",
+  "art_fallbacks": [
+    "Victorian London City painting",
+    "Bank of England 19th century",
+    "Victorian banker portrait"
+  ],
+  "slides": [
+    {
+      "heading": "The Day Lombard Street Froze",
+      "body": "On 10 May 1866 Overend, Gurney and Co, the City's giant discount house, stopped paying. The next day, Black Friday, crowds jammed Lombard Street. The Bank of England raised its rate to 10 per cent.",
+      "source": "Kindleberger 1978",
+      "art_query": "Lombard Street London Victorian",
+      "art_alternatives": [
+        "City of London street 1860s",
+        "Victorian London crowd street painting"
+      ],
+      "art": {
+        "file": "art/aic-20684.jpg",
+        "key": "aic:20684",
+        "kind": "painting",
+        "title": "Paris Street; Rainy Day",
+        "artist": "Gustave Caillebotte",
+        "date": "1877",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Editor Who Explained It",
+      "body": "Walter Bagehot, banker's son and editor of *The Economist*, drew on the panic in a book: *Lombard Street* (1873). His thesis was blunt and very quotable: money will not manage itself.",
+      "source": "Bagehot 1873",
+      "art_query": "Walter Bagehot portrait",
+      "art_alternatives": [
+        "Victorian gentleman portrait",
+        "Victorian journalist portrait"
+      ],
+      "art": {
+        "file": "art/aic-89626.jpg",
+        "key": "aic:89626",
+        "kind": "painting",
+        "title": "Toning the Bell",
+        "artist": "Walter Shirlaw",
+        "date": "1874",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Thornton Got There First",
+      "body": "Seventy years earlier, the banker and MP Henry Thornton argued that in a panic the Bank should support the whole system, not rescue every failing firm. Bagehot built on *Paper Credit of Great Britain* (1802).",
+      "source": "Thornton 1802",
+      "art_query": "Henry Thornton banker portrait",
+      "art_alternatives": [
+        "Georgian banker portrait",
+        "Regency gentleman portrait"
+      ],
+      "art": {
+        "file": "art/commons-200801464.jpg",
+        "key": "commons:200801464",
+        "kind": "painting",
+        "title": "Henry Sykes Thornton",
+        "artist": "artist William Beechey",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.33
+        ]
+      }
+    },
+    {
+      "heading": "1825: Lend By Every Means",
+      "body": "In the panic of 1825 the Bank finally opened its purse. A director, Jeremiah Harman, later told Parliament they lent in ways they had never tried before. The story goes that a forgotten box of old one-pound notes helped.",
+      "source": "Bagehot 1873",
+      "art_query": "Bank of England interior Regency",
+      "art_alternatives": [
+        "Bank of England Soane",
+        "Regency London bank painting"
+      ],
+      "art": {
+        "file": "art/commons-554766.jpg",
+        "key": "commons:554766",
+        "kind": "painting",
+        "title": "Aerial cutaway view of Soane's Bank of England by JM Gandy 1830",
+        "artist": "Unknown artist",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.4,
+          0.5
+        ]
+      }
+    },
+    {
+      "heading": "Breaking the Rulebook",
+      "body": "Peel's Bank Charter Act of 1844 capped how many notes the Bank could issue. In 1847, 1857 and 1866 the government suspended it by letter. Often the mere promise of extra cash calmed the City.",
+      "source": "Bank Charter Act 1844",
+      "art_query": "Robert Peel portrait",
+      "art_alternatives": [
+        "Sir Robert Peel painting",
+        "Victorian statesman portrait"
+      ],
+      "art": {
+        "file": "art/commons-114857687.jpg",
+        "key": "commons:114857687",
+        "kind": "photo",
+        "title": "Robert Peel portrait glass slide PN2022 00144",
+        "artist": "Frederick Bromley",
+        "date": "1841",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.2
+        ]
+      }
+    },
+    {
+      "heading": "Lend Freely, Charge Dearly",
+      "body": "Bagehot's cure: in a panic, lend early and freely to sound borrowers against good security, but at a high rate. He called that rate a fine on unreasonable timidity. Dear money was cheaper than a panic.",
+      "source": "Bagehot 1873",
+      "art_query": "Victorian banking hall painting",
+      "art_alternatives": [
+        "19th century bank counter",
+        "Victorian clerk ledger painting"
+      ],
+      "art": {
+        "file": "art/aic-57854.jpg",
+        "key": "aic:57854",
+        "kind": "painting",
+        "title": "Shipwreck",
+        "artist": "After Eugène Isabey",
+        "date": "19th century",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.55,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Beware of Two Per Cent",
+      "body": "Bagehot also explained how bubbles form. When safe returns fall too low, savers chase wild schemes. As the saying he quoted went: John Bull can stand many things, but he cannot stand two per cent.",
+      "source": "Bagehot 1873",
+      "art_query": "John Bull Victorian caricature",
+      "art_alternatives": [
+        "Victorian stock exchange painting",
+        "Royal Exchange London painting"
+      ],
+      "art": {
+        "file": "art/aic-94841.jpg",
+        "key": "aic:94841",
+        "kind": "painting",
+        "title": "The Song of the Lark",
+        "artist": "Jules Breton",
+        "date": "1884",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "Still the Playbook",
+      "body": "In 2008 central bankers, Ben Bernanke among them, openly invoked Bagehot. Economists still argue how faithfully: modern rescues lent against shakier collateral, at low rates, to firms Bagehot might have let fail.",
+      "source": "Bernanke 2015",
+      "art_query": "Bank of England exterior",
+      "art_alternatives": [
+        "Threadneedle Street Bank of England",
+        "City of London bank building"
+      ],
+      "art": {
+        "file": "art/unsplash-1DB6JNrVMaI.jpg",
+        "key": "unsplash:1DB6JNrVMaI",
+        "kind": "photo",
+        "title": "A classic, ornate building under a clear, blue sky",
+        "artist": "Photo by Ollie Singleton",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.6,
+          0.4
+        ]
+      }
+    }
+  ],
+  "caption": "In 1866 one London discount house failed, and the Bank of England's rate shot to 10 per cent.\nThe partners of Overend, Gurney were later tried for fraud and acquitted. Bagehot, meanwhile, also wrote *The English Constitution* and died in 1877, aged just 51. His slim book on the money market has outlived nearly everything else written about Victorian finance.\nFurther reading: Walter Bagehot, *Lombard Street*; Charles Kindleberger, *Manias, Panics, and Crashes*; Henry Thornton, *Paper Credit of Great Britain*.\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Black Friday dating: Overend, Gurney suspended on Thursday 10 May 1866; the panic day was Friday 11 May. Keep the two days distinct.",
+    "The box of one-pound notes in 1825 is a well-known anecdote but thinly sourced; keep 'the story goes'.",
+    "Bank Charter Act suspensions: only in 1857 was the legal note limit actually exceeded; in 1847 and 1866 the letter alone calmed markets. Wording says 'often', which is defensible.",
+    "'Lend freely at a high rate against good collateral' is a later summary of Bagehot, not his exact words; the slide paraphrases. 'Fine on unreasonable timidity' is in Lombard Street.",
+    "The John Bull and two per cent line is a saying Bagehot quotes in Lombard Street ('as they say'), not his own coinage; the slide now presents it as a quoted saying. The slide describes a general pattern, not a specific bubble.",
+    "Lombard Street covers the whole London money market; 1866 is one example among several, hence 'drew on the panic'.",
+    "Whether the 2008 interventions followed Bagehot is contested mainly among economists and central bankers; the slide frames it as their debate and cites Bernanke's *The Courage to Act* (2015). Paul Tucker's 2014 work on the lender of last resort is an alternative source."
+  ],
+  "engine": "lessons",
+  "kicker": "Lessons",
+  "coverArt": {
+    "file": "art/aic-16584.jpg",
+    "key": "aic:16584",
+    "kind": "painting",
+    "title": "Houses of Parliament, London",
+    "artist": "Claude Monet",
+    "date": "1900–1",
+    "museum": "Art Institute of Chicago",
+    "fit": "fill",
+    "focus": [
+      0.45,
+      0.35
+    ]
+  },
+  "credits": "Images: Claude Monet, Houses of Parliament, London (1900–1); Gustave Caillebotte, Paris Street; Rainy Day (1877); Walter Shirlaw, Toning the Bell (1874); artist William Beechey, Henry Sykes Thornton; Unknown artist, Aerial cutaway view of Soane's Bank of England by JM Gandy 1830; Frederick Bromley, Robert Peel portrait glass slide PN2022 00144 (1841); After Eugène Isabey, Shipwreck (19th century); Jules Breton, The Song of the Lark (1884). Via Art Institute of Chicago, Wikimedia Commons. Photos: Ollie Singleton on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 3",
+        "problem": "\"Bagehot built on *Paper Credit of Great Britain* (1802)\" claims direct influence. Lombard Street does not cite Thornton, and historians disagree over how much Bagehot drew on him. Thornton is usually described as a precursor that Bagehot arrived at independently or rediscovered. Stating it as a direct line of influence is overclaiming.",
+        "severity": "medium",
+        "fix": "Change to: \"Bagehot's rule echoed *Paper Credit of Great Britain* (1802), though he never credited it.\" Or: \"Bagehot later reached much the same rule.\""
+      },
+      {
+        "where": "slide 5",
+        "problem": "\"capped how many notes the Bank could issue\" is inaccurate. The 1844 Act did not cap total notes. It capped the fiduciary issue, meaning notes not backed by gold (about £14 million at first). Any notes above that had to be covered by gold. An expert would correct this in the comments.",
+        "severity": "medium",
+        "fix": "Change to: \"Peel's Bank Charter Act of 1844 capped how many notes the Bank could issue without gold behind them.\" Then cut \"Often\" to \"Usually\" or keep it, so the body stays at 40 words or fewer."
+      },
+      {
+        "where": "caption",
+        "problem": "\"has outlived nearly everything else written about Victorian finance\" is an unsourced superlative.",
+        "severity": "medium",
+        "fix": "Change to: \"His slim book on the money market is still read by central bankers 150 years on.\""
+      },
+      {
+        "where": "slide 6",
+        "problem": "\"to sound borrowers\" moves Bagehot's test from the collateral to the borrower. His rule was to lend to anyone who brings good security. Whether the borrower was solvent is a later gloss, and it is debated.",
+        "severity": "low",
+        "fix": "Change to: \"lend early and freely to anyone with good security, but at a high rate.\""
+      }
+    ]
+  },
+  "links": [],
+  "rev": 1
+}

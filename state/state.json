@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053212,
+  "telegramOffset": 187053213,
   "history": [
     {
       "id": "20261120-075030",
@@ -353,7 +353,16 @@
     "unsplash:cznqWD5zI1w",
     "unsplash:P7y_YnqpKx8",
     "commons:115360044",
-    "unsplash:guFjW-4kjCc"
+    "unsplash:guFjW-4kjCc",
+    "aic:16584",
+    "aic:20684",
+    "aic:89626",
+    "commons:200801464",
+    "commons:554766",
+    "commons:114857687",
+    "aic:57854",
+    "aic:94841",
+    "unsplash:1DB6JNrVMaI"
   ],
   "repliedComments": [],
   "drafts": {
@@ -560,11 +569,18 @@
       "approvedAt": "2026-12-16T07:25:27.775Z"
     },
     "20261218-063700": {
-      "status": "pending",
+      "status": "rejected",
       "engine": "rules",
       "title": "7 Rules of a Byzantine Market",
       "createdAt": "2026-12-18T06:40:35.066Z",
       "telegramMessageId": 537
+    },
+    "20261218-120634": {
+      "status": "pending",
+      "engine": "lessons",
+      "title": "What Bagehot Knew About Bank Panics",
+      "createdAt": "2026-12-18T12:10:27.442Z",
+      "telegramMessageId": 549
     }
   },
   "lastScheduledDraft": "2026-12-18"
