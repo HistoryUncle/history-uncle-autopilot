@@ -1,0 +1,253 @@
+{
+  "title": "7 Rules of a Byzantine Market",
+  "title_lead": "Constantinople, around 912:",
+  "dek": "The emperor's rulebook for silk, coins, bread and perfume",
+  "visual_style": "photo",
+  "cover_art_query": "Hagia Sophia Leo VI mosaic",
+  "art_fallbacks": [
+    "Hagia Sophia interior light",
+    "Byzantine mosaic gold",
+    "Istanbul Golden Horn dawn"
+  ],
+  "slides": [
+    {
+      "heading": "The Palace Wrote the Shop Manual",
+      "body": "Around 912, the government of Leo VI issued a rulebook for Constantinople's trades. The city prefect, the eparch, enforced it. It covered about twenty guilds, from silk dealers to bakers. A shop manual, written by the palace.",
+      "art_query": "Hagia Sophia narthex emperor mosaic",
+      "art_alternatives": [
+        "Byzantine emperor mosaic",
+        "Hagia Sophia interior light"
+      ],
+      "source": "*Book of the Eparch*",
+      "art": {
+        "file": "art/commons-123881719.jpg",
+        "key": "commons:123881719",
+        "kind": "photo",
+        "title": "Byzantine Emperor Alexandros (912 – 913) 10th century",
+        "artist": "Unknown artist",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.45,
+          0.2
+        ]
+      }
+    },
+    {
+      "heading": "Notaries Must Know Law by Heart",
+      "body": "Want to draft contracts? First, an exam. Candidates had to know the forty titles of the legal handbook by heart and be familiar with the sixty books of the *Basilika*. Good handwriting and a sound character were also required.",
+      "art_query": "Byzantine Greek manuscript page",
+      "art_alternatives": [
+        "medieval Greek law manuscript",
+        "old parchment manuscript"
+      ],
+      "source": "*Book of the Eparch*, notaries",
+      "art": {
+        "file": "art/commons-108676960.jpg",
+        "key": "commons:108676960",
+        "kind": "photo",
+        "title": "Minuscule 106",
+        "artist": "anonymous",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "One Man, One Trade",
+      "body": "The silk business was split into separate guilds: raw silk dealers, spinners, dyers, garment sellers. You stayed in your lane. Crossing into another guild's work could cost you your membership. Specialisation, enforced by law.",
+      "art_query": "Byzantine silk textile fragment",
+      "art_alternatives": [
+        "medieval silk fabric museum",
+        "silk cocoons and thread"
+      ],
+      "source": "*Book of the Eparch*, silk guilds",
+      "art": {
+        "file": "art/commons-60949396.jpg",
+        "key": "commons:60949396",
+        "kind": "photo",
+        "title": "Textile Fragment",
+        "artist": "Unknown artist",
+        "date": "750-00",
+        "museum": "Wikimedia Commons",
+        "license": "CC0",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Respect the Emperor's Gold",
+      "body": "Money changers were told to accept genuine imperial coins and report counterfeits. The empire's gold solidus was the trusted coin of the Mediterranean for centuries. Its reputation was worth more than any single deal.",
+      "art_query": "Byzantine gold solidus coin",
+      "art_alternatives": [
+        "Byzantine gold coin museum",
+        "ancient gold coins close up"
+      ],
+      "source": "*Book of the Eparch*, money changers",
+      "art": {
+        "file": "art/commons-60918989.jpg",
+        "key": "commons:60918989",
+        "kind": "painting",
+        "title": "Gold Solidus of Justinian I (527–65)",
+        "artist": "Unknown artist",
+        "date": "538-565",
+        "museum": "Wikimedia Commons",
+        "license": "CC0",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.45
+        ]
+      }
+    },
+    {
+      "heading": "The Purple Stays in the City",
+      "body": "The finest purple silks were 'forbidden goods', not for export. In 968 the envoy Liudprand of Cremona tried to leave with some. Customs officers searched his luggage and took them. He complained bitterly in writing.",
+      "art_query": "Tyrian purple silk Byzantine",
+      "art_alternatives": [
+        "purple silk fabric folds",
+        "Byzantine textile museum"
+      ],
+      "source": "Liudprand, *Embassy to Constantinople*",
+      "art": {
+        "file": "art/unsplash-cznqWD5zI1w.jpg",
+        "key": "unsplash:cznqWD5zI1w",
+        "kind": "photo",
+        "title": "purple textile on white textile",
+        "artist": "Photo by Agnivesh Jayadeep",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Foreigners Get Three Months",
+      "body": "Visiting merchants lodged in official inns and were watched. The rules capped their stay at three months, then they had to sell up and leave. Welcome to trade, the message ran, not to settle in.",
+      "art_query": "Golden Horn Istanbul harbour",
+      "art_alternatives": [
+        "Bosphorus ships morning",
+        "Istanbul sea walls"
+      ],
+      "source": "*Book of the Eparch*, foreign traders",
+      "art": {
+        "file": "art/unsplash-P7y_YnqpKx8.jpg",
+        "key": "unsplash:P7y_YnqpKx8",
+        "kind": "photo",
+        "title": "Silhouetted boat on water against a vibrant orange sunset sky",
+        "artist": "Photo by Jan Ledermann",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.6
+        ]
+      }
+    },
+    {
+      "heading": "Perfumers Must Smell Sweet",
+      "body": "Perfume sellers were assigned shops near the palace's great bronze gate, the Chalke. The reason, according to the text: so the fragrance would rise to the icon of Christ there and the palace entrance. Urban planning by nose.",
+      "art_query": "Byzantine perfume flask glass",
+      "art_alternatives": [
+        "ancient glass perfume bottle",
+        "spices and incense market"
+      ],
+      "source": "*Book of the Eparch*, perfumers",
+      "art": {
+        "file": "art/commons-115360044.jpg",
+        "key": "commons:115360044",
+        "kind": "photo",
+        "title": "Amphora-shaped perfume bottle",
+        "artist": "Unknown artist",
+        "date": "1390-1336",
+        "museum": "Wikimedia Commons",
+        "license": "CC0",
+        "fit": "fill",
+        "focus": [
+          0.48,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Bread Prices Come From Above",
+      "body": "The eparch set bread prices in step with the price of grain. In return, bakers were spared public duties and their animals could not be requisitioned. A capital that ran short of bread could riot.",
+      "art_query": "Byzantine bread stamp",
+      "art_alternatives": [
+        "rustic bread loaves old oven",
+        "wheat field golden light"
+      ],
+      "source": "*Book of the Eparch*, bakers",
+      "art": {
+        "file": "art/unsplash-guFjW-4kjCc.jpg",
+        "key": "unsplash:guFjW-4kjCc",
+        "kind": "photo",
+        "title": "A rustic loaf of sourdough bread on a wooden board",
+        "artist": "Photo by Diego Arenas de Rodrigo",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.45,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "In 968 Byzantine customs searched a foreign ambassador's bags and took the purple silk he'd bought.\nThe *Book of the Eparch* survives in just one manuscript, found in Geneva in the 1890s. It shows a medieval city managing prices, quality and foreigners with surprising care. People think of Byzantium as all court intrigue. Its markets ran on paperwork.\nFurther reading: Angeliki Laiou and Cécile Morrisson, *The Byzantine Economy*; Judith Herrin, *Byzantium: The Surprising Life of a Medieval Empire*\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Date and attribution: the Book of the Eparch is usually dated around 911 to 912 and tied to Leo VI, but parts may be later additions. Say 'around 912' and 'issued under Leo VI'.",
+    "Number of guilds: editions count roughly 19 to 22 chapters/trades. 'About twenty' is safe.",
+    "Notaries' exam: the text asks for knowledge of the 40 titles of the Procheiron/handbook and the 60 books of the Basilika. If challenged, point to chapter 1 of the Book of the Eparch.",
+    "Three-month stay limit applies to foreign merchants in the mitata (official inns); some argue it applied to specific groups (e.g. Syrian traders). Defend with 'the rules capped their stay'.",
+    "Liudprand 968: well attested in his Relatio/Legatio, the confiscation of purple cloths at departure. Avoid claiming exact quantities.",
+    "Single manuscript found in Geneva by Jules Nicole, published 1893. If contested, say 'survives in a single manuscript, published in the 1890s'.",
+    "Bread price link to grain is documented; avoid citing exact profit margins."
+  ],
+  "engine": "rules",
+  "kicker": "Principles",
+  "coverArt": {
+    "file": "art/commons-24027371.jpg",
+    "key": "commons:24027371",
+    "kind": "photo",
+    "title": "Hagia Sophia Imperial Gate mosaic",
+    "artist": "Photograph: Myrabella",
+    "date": "2012-11",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "fill",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  "credits": "Images: Photograph: Myrabella, Hagia Sophia Imperial Gate mosaic (2012-11); Unknown artist, Byzantine Emperor Alexandros (912 – 913) 10th century; anonymous, Minuscule 106; Unknown artist, Textile Fragment (750-00); Unknown artist, Gold Solidus of Justinian I (527–65) (538-565); Unknown artist, Amphora-shaped perfume bottle (1390-1336). Via Wikimedia Commons. Photos: Agnivesh Jayadeep, Jan Ledermann, Diego Arenas de Rodrigo on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 3",
+        "problem": "The list \"raw silk dealers, spinners, dyers, garment sellers\" includes a separate dyers' guild, and the Book of the Eparch has none. The silk trades it regulates are the raw silk dealers (metaxopratai), the raw silk processors (katartarioi), the silk weavers and makers (serikarioi, who also did the dyeing), the silk garment dealers (vestiopratai) and the dealers in imported Syrian silks (prandiopratai). A specialist would call out \"dyers\" as wrong.",
+        "severity": "medium",
+        "fix": "Change the sentence to: \"The silk business was split into separate guilds: raw silk dealers, silk processors, weavers, garment sellers.\" That brings the slide to 34 words, still within the limit."
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}

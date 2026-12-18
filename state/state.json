@@ -344,7 +344,16 @@
     "commons:115545947",
     "commons:388210",
     "aic:100350",
-    "commons:62268163"
+    "commons:62268163",
+    "commons:24027371",
+    "commons:123881719",
+    "commons:108676960",
+    "commons:60949396",
+    "commons:60918989",
+    "unsplash:cznqWD5zI1w",
+    "unsplash:P7y_YnqpKx8",
+    "commons:115360044",
+    "unsplash:guFjW-4kjCc"
   ],
   "repliedComments": [],
   "drafts": {
@@ -549,7 +558,14 @@
       "createdAt": "2026-12-16T06:44:57.637Z",
       "telegramMessageId": 501,
       "approvedAt": "2026-12-16T07:25:27.775Z"
+    },
+    "20261218-063700": {
+      "status": "pending",
+      "engine": "rules",
+      "title": "7 Rules of a Byzantine Market",
+      "createdAt": "2026-12-18T06:40:35.066Z",
+      "telegramMessageId": 524
     }
   },
-  "lastScheduledDraft": "2026-12-16"
+  "lastScheduledDraft": "2026-12-18"
 }
