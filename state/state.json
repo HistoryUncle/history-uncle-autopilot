@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053213,
+  "telegramOffset": 187053214,
   "history": [
     {
       "id": "20261120-075030",
@@ -118,6 +118,13 @@
       "title": "Where to Start with the Roman Republic",
       "engine": "reading-path",
       "publishedAt": "2026-12-16T07:25:27.775Z",
+      "manual": true
+    },
+    {
+      "id": "20261218-120634",
+      "title": "What Bagehot Knew About Bank Panics",
+      "engine": "lessons",
+      "publishedAt": "2026-12-18T15:24:31.538Z",
       "manual": true
     }
   ],
@@ -576,11 +583,12 @@
       "telegramMessageId": 537
     },
     "20261218-120634": {
-      "status": "pending",
+      "status": "ready",
       "engine": "lessons",
       "title": "What Bagehot Knew About Bank Panics",
       "createdAt": "2026-12-18T12:10:27.442Z",
-      "telegramMessageId": 549
+      "telegramMessageId": 549,
+      "approvedAt": "2026-12-18T15:24:31.538Z"
     }
   },
   "lastScheduledDraft": "2026-12-18"
