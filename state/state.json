@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053211,
+  "telegramOffset": 187053212,
   "history": [
     {
       "id": "20261120-075030",
@@ -564,7 +564,7 @@
       "engine": "rules",
       "title": "7 Rules of a Byzantine Market",
       "createdAt": "2026-12-18T06:40:35.066Z",
-      "telegramMessageId": 524
+      "telegramMessageId": 537
     }
   },
   "lastScheduledDraft": "2026-12-18"

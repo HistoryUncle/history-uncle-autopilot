@@ -3,7 +3,7 @@
   "title_lead": "Constantinople, around 912:",
   "dek": "The emperor's rulebook for silk, coins, bread and perfume",
   "visual_style": "photo",
-  "cover_art_query": "Hagia Sophia Leo VI mosaic",
+  "cover_art_query": "Hagia Sophia dome golden light",
   "art_fallbacks": [
     "Hagia Sophia interior light",
     "Byzantine mosaic gold",
@@ -62,7 +62,7 @@
     },
     {
       "heading": "One Man, One Trade",
-      "body": "The silk business was split into separate guilds: raw silk dealers, spinners, dyers, garment sellers. You stayed in your lane. Crossing into another guild's work could cost you your membership. Specialisation, enforced by law.",
+      "body": "The silk business was split into separate guilds: raw silk dealers, silk processors, weavers, garment sellers. You stayed in your lane. Crossing into another guild's work could cost you your membership. Specialisation, enforced by law.",
       "art_query": "Byzantine silk textile fragment",
       "art_alternatives": [
         "medieval silk fabric museum",
@@ -213,6 +213,7 @@
     "Date and attribution: the Book of the Eparch is usually dated around 911 to 912 and tied to Leo VI, but parts may be later additions. Say 'around 912' and 'issued under Leo VI'.",
     "Number of guilds: editions count roughly 19 to 22 chapters/trades. 'About twenty' is safe.",
     "Notaries' exam: the text asks for knowledge of the 40 titles of the Procheiron/handbook and the 60 books of the Basilika. If challenged, point to chapter 1 of the Book of the Eparch.",
+    "Silk guilds: the text has no separate dyers' guild. The silk trades are raw silk dealers (metaxopratai), processors (katartarioi), weavers/makers (serikarioi, who also dyed), garment dealers (vestiopratai) and dealers in Syrian silks (prandiopratai).",
     "Three-month stay limit applies to foreign merchants in the mitata (official inns); some argue it applied to specific groups (e.g. Syrian traders). Defend with 'the rules capped their stay'.",
     "Liudprand 968: well attested in his Relatio/Legatio, the confiscation of purple cloths at departure. Avoid claiming exact quantities.",
     "Single manuscript found in Geneva by Jules Nicole, published 1893. If contested, say 'survives in a single manuscript, published in the 1890s'.",
@@ -236,18 +237,11 @@
     ]
   },
   "credits": "Images: Photograph: Myrabella, Hagia Sophia Imperial Gate mosaic (2012-11); Unknown artist, Byzantine Emperor Alexandros (912 – 913) 10th century; anonymous, Minuscule 106; Unknown artist, Textile Fragment (750-00); Unknown artist, Gold Solidus of Justinian I (527–65) (538-565); Unknown artist, Amphora-shaped perfume bottle (1390-1336). Via Wikimedia Commons. Photos: Agnivesh Jayadeep, Jan Ledermann, Diego Arenas de Rodrigo on Unsplash.",
-  "renderDir": "r1",
+  "renderDir": "r2",
   "review": {
-    "issues": [
-      {
-        "where": "slide 3",
-        "problem": "The list \"raw silk dealers, spinners, dyers, garment sellers\" includes a separate dyers' guild, and the Book of the Eparch has none. The silk trades it regulates are the raw silk dealers (metaxopratai), the raw silk processors (katartarioi), the silk weavers and makers (serikarioi, who also did the dyeing), the silk garment dealers (vestiopratai) and the dealers in imported Syrian silks (prandiopratai). A specialist would call out \"dyers\" as wrong.",
-        "severity": "medium",
-        "fix": "Change the sentence to: \"The silk business was split into separate guilds: raw silk dealers, silk processors, weavers, garment sellers.\" That brings the slide to 34 words, still within the limit."
-      }
-    ],
-    "verdict": "needs_fixes"
+    "issues": [],
+    "verdict": "publishable"
   },
   "links": [],
-  "rev": 1
+  "rev": 2
 }
