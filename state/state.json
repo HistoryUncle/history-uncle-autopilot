@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053214,
+  "telegramOffset": 187053215,
   "history": [
     {
       "id": "20261120-075030",
@@ -125,6 +125,13 @@
       "title": "What Bagehot Knew About Bank Panics",
       "engine": "lessons",
       "publishedAt": "2026-12-18T15:24:31.538Z",
+      "manual": true
+    },
+    {
+      "id": "20261220-063742",
+      "title": "7 Free Ways to Explore Old Maps",
+      "engine": "free-resources",
+      "publishedAt": "2026-12-20T10:07:26.123Z",
       "manual": true
     }
   ],
@@ -599,11 +606,12 @@
       "approvedAt": "2026-12-18T15:24:31.538Z"
     },
     "20261220-063742": {
-      "status": "pending",
+      "status": "ready",
       "engine": "free-resources",
       "title": "7 Free Ways to Explore Old Maps",
       "createdAt": "2026-12-20T06:42:00.565Z",
-      "telegramMessageId": 571
+      "telegramMessageId": 571,
+      "approvedAt": "2026-12-20T10:07:26.123Z"
     }
   },
   "lastScheduledDraft": "2026-12-20"
