@@ -369,7 +369,15 @@
     "commons:114857687",
     "aic:57854",
     "aic:94841",
-    "unsplash:1DB6JNrVMaI"
+    "unsplash:1DB6JNrVMaI",
+    "commons:14675675",
+    "unsplash:fT45h5HKX04",
+    "aic:2158",
+    "commons:5079907",
+    "commons:138531046",
+    "commons:15858798",
+    "aic:79768",
+    "aic:16398"
   ],
   "repliedComments": [],
   "drafts": {
@@ -589,7 +597,14 @@
       "createdAt": "2026-12-18T12:10:27.442Z",
       "telegramMessageId": 549,
       "approvedAt": "2026-12-18T15:24:31.538Z"
+    },
+    "20261220-063742": {
+      "status": "pending",
+      "engine": "free-resources",
+      "title": "7 Free Ways to Explore Old Maps",
+      "createdAt": "2026-12-20T06:42:00.565Z",
+      "telegramMessageId": 571
     }
   },
-  "lastScheduledDraft": "2026-12-18"
+  "lastScheduledDraft": "2026-12-20"
 }

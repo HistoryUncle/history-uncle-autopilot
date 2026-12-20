@@ -1,0 +1,271 @@
+{
+  "title": "7 Free Ways to Explore Old Maps",
+  "title_lead": "Get lost in time:",
+  "dek": "From Roman roads to Victorian streets, all online and free",
+  "visual_style": "painting",
+  "cover_art_query": "Vermeer The Geographer",
+  "art_fallbacks": [
+    "antique world map",
+    "Blaeu atlas map",
+    "Vermeer map painting"
+  ],
+  "slides": [
+    {
+      "heading": "David Rumsey Map Collection",
+      "body": "David Rumsey, a San Francisco collector, spent decades buying old maps and then gave them to everyone. More than 100,000 maps and atlases sit online, zoomable down to the engraver's lettering. The originals now live at Stanford.",
+      "source": "David Rumsey Map Collection, Stanford",
+      "art_query": "Blaeu world map atlas",
+      "art_alternatives": [
+        "antique atlas engraved map",
+        "seventeenth century world map"
+      ],
+      "art": {
+        "file": "art/unsplash-fT45h5HKX04.jpg",
+        "key": "unsplash:fT45h5HKX04",
+        "kind": "photo",
+        "title": "a close up of a map on a table",
+        "artist": "Photo by Limi change",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Old Maps Online",
+      "body": "Start here when you know the place but not the map. Zoom to any spot on Earth and Old Maps Online searches historic maps from many libraries at once. One search, several continents of archives.",
+      "source": "Old Maps Online",
+      "art_query": "Mercator world map",
+      "art_alternatives": [
+        "Ortelius Theatrum Orbis Terrarum",
+        "antique world map engraving"
+      ],
+      "art": {
+        "file": "art/aic-2158.jpg",
+        "key": "aic:2158",
+        "kind": "painting",
+        "title": "Noah Smith",
+        "artist": "Ralph Earl",
+        "date": "1798",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Library of Congress Maps",
+      "body": "Its map division holds one of Earth's largest map collections, with tens of thousands digitised. The star is the 1507 Waldseemüller map, the first to print the name America. The Library paid $10 million for it.",
+      "source": "Library of Congress",
+      "art_query": "Waldseemuller map 1507",
+      "art_alternatives": [
+        "Universalis Cosmographia Waldseemuller",
+        "early map of America"
+      ],
+      "art": {
+        "file": "art/commons-5079907.jpg",
+        "key": "commons:5079907",
+        "kind": "photo",
+        "title": "Waldseemuller map 2",
+        "artist": "Martin Waldseemüller",
+        "date": "1507",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "National Library of Scotland Maps",
+      "body": "Thousands of Ordnance Survey sheets, free to browse. The side-by-side viewer puts a Victorian map next to modern satellite imagery. Pan one and the other follows. Watch farmland quietly turn into suburbs.",
+      "source": "National Library of Scotland",
+      "art_query": "Ordnance Survey map Scotland",
+      "art_alternatives": [
+        "nineteenth century map Edinburgh",
+        "Victorian map Britain"
+      ],
+      "art": {
+        "file": "art/commons-138531046.jpg",
+        "key": "commons:138531046",
+        "kind": "photo",
+        "title": "Ordnance Survey Physical Map of Scotland, Published 1928",
+        "artist": "Director-General of the Ordnance Survey, UK",
+        "date": "1928-12",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "ORBIS: Rome by Travel Time",
+      "body": "Stanford's ORBIS, led by historian Walter Scheidel, asks how long Rome to Londinium took. Pick a season, route and mode of travel. It returns days and cost. Its point: for Roman travellers, days and denarii mattered more than miles.",
+      "source": "Scheidel and Meeks, Stanford",
+      "art_query": "Tabula Peutingeriana",
+      "art_alternatives": [
+        "Peutinger Table Roman road map",
+        "Roman Empire map antique"
+      ],
+      "art": {
+        "file": "art/commons-15858798.jpg",
+        "key": "commons:15858798",
+        "kind": "photo",
+        "title": "Tabula Peutingeriana ROMA",
+        "artist": "Conradi Millieri",
+        "date": "1887",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Pleiades: Mapping the Ancient World",
+      "body": "A free gazetteer, or place directory, of tens of thousands of ancient places, each with coordinates, ancient names and sources. Born from the *Barrington Atlas*, it is run by scholars at NYU and the University of North Carolina.",
+      "source": "Pleiades, NYU and UNC",
+      "art_query": "Ptolemy Geography map manuscript",
+      "art_alternatives": [
+        "Ptolemaic world map",
+        "ancient Mediterranean antique map"
+      ],
+      "art": {
+        "file": "art/aic-16398.jpg",
+        "key": "aic:16398",
+        "kind": "painting",
+        "title": "The Music Lesson",
+        "artist": "Jacob Ochtervelt",
+        "date": "1671",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Leventhal Map Center, Boston",
+      "body": "Inside the Boston Public Library, the Leventhal Map and Education Center has put thousands of its maps online. Strong on New England and the Revolution: British and American maps of Boston from the years of the siege.",
+      "source": "Boston Public Library",
+      "art_query": "map of Boston 1775",
+      "art_alternatives": [
+        "Boston harbour eighteenth century map",
+        "colonial New England map"
+      ],
+      "art": {
+        "file": "art/aic-79768.jpg",
+        "key": "aic:79768",
+        "kind": "painting",
+        "title": "Portrait of a Young Man",
+        "artist": "John Wollaston",
+        "date": "1749–52",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.45,
+          0.25
+        ]
+      }
+    }
+  ],
+  "caption": "The Library of Congress paid $10 million for one map. You can zoom into it tonight for free.\n\nOld maps are not just pretty. They show what people knew, what they feared and what they wanted to own. Try this: find your own street on a Victorian map, then on a modern one. It is the quickest history lesson there is.\n\nFurther reading: Jerry Brotton, *A History of the World in Twelve Maps*; Simon Garfield, *On the Map*.\n\ndavidrumsey.com\noldmapsonline.org\nloc.gov/maps\nmaps.nls.uk\norbis.stanford.edu\npleiades.stoa.org\nleventhalmap.org\n\nComment READ and I will send you the Substack link.",
+  "urls": [
+    "https://www.davidrumsey.com",
+    "https://www.oldmapsonline.org",
+    "https://www.loc.gov/maps",
+    "https://maps.nls.uk",
+    "https://orbis.stanford.edu",
+    "https://pleiades.stoa.org",
+    "https://www.leventhalmap.org"
+  ],
+  "risk_notes": [
+    "Rumsey collection size: the online count keeps growing, so 'more than 100,000' is a safe lower bound. Avoid giving an exact figure.",
+    "Waldseemüller map: it is commonly called the first map to use the name America. 'First to print the name America on a map' is the defensible wording. The $10 million purchase from Prince Waldburg-Wolfegg was completed in 2003.",
+    "Library of Congress: the Geography and Map Division holds about 5.5 million maps, and only a fraction is online. 'Tens of thousands digitised' is deliberately modest. It also claims the largest collection, so 'one of the largest' is safe.",
+    "ORBIS: Scheidel and Elijah Meeks built it together. If someone points out that Meeks is missing, say Scheidel led the project with Meeks as co-creator. The slide does not claim Romans lacked a unit of distance. The Roman mile (mille passus) and milestones are real. ORBIS argues that time and cost shaped how distance was experienced.",
+    "Pleiades: hosted by ISAW at NYU and co-developed with the Ancient World Mapping Center at UNC. Its roots are in the Barrington Atlas edited by Richard Talbert. The project is large and still growing, so the slide makes no claim to completeness.",
+    "Leventhal Center: it holds about 200,000 maps and atlases, and the digitised share is in the tens of thousands. 'Thousands of its maps online' stays on the safe side."
+  ],
+  "engine": "free-resources",
+  "kicker": "Free to Read",
+  "coverArt": {
+    "file": "art/commons-14675675.jpg",
+    "key": "commons:14675675",
+    "kind": "painting",
+    "title": "A General Map of the World, or Terraqueous Globe with all the New Discoveries and Marginal",
+    "artist": "Thomas Kitchin",
+    "date": "1794",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "fill",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  "credits": "Images: Thomas Kitchin, A General Map of the World, or Terraqueous Globe with all the New Discoveries and Marginal (1794); Ralph Earl, Noah Smith (1798); Martin Waldseemüller, Waldseemuller map 2 (1507); Director-General of the Ordnance Survey, UK, Ordnance Survey Physical Map of Scotland, Published 1928 (1928-12); Conradi Millieri, Tabula Peutingeriana ROMA (1887); Jacob Ochtervelt, The Music Lesson (1671); John Wollaston, Portrait of a Young Man (1749–52). Via Wikimedia Commons, Art Institute of Chicago. Photos: Limi change on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 6",
+        "problem": "\"each with coordinates\" overclaims. Many Pleiades places are listed as unlocated or have no precise coordinates. Many are known only from texts or have an uncertain position. A specialist would likely point this out.",
+        "severity": "medium",
+        "fix": "Change to \"most with coordinates, plus ancient names and sources\". Or use \"each with ancient names, sources and, where known, coordinates\". Check that the body stays within 22 to 40 words."
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [
+    {
+      "url": "https://www.davidrumsey.com",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.oldmapsonline.org",
+      "ok": false,
+      "status": 403
+    },
+    {
+      "url": "https://www.loc.gov/maps",
+      "ok": false,
+      "status": 403
+    },
+    {
+      "url": "https://maps.nls.uk",
+      "ok": false,
+      "status": 405
+    },
+    {
+      "url": "https://orbis.stanford.edu",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://pleiades.stoa.org",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.leventhalmap.org",
+      "ok": false,
+      "status": "fetch failed"
+    }
+  ],
+  "rev": 1
+}
