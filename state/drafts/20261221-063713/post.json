@@ -1,0 +1,246 @@
+{
+  "title": "Your Dinner Plate",
+  "title_lead": "7 ideas that explain",
+  "dek": "Potatoes, sugar, salt and the history hiding in every meal",
+  "visual_style": "painting",
+  "cover_art_query": "Pieter Claesz still life",
+  "art_fallbacks": [
+    "Dutch still life food",
+    "Chardin still life kitchen",
+    "Spanish bodegon still life"
+  ],
+  "slides": [
+    {
+      "heading": "The Great Food Swap",
+      "body": "After 1492, crops crossed the Atlantic both ways. Tomatoes reached Italy, chillies reached India and Thailand, wheat and cattle went west. Historian Alfred Crosby named it *The Columbian Exchange* in 1972. Your traditional cuisine is probably younger than you think.",
+      "art_query": "Luis Melendez still life tomatoes",
+      "art_alternatives": [
+        "Melendez bodegon vegetables",
+        "Spanish still life vegetables"
+      ],
+      "source": "Crosby 1972",
+      "art": {
+        "file": "art/commons-145890588.jpg",
+        "key": "commons:145890588",
+        "kind": "photo",
+        "title": "Still Life of Artichokes and Tomatoes in a Landscape",
+        "artist": "Creator:Luis Meléndez",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.6
+        ]
+      }
+    },
+    {
+      "heading": "The Malthusian Trap",
+      "body": "Thomas Malthus's 1798 *Essay on the Principle of Population* argued that extra food simply makes extra people, so most people stay poor. The grim proof: after the Black Death killed perhaps a third of Europe, survivors' wages rose.",
+      "art_query": "Thomas Robert Malthus portrait",
+      "art_alternatives": [
+        "John Linnell Malthus",
+        "English clergyman portrait 1830s"
+      ],
+      "source": "Malthus 1798",
+      "art": {
+        "file": "art/commons-38203021.jpg",
+        "key": "commons:38203021",
+        "kind": "photo",
+        "title": "Thomas Robert Malthus",
+        "artist": "John Linnell",
+        "date": "1834",
+        "museum": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "fit": "fill",
+        "focus": [
+          0.45,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "The Potato Dividend",
+      "body": "An acre of potatoes feeds far more people than an acre of wheat. Economists Nathan Nunn and Nancy Qian estimate it drove about a quarter of Old World population growth, 1700 to 1900. Ireland in 1845 showed the risk.",
+      "art_query": "Millet The Potato Planters",
+      "art_alternatives": [
+        "Van Gogh The Potato Eaters",
+        "peasants harvesting potatoes painting"
+      ],
+      "source": "Nunn and Qian 2011",
+      "art": {
+        "file": "art/commons-22142222.jpg",
+        "key": "commons:22142222",
+        "kind": "photo",
+        "title": "Potato Planters",
+        "artist": "Jean-François Millet",
+        "date": "1861",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.55,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Luxury Becomes Necessity",
+      "body": "In 1600 sugar was a rich family's spice and medicine. By 1900 it was cheap fuel for English workers, stirred into their tea. Sidney Mintz's *Sweetness and Power* traces the hidden cost: Caribbean plantations worked by enslaved Africans.",
+      "art_query": "Juan van der Hamen sweets still life",
+      "art_alternatives": [
+        "still life sugar loaf",
+        "Chardin tea still life"
+      ],
+      "source": "Mintz 1985",
+      "art": {
+        "file": "art/aic-66042.jpg",
+        "key": "aic:66042",
+        "kind": "painting",
+        "title": "Trompe-l'Oeil Still Life with a Flower Garland and a Curtain",
+        "artist": "Adriaen van der Spelt",
+        "date": "1658",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Engel's Law",
+      "body": "In 1857 Ernst Engel studied working families' budgets and found a rule: the richer the household, the smaller the share it spends on food. Tell me what you spend on groceries, proportionally, and I will guess your income.",
+      "art_query": "Chardin The Return from Market",
+      "art_alternatives": [
+        "Chardin kitchen maid",
+        "woman shopping market painting"
+      ],
+      "source": "Engel 1857",
+      "art": {
+        "file": "art/commons-15610031.jpg",
+        "key": "commons:15610031",
+        "kind": "photo",
+        "title": "Servant Returning from the Market (La Pourvoyeuse)",
+        "artist": "Jean-Baptiste-Siméon Chardin",
+        "date": "1738",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.55,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "Tax What Everyone Needs",
+      "body": "Everyone needs salt, so rulers taxed it. France's hated gabelle fed the anger before 1789. In 1930 Gandhi walked about 240 miles to the sea and made salt illegally, turning a kitchen staple into a revolution.",
+      "art_query": "salt marsh workers painting",
+      "art_alternatives": [
+        "salt pans coast painting",
+        "salt harvest Guerande"
+      ],
+      "source": "Kurlansky 2002",
+      "art": {
+        "file": "art/unsplash-U7ooRa0x01Y.jpg",
+        "key": "unsplash:U7ooRa0x01Y",
+        "kind": "photo",
+        "title": "brown grass on body of water during daytime",
+        "artist": "Photo by damien dufour",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Bread From Thin Air",
+      "body": "In 1909 Fritz Haber pulled nitrogen from the air to make ammonia, and Carl Bosch scaled it into factory fertiliser. Vaclav Smil's *Enriching the Earth* estimates roughly 40 percent of humanity eats because of it.",
+      "art_query": "Fritz Haber portrait",
+      "art_alternatives": [
+        "Carl Bosch portrait",
+        "wheat field harvest painting"
+      ],
+      "source": "Smil 2001",
+      "art": {
+        "file": "art/aic-144969.jpg",
+        "key": "aic:144969",
+        "kind": "painting",
+        "title": "The Interior of the Palm House on the Pfaueninsel Near Potsdam",
+        "artist": "Carl Blechen",
+        "date": "1834",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "The tomato is younger in Italian cooking than the printing press is in Europe.\n\nThe first tomatoes we know of in Italy reached the Medici household in Florence in 1548, and for a long time people mostly treated them as a curiosity. The first published Italian tomato sauce recipe didn't appear until 1692 in Naples, and it was called sauce in the Spanish style. Every cuisine on Earth is a souvenir of trade.\n\nFurther reading: Alfred W. Crosby, *The Columbian Exchange*; Sidney Mintz, *Sweetness and Power*; David Gentilcore, *Pomodoro. A History of the Tomato in Italy*\n\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Malthus: some will say he was proven wrong. Defence: the slide says his trap described most of history before the industrial era, which is the standard view (Gregory Clark, A Farewell to Alms).",
+    "Black Death death toll: estimates range from about a third to over half of Europe. 'Perhaps a third' is cautious; can add 'some say half'.",
+    "Nunn and Qian figure: their estimate is roughly a quarter of the growth in population and urbanisation, 1700 to 1900. Phrase it as an estimate by economists, not settled fact.",
+    "Gabelle: it was one of many grievances before the Revolution, not the cause. The slide says it 'fed the anger', which is defensible.",
+    "Smil's 40 percent: his 2001 estimate. Later estimates put it near half. Say 'roughly' and attribute it to him.",
+    "Salt March: about 240 miles (around 385 km), Sabarmati to Dandi, March to April 1930.",
+    "Tomato in Italy 1548: documented in Gentilcore's Pomodoro; earlier mentions (Mattioli 1544) describe the plant, which supports 'first we know of in a household' rather than 'first ever'."
+  ],
+  "engine": "concepts",
+  "kicker": "Ideas",
+  "coverArt": {
+    "file": "art/commons-10221110.jpg",
+    "key": "commons:10221110",
+    "kind": "painting",
+    "title": "Still life with clay pipe, beer, and herring",
+    "artist": "Pieter Claesz",
+    "date": "1647",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "frame",
+    "focus": [
+      0.65,
+      0.6
+    ]
+  },
+  "credits": "Images: Pieter Claesz, Still life with clay pipe, beer, and herring (1647); Creator:Luis Meléndez, Still Life of Artichokes and Tomatoes in a Landscape; John Linnell, Thomas Robert Malthus (1834) [CC BY 4.0]; Jean-François Millet, Potato Planters (1861); Adriaen van der Spelt, Trompe-l'Oeil Still Life with a Flower Garland and a Curtain (1658); Jean-Baptiste-Siméon Chardin, Servant Returning from the Market (La Pourvoyeuse) (1738); Carl Blechen, The Interior of the Palm House on the Pfaueninsel Near Potsdam (1834). Via Wikimedia Commons, Art Institute of Chicago. Photos: damien dufour on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 2",
+        "problem": "\"The grim proof: after the Black Death ... survivors' wages rose.\" Higher wages after the plague fit the Malthusian model, but they don't prove it. Some economic historians link the post-plague wages to bargaining power, institutions and other causes. The slide also states the trap as timeless (\"so most people stay poor\"). The risk note says the slide limits the trap to the pre-industrial era, but the slide text never does.",
+        "severity": "medium",
+        "fix": "Change to: \"argued that extra food simply makes extra people, so for most of history most people stayed poor. One grim example: after the Black Death killed perhaps a third of Europe, survivors' wages rose.\" Check the count stays within 22 to 40 words."
+      },
+      {
+        "where": "caption",
+        "problem": "The book title is wrong. Gentilcore's 2010 book is \"Pomodoro! A History of the Tomato in Italy\", not \"Pomodoro. A History of the Tomato in Italy\". An expert will notice the changed punctuation.",
+        "severity": "medium",
+        "fix": "Use the real title in a way that avoids an exclamation mark in the post's own voice. For example: \"David Gentilcore's 2010 history of the tomato in Italy, *Pomodoro!*\". Or keep the exact title as a quoted proper noun: *Pomodoro! A History of the Tomato in Italy*."
+      },
+      {
+        "where": "slide 6",
+        "problem": "\"turning a kitchen staple into a revolution\" overstates it. The Salt March started a mass civil disobedience campaign. It wasn't a revolution, and independence came 17 years later.",
+        "severity": "low",
+        "fix": "Change to: \"turning a kitchen staple into a symbol of defiance\" or \"into the spark of mass civil disobedience\"."
+      },
+      {
+        "where": "slide 4",
+        "problem": "\"traces the hidden cost: Caribbean plantations worked by enslaved Africans\" comes right after \"By 1900\", which suggests slave labour produced the sugar in 1900. British Caribbean slavery ended in the 1830s, and by 1900 much of Britain's sugar was European beet sugar.",
+        "severity": "low",
+        "fix": "Change to: \"Sidney Mintz's *Sweetness and Power* traces the hidden cost: centuries of Caribbean plantations worked by enslaved Africans.\""
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}

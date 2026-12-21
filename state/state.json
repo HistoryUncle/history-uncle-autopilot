@@ -384,7 +384,15 @@
     "commons:138531046",
     "commons:15858798",
     "aic:79768",
-    "aic:16398"
+    "aic:16398",
+    "commons:10221110",
+    "commons:145890588",
+    "commons:38203021",
+    "commons:22142222",
+    "aic:66042",
+    "commons:15610031",
+    "unsplash:U7ooRa0x01Y",
+    "aic:144969"
   ],
   "repliedComments": [],
   "drafts": {
@@ -612,7 +620,14 @@
       "createdAt": "2026-12-20T06:42:00.565Z",
       "telegramMessageId": 571,
       "approvedAt": "2026-12-20T10:07:26.123Z"
+    },
+    "20261221-063713": {
+      "status": "pending",
+      "engine": "concepts",
+      "title": "Your Dinner Plate",
+      "createdAt": "2026-12-21T06:40:31.814Z",
+      "telegramMessageId": 592
     }
   },
-  "lastScheduledDraft": "2026-12-20"
+  "lastScheduledDraft": "2026-12-21"
 }
