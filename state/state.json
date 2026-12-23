@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053216,
+  "telegramOffset": 187053217,
   "history": [
     {
       "id": "20261120-075030",
@@ -408,7 +408,15 @@
     "aic:27992",
     "aic:80607",
     "aic:97933",
-    "aic:87637"
+    "aic:87637",
+    "commons:28667170",
+    "unsplash:fKNuwm2CzBA",
+    "aic:4796",
+    "aic:30899",
+    "aic:87633",
+    "aic:15716",
+    "commons:90212491",
+    "commons:62864715"
   ],
   "repliedComments": [],
   "drafts": {
@@ -646,11 +654,18 @@
       "approvedAt": "2026-12-21T07:27:11.579Z"
     },
     "20261223-063738": {
-      "status": "pending",
+      "status": "rejected",
       "engine": "free-resources",
       "title": "7 Museums That Give Their Art Away",
       "createdAt": "2026-12-23T06:40:29.271Z",
       "telegramMessageId": 614
+    },
+    "20261223-074356": {
+      "status": "pending",
+      "engine": "lessons",
+      "title": "What Sea Traders Knew About Risk",
+      "createdAt": "2026-12-23T07:48:35.715Z",
+      "telegramMessageId": 625
     }
   },
   "lastScheduledDraft": "2026-12-23"

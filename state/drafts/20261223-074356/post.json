@@ -1,0 +1,225 @@
+{
+  "title": "What Sea Traders Knew About Risk",
+  "dek": "From Athenian sea loans to a London coffee house",
+  "visual_style": "painting",
+  "cover_art_query": "Willem van de Velde ships calm",
+  "art_fallbacks": [
+    "merchant ships harbour painting",
+    "Dutch marine painting sailing ship",
+    "old sailing ships at sea"
+  ],
+  "slides": [
+    {
+      "heading": "Athens: Loans That Sank",
+      "body": "Athenian traders borrowed against a voyage. If the ship went down, the debt went down with it. One contract in Demosthenes' *Against Lacritus* charges 22.5 percent for a single Black Sea round trip. The lender was also the insurer.",
+      "source": "Demosthenes 35",
+      "art_query": "ancient Greek merchant ship",
+      "art_alternatives": [
+        "Greek ship vase painting",
+        "ancient Mediterranean trading ship"
+      ],
+      "art": {
+        "file": "art/unsplash-fKNuwm2CzBA.jpg",
+        "key": "unsplash:fKNuwm2CzBA",
+        "kind": "photo",
+        "title": "brown ship on shore",
+        "artist": "Photo by fauve othon",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.6,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Rhodes: Share the Jettison",
+      "body": "When a storm forced cargo overboard, Roman lawyers applied an older Rhodian rule: everyone whose goods were saved paid a share of the loss. The *Digest* records it. Shipping still calls it general average.",
+      "source": "Digest 14.2",
+      "art_query": "Backhuysen ships rough sea",
+      "art_alternatives": [
+        "Dutch ships in a gale painting",
+        "sailing ship storm marine painting"
+      ],
+      "art": {
+        "file": "art/aic-4796.jpg",
+        "key": "aic:4796",
+        "kind": "painting",
+        "title": "Fishing Boats with Hucksters Bargaining for Fish",
+        "artist": "Joseph Mallord William Turner",
+        "date": "1837–38",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Pope Closes a Door",
+      "body": "Around 1234, Pope Gregory IX's decretal *Naviganti* condemned the sea loan as usury. Historians still argue how hard it bit. But merchants began separating two jobs: lending money and carrying risk.",
+      "source": "Gregory IX, Naviganti",
+      "art_query": "Raphael Gregory IX Decretals",
+      "art_alternatives": [
+        "Stanza della Segnatura Gregory IX",
+        "medieval pope portrait painting"
+      ],
+      "art": {
+        "file": "art/aic-30899.jpg",
+        "key": "aic:30899",
+        "kind": "painting",
+        "title": "Portrait of Cardinal Zelada",
+        "artist": "Anton Raphael Mengs",
+        "date": "1773",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "heading": "Genoa: Insurance in Disguise",
+      "body": "Some of the oldest surviving insurance contracts come from Genoese notaries in the 1340s. Many were dressed up as fake loans or sales, so nobody could call the premium interest. Florence Edler de Roover traced the trick.",
+      "source": "Edler de Roover 1945",
+      "art_query": "Genoa harbour old painting",
+      "art_alternatives": [
+        "Genoa port view painting",
+        "medieval Italian harbour ships"
+      ],
+      "art": {
+        "file": "art/aic-87633.jpg",
+        "key": "aic:87633",
+        "kind": "painting",
+        "title": "Jacob's Farewell to Benjamin",
+        "artist": "Follower of Rembrandt van Rijn",
+        "date": "c. 1655",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Barcelona Writes the Rules",
+      "body": "By 1435, Barcelona had issued ordinances regulating marine insurance, among the earliest such laws in Europe. The city learned what insurers still know: a market built on promises needs a referee for the bad years.",
+      "source": "Barcelona ordinances 1435",
+      "art_query": "Llotja de Mar Barcelona",
+      "art_alternatives": [
+        "Barcelona Llotja Gothic hall",
+        "Barcelona harbour old painting"
+      ],
+      "art": {
+        "file": "art/aic-15716.jpg",
+        "key": "aic:15716",
+        "kind": "painting",
+        "title": "Saint Christopher Meets Satan; Saint Christopher before the King of Lycia",
+        "artist": "Martin de Soria",
+        "date": "1480–85",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Lloyd's: Signing Under the Risk",
+      "body": "By 1688, Edward Lloyd ran a coffee house where shipping news flowed. Backers wrote their names beneath a policy, each taking a slice. That habit gave us the word underwriter. Wright and Fayle tell it in *A History of Lloyd's*.",
+      "source": "Wright and Fayle 1928",
+      "art_query": "Lloyd's Coffee House London",
+      "art_alternatives": [
+        "eighteenth century London coffee house",
+        "Georgian London merchants painting"
+      ],
+      "art": {
+        "file": "art/commons-90212491.jpg",
+        "key": "commons:90212491",
+        "kind": "photo",
+        "title": "A Picture of Great Britain in the Year 1793",
+        "artist": "Unknown artist",
+        "date": "1794",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "News Was the Real Product",
+      "body": "Lloyd's List carried shipping news from the 1730s. From 1764 Lloyd's Register graded hulls with letters, A being best. By the 1770s a 1 marked good equipment. That is where A1 comes from. Underwriters priced risk with information, not prophecy.",
+      "source": "Lloyd's Register 1764",
+      "art_query": "Lloyd's Register ship survey",
+      "art_alternatives": [
+        "eighteenth century merchant ship portrait",
+        "British East Indiaman painting"
+      ],
+      "art": {
+        "file": "art/commons-62864715.jpg",
+        "key": "commons:62864715",
+        "kind": "painting",
+        "title": "An English East Indiaman",
+        "artist": "Peter Monamy",
+        "date": "1720",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "In ancient Athens, if your ship sank, so did your loan. That was insurance before insurance existed.\nThe striking thing is how little the core idea changed. Spread the loss, split the risk into slices, and pay for good information. Modern insurance, Lloyd's syndicates especially, is a more polished version of strangers signing their names under a voyage.\nFurther reading: Charles Wright and C. Ernest Fayle, *A History of Lloyd's*; Peter L. Bernstein, *Against the Gods*; Edward E. Cohen, *Athenian Economy and Society*.\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Earliest insurance contracts: the claim is 'some of the oldest surviving', not 'the first'. Pisa, Palermo and other places also have early examples.",
+    "Naviganti's effect is debated: the slide says historians argue how strictly it applied and avoids claiming it 'caused' insurance.",
+    "The 22.5 percent rate is from the Lacritus contract (Dem. 35.10), with a higher rate for a late departure from the Black Sea. Present it as one contract, not a standard rate.",
+    "Underwriter: the practice of signing beneath a policy predates Lloyd's. The slide says 'that habit', not that Lloyd's invented it.",
+    "Lloyd's List: founding usually dated 1734 from issue numbering; earliest surviving issue is from 1740. The slide says 'from the 1730s'. The Lloyd's News of 1696 was an earlier, separate paper.",
+    "A1: the 1764 Register graded hulls with vowels (A, E, I, O, U) and equipment with G, M, B. Numbers 1, 2, 3 replaced G, M, B around 1775 or 1776, so A1 dates from the 1770s, not 1764.",
+    "Barcelona 1435: present it as 'among the earliest' insurance laws. Later ordinances followed in 1436, 1458 and 1484."
+  ],
+  "engine": "lessons",
+  "kicker": "Lessons",
+  "coverArt": {
+    "file": "art/commons-28667170.jpg",
+    "key": "commons:28667170",
+    "kind": "photo",
+    "title": "Dutch Ships in a Calm",
+    "artist": "Willem van de Velde the Younger",
+    "date": "1660",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "fill",
+    "focus": [
+      0.4,
+      0.5
+    ]
+  },
+  "credits": "Images: Willem van de Velde the Younger, Dutch Ships in a Calm (1660); Joseph Mallord William Turner, Fishing Boats with Hucksters Bargaining for Fish (1837–38); Anton Raphael Mengs, Portrait of Cardinal Zelada (1773); Follower of Rembrandt van Rijn, Jacob's Farewell to Benjamin (c. 1655); Martin de Soria, Saint Christopher Meets Satan; Saint Christopher before the King of Lycia (1480–85); Unknown artist, A Picture of Great Britain in the Year 1793 (1794); Peter Monamy, An English East Indiaman (1720). Via Wikimedia Commons, Art Institute of Chicago. Photos: fauve othon on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 6",
+        "problem": "\"That habit gave us the word underwriter\" sits on a Lloyd's slide right after the 1688 coffee house. Readers may take it to mean the word or practice started at Lloyd's. Signing beneath a policy, and the term for it, came before Lloyd's. The risk note says the wording avoids this claim, but the slide's context still invites it.",
+        "severity": "low",
+        "fix": "Change to: \"That habit, older than Lloyd's, gave us the word underwriter.\" To stay within 40 words, cut \"Wright and Fayle tell it in A History of Lloyd's\" to \"Wright and Fayle tell the story.\""
+      }
+    ],
+    "verdict": "publishable"
+  },
+  "links": [],
+  "rev": 1
+}
