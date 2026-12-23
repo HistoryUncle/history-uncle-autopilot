@@ -1,0 +1,303 @@
+{
+  "title": "7 Museums That Give Their Art Away",
+  "title_lead": "Free, legal, full resolution:",
+  "dek": "Old masters you can download tonight, at no cost",
+  "visual_style": "painting",
+  "cover_art_query": "Hubert Robert Grande Galerie Louvre",
+  "art_fallbacks": [
+    "museum gallery interior painting",
+    "picture gallery painting",
+    "art collector cabinet painting"
+  ],
+  "slides": [
+    {
+      "heading": "The Met Opened the Vault",
+      "body": "Since 2017 the Metropolitan Museum in New York has released hundreds of thousands of public-domain images under CC0, meaning no permission is needed. Yes, that includes *Washington Crossing the Delaware*. Look for the small download icon.",
+      "art_query": "Leutze Washington Crossing the Delaware",
+      "art_alternatives": [
+        "Metropolitan Museum painting American history",
+        "Emanuel Leutze painting"
+      ],
+      "source": "Met Open Access",
+      "art": {
+        "file": "art/commons-9520770.jpg",
+        "key": "commons:9520770",
+        "kind": "photo",
+        "title": "Washington Crossing the Delaware .",
+        "artist": "Emanuel Leutze",
+        "date": "1851",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Yellow Milkmaid Problem",
+      "body": "The Rijksmuseum found the internet full of muddy, too-yellow copies of Vermeer's *The Milkmaid*. A 2011 Europeana report used that as its case for openness. Its answer: Rijksstudio, high-resolution downloads, free.",
+      "art_query": "Vermeer The Milkmaid",
+      "art_alternatives": [
+        "Vermeer Rijksmuseum painting",
+        "Dutch Golden Age kitchen maid"
+      ],
+      "source": "Rijksmuseum, Rijksstudio",
+      "art": {
+        "file": "art/aic-60430.jpg",
+        "key": "aic:60430",
+        "kind": "painting",
+        "title": "Krishna, The Flute Player Adored by Two Milkmaids (Gopis)",
+        "artist": "Unknown artist",
+        "date": "c. 1780",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Zoom Into The Night Watch",
+      "body": "In 2022 the Rijksmuseum also published a photograph of Rembrandt's *The Night Watch* of more than 700 gigapixels. You can zoom in far enough to see single cracks and specks of pigment. It feels slightly rude.",
+      "art_query": "Rembrandt The Night Watch",
+      "art_alternatives": [
+        "Rembrandt militia company painting",
+        "Rembrandt Rijksmuseum"
+      ],
+      "source": "Rijksmuseum, Operation Night Watch",
+      "art": {
+        "file": "art/aic-94840.jpg",
+        "key": "aic:94840",
+        "kind": "painting",
+        "title": "Young Woman at an Open Half-Door",
+        "artist": "Workshop of Rembrandt van Rijn",
+        "date": "1645",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Smithsonian Went Big",
+      "body": "In 2020 the Smithsonian put about 2.8 million images and 3D models into the public domain at once, with more added since. Paintings, fossils, and even a 3D scan of Apollo 11's command module, Columbia.",
+      "art_query": "Smithsonian Castle Washington",
+      "art_alternatives": [
+        "Smithsonian Institution Building",
+        "Washington DC Mall painting"
+      ],
+      "source": "Smithsonian Open Access",
+      "art": {
+        "file": "art/unsplash-ljOI-uD7cTQ.jpg",
+        "key": "unsplash:ljOI-uD7cTQ",
+        "kind": "photo",
+        "title": "a large building towers over a city",
+        "artist": "Photo by Ethan Olarte",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Chicago's Sunday Afternoon",
+      "body": "The Art Institute of Chicago went open in 2018: tens of thousands of public-domain works free to download. Start with Seurat's *A Sunday on La Grande Jatte*, a painting made of millions of patient dots.",
+      "art_query": "Seurat Sunday on La Grande Jatte",
+      "art_alternatives": [
+        "Seurat pointillism painting",
+        "Caillebotte Paris Street Rainy Day"
+      ],
+      "source": "Art Institute of Chicago",
+      "art": {
+        "file": "art/aic-27992.jpg",
+        "key": "aic:27992",
+        "kind": "painting",
+        "title": "A Sunday on La Grande Jatte — 1884",
+        "artist": "Georges Seurat",
+        "date": "1884–86, border added 1888–89",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "The Getty Shares Its Irises",
+      "body": "The Getty in Los Angeles launched its Open Content Program in 2013. Its public-domain collection images, Van Gogh's *Irises* among them, are free to download and reuse, for any purpose.",
+      "art_query": "Van Gogh Irises Getty",
+      "art_alternatives": [
+        "Van Gogh Irises",
+        "Van Gogh flowers painting"
+      ],
+      "source": "Getty Open Content",
+      "art": {
+        "file": "art/aic-80607.jpg",
+        "key": "aic:80607",
+        "kind": "painting",
+        "title": "Self-Portrait",
+        "artist": "Vincent van Gogh",
+        "date": "1887",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.45,
+          0.33
+        ]
+      }
+    },
+    {
+      "heading": "Cleveland Joined the Club",
+      "body": "In 2019 the Cleveland Museum of Art released more than 30,000 public-domain images under CC0, plus data on its whole collection. Small museum by reputation, very large generosity. Try its Monet water lilies.",
+      "art_query": "Monet Water Lilies Agapanthus Cleveland",
+      "art_alternatives": [
+        "Monet water lilies",
+        "Cleveland Museum of Art painting"
+      ],
+      "source": "Cleveland Museum of Art Open Access",
+      "art": {
+        "file": "art/aic-97933.jpg",
+        "key": "aic:97933",
+        "kind": "painting",
+        "title": "Water Lily Pond",
+        "artist": "Claude Monet",
+        "date": "1917–19",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "The British Museum, With Fine Print",
+      "body": "The *Collection Online* holds millions of object records, from the Rosetta Stone to the Lewis chessmen. Many images are free for non-commercial use under a Creative Commons licence. Read the licence before you print mugs.",
+      "art_query": "Lewis chessmen",
+      "art_alternatives": [
+        "Rosetta Stone British Museum",
+        "British Museum Great Court"
+      ],
+      "source": "British Museum Collection Online",
+      "art": {
+        "file": "art/aic-87637.jpg",
+        "key": "aic:87637",
+        "kind": "painting",
+        "title": "The Birth of Bacchus",
+        "artist": "British School",
+        "date": "c. 1790",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "The Rijksmuseum gave away its Vermeers partly because bad copies online made The Milkmaid look yellow.\n\nMuseums used to sell reproduction rights. Many have worked out that free, accurate images spread their name further than paid, blurry ones. For history lovers that means better slides, better essays and better wallpapers. Always check each object's licence line.\n\nFurther reading: Kenneth Clark, *Civilisation*; E. H. Gombrich, *The Story of Art*\n\nmetmuseum.org\nrijksmuseum.nl\nsi.edu/openaccess\nartic.edu\ngetty.edu\nclevelandart.org\nbritishmuseum.org\n\nComment READ and I will send you the Substack link.",
+  "urls": [
+    "https://historyuncle.substack.com",
+    "https://www.metmuseum.org",
+    "https://www.rijksmuseum.nl",
+    "https://www.si.edu/openaccess",
+    "https://www.artic.edu",
+    "https://www.getty.edu",
+    "https://www.clevelandart.org",
+    "https://www.britishmuseum.org"
+  ],
+  "risk_notes": [
+    "Collection sizes keep changing. Keep figures to 'hundreds of thousands', 'tens of thousands' or 'more than 30,000' and tie them to the launch year.",
+    "The Yellow Milkmaid: the 2011 Europeana report used the Rijksmuseum's experience as a case study. Say it was one reason, not the only one, for the museum opening up.",
+    "Night Watch image: the full scan is about 717 gigapixels (2022). 'More than 700 gigapixels' is safe.",
+    "British Museum images are mostly CC BY-NC-SA, not CC0. The slide says non-commercial, so keep it that way.",
+    "Not every work at these museums is public domain. Only out-of-copyright works are open, so link to each object's own licence line."
+  ],
+  "engine": "free-resources",
+  "kicker": "Free to Read",
+  "coverArt": {
+    "file": "art/aic-57048.jpg",
+    "key": "aic:57048",
+    "kind": "painting",
+    "title": "The Old Temple",
+    "artist": "Hubert Robert",
+    "date": "1787/88",
+    "museum": "Art Institute of Chicago",
+    "fit": "fill",
+    "focus": [
+      0.4,
+      0.35
+    ]
+  },
+  "credits": "Images: Hubert Robert, The Old Temple (1787/88); Emanuel Leutze, Washington Crossing the Delaware . (1851); Unknown artist, Krishna, The Flute Player Adored by Two Milkmaids (Gopis) (c. 1780); Workshop of Rembrandt van Rijn, Young Woman at an Open Half-Door (1645); Georges Seurat, A Sunday on La Grande Jatte — 1884 (1884–86, border added 1888–89); Vincent van Gogh, Self-Portrait (1887); Claude Monet, Water Lily Pond (1917–19); British School, The Birth of Bacchus (c. 1790). Via Art Institute of Chicago, Wikimedia Commons. Photos: Ethan Olarte on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 7",
+        "problem": "\"Small museum by reputation, very large generosity.\" The Cleveland Museum of Art is usually ranked among the major American art museums, with an endowment and collection to match. Calling it small by reputation is wrong and invites pushback from people who know it.",
+        "severity": "medium",
+        "fix": "Replace with: \"A major museum outside the coastal spotlight, and very generous with it.\" Or cut the sentence and write: \"Try its Monet water lilies, free to use however you like.\""
+      },
+      {
+        "where": "cover (title_lead and title) / slide 8",
+        "problem": "The cover promises \"Free, legal, full resolution\" and says all 7 museums \"Give Their Art Away.\" The British Museum on slide 8 doesn't fit: its images are CC BY-NC-SA (non-commercial only), and downloads are not always full resolution. The cover overclaims compared with the slide's own fine print.",
+        "severity": "medium",
+        "fix": "Change title_lead to \"Free and legal to download:\" and keep the title, or change the title to \"7 Museums That Share Their Art Online\". Another option is to add to the dek: \"(one comes with fine print)\"."
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [
+    {
+      "url": "https://historyuncle.substack.com",
+      "ok": false,
+      "status": 403
+    },
+    {
+      "url": "https://www.metmuseum.org",
+      "ok": false,
+      "status": "HEAD https://www.metmuseum.org -> 429 "
+    },
+    {
+      "url": "https://www.rijksmuseum.nl",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.si.edu/openaccess",
+      "ok": false,
+      "status": 403
+    },
+    {
+      "url": "https://www.artic.edu",
+      "ok": false,
+      "status": 403
+    },
+    {
+      "url": "https://www.getty.edu",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.clevelandart.org",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.britishmuseum.org",
+      "ok": false,
+      "status": 403
+    }
+  ],
+  "rev": 1
+}
