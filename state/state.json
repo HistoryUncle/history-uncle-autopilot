@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053218,
+  "telegramOffset": 187053219,
   "history": [
     {
       "id": "20261120-075030",
@@ -146,6 +146,13 @@
       "title": "What Sea Traders Knew About Risk",
       "engine": "lessons",
       "publishedAt": "2026-12-23T08:22:41.208Z",
+      "manual": true
+    },
+    {
+      "id": "20261225-063738",
+      "title": "7 Rules of a Benedictine Abbey",
+      "engine": "rules",
+      "publishedAt": "2026-12-25T11:12:04.918Z",
       "manual": true
     }
   ],
@@ -685,11 +692,12 @@
       "approvedAt": "2026-12-23T08:22:41.208Z"
     },
     "20261225-063738": {
-      "status": "pending",
+      "status": "ready",
       "engine": "rules",
       "title": "7 Rules of a Benedictine Abbey",
       "createdAt": "2026-12-25T06:40:53.700Z",
-      "telegramMessageId": 647
+      "telegramMessageId": 647,
+      "approvedAt": "2026-12-25T11:12:04.918Z"
     }
   },
   "lastScheduledDraft": "2026-12-25"
