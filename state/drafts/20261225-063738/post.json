@@ -1,0 +1,273 @@
+{
+  "title": "7 Rules of a Benedictine Abbey",
+  "title_lead": "Work, pray, budget:",
+  "dek": "The sixth-century rulebook that ran Europe's monasteries for centuries",
+  "visual_style": "painting",
+  "cover_art_query": "Fra Angelico Saint Benedict",
+  "art_fallbacks": [
+    "Saint Benedict painting",
+    "medieval monastery painting",
+    "monks in cloister painting"
+  ],
+  "slides": [
+    {
+      "heading": "A Little Rule for Beginners",
+      "body": "Sometime in the 530s or 540s, Benedict of Nursia wrote a rulebook for his monks. Seventy-three short chapters. He modestly called it a little rule for beginners. It went on to shape Western monastic life for centuries.",
+      "source": "Rule of St Benedict, ch. 73",
+      "art_query": "Sodoma Life of Saint Benedict",
+      "art_alternatives": [
+        "Monte Oliveto Maggiore Benedict fresco",
+        "Saint Benedict portrait painting"
+      ],
+      "art": {
+        "file": "art/commons-15885707.jpg",
+        "key": "commons:15885707",
+        "kind": "photo",
+        "title": "Life of St Benedict, Scene 1: Benedict Leaves His Parent's House",
+        "artist": "Il Sodoma",
+        "date": "1505",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.6,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Idleness Is the Enemy",
+      "body": "Chapter 48 opens bluntly: idleness is the enemy of the soul. So the day was carved into fixed hours of prayer, manual work and reading. In Lent, each monk received a library book and had to read it through.",
+      "source": "Rule of St Benedict, ch. 48",
+      "art_query": "monk reading book painting",
+      "art_alternatives": [
+        "Zurbaran monk reading",
+        "medieval monk scriptorium painting"
+      ],
+      "art": {
+        "file": "art/unsplash-GTghGzaGTJc.jpg",
+        "key": "unsplash:GTghGzaGTJc",
+        "kind": "photo",
+        "title": "man in brown robe painting",
+        "artist": "Photo by Europeana",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Ask the Youngest Monk",
+      "body": "Before big decisions, the abbot had to gather the whole community and hear everyone out. Why include the newcomers? Because, Benedict wrote, the Lord often reveals what is better to the younger. The abbot still decided.",
+      "source": "Rule of St Benedict, ch. 3",
+      "art_query": "abbot with monks painting",
+      "art_alternatives": [
+        "Signorelli Saint Benedict monks",
+        "monastic chapter meeting painting"
+      ],
+      "art": {
+        "file": "art/aic-64979.jpg",
+        "key": "aic:64979",
+        "kind": "painting",
+        "title": "The Cloisters, San Lorenzo fuori le mura",
+        "artist": "Christoffer Wilhelm Eckersberg",
+        "date": "1824",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.4,
+          0.6
+        ]
+      }
+    },
+    {
+      "heading": "Treat Pots Like Altar Vessels",
+      "body": "The cellarer ran the abbey's stores. His instruction: regard every tool and every cooking pot as if it were a sacred vessel of the altar. Waste was not just a budget problem. It was a moral one.",
+      "source": "Rule of St Benedict, ch. 31",
+      "art_query": "monastery kitchen still life",
+      "art_alternatives": [
+        "Chardin copper pots",
+        "Dutch kitchen still life pots"
+      ],
+      "art": {
+        "file": "art/aic-44065.jpg",
+        "key": "aic:44065",
+        "kind": "painting",
+        "title": "Just Dessert",
+        "artist": "William Michael Harnett",
+        "date": "1891",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.6,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Sell a Little Cheaper",
+      "body": "Monks with a craft could sell what they made, carefully. Benedict told them to price goods a little below what lay traders charged, so greed never crept into the cloister. Possibly the holiest undercutting in history.",
+      "source": "Rule of St Benedict, ch. 57",
+      "art_query": "medieval craftsman workshop painting",
+      "art_alternatives": [
+        "monk craftsman painting",
+        "medieval market painting"
+      ],
+      "art": {
+        "file": "art/unsplash-xgU_IpzdUCQ.jpg",
+        "key": "unsplash:xgU_IpzdUCQ",
+        "kind": "photo",
+        "title": "Two people working in a shop with many goods",
+        "artist": "Photo by Europeana",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "A Pound of Bread a Day",
+      "body": "Main meal: two cooked dishes, a pound of bread daily, fruit or greens when available. Wine, Benedict conceded, is not really for monks. But modern monks cannot be persuaded, so a hemina each. Its exact size is still debated.",
+      "source": "Rule of St Benedict, ch. 39 and 40",
+      "art_query": "monks refectory meal painting",
+      "art_alternatives": [
+        "Zurbaran Saint Hugh refectory",
+        "bread and wine still life"
+      ],
+      "art": {
+        "file": "art/commons-160359.jpg",
+        "key": "commons:160359",
+        "kind": "painting",
+        "title": "Gemäldezyklus für das Kartäuserkloster Nuestra Señora de las Cuevas a Triana, Szene: Der H",
+        "artist": "Francisco de Zurbarán",
+        "date": "1630-1635",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Own Nothing, Not Even a Pen",
+      "body": "No monk could own anything: no book, no writing tablet, no pen. Everything came from the abbot and belonged to all. Benedict called private ownership a vice to be pulled out by the roots.",
+      "source": "Rule of St Benedict, ch. 33",
+      "art_query": "quill pen inkwell still life",
+      "art_alternatives": [
+        "monk writing desk painting",
+        "vanitas still life book"
+      ],
+      "art": {
+        "file": "art/unsplash-2GAtss-9Kgg.jpg",
+        "key": "unsplash:2GAtss-9Kgg",
+        "kind": "photo",
+        "title": "Feather quill pen with ink bottles on old ledger",
+        "artist": "Photo by Joao Vitor Marcilio",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Keep the Mill Inside",
+      "body": "Chapter 66 asks for water, a mill, a garden and workshops inside the walls, so monks need not wander outside. Self-sufficiency was spiritual protection. It also helped turn abbeys into some of medieval Europe's great estates.",
+      "source": "Rule of St Benedict, ch. 66",
+      "art_query": "Plan of Saint Gall",
+      "art_alternatives": [
+        "Monte Cassino abbey painting",
+        "medieval abbey watermill painting"
+      ],
+      "art": {
+        "file": "art/aic-45267.jpg",
+        "key": "aic:45267",
+        "kind": "painting",
+        "title": "Monte Pincio, Rome",
+        "artist": "Jean Baptiste Camille Corot",
+        "date": "1840–50",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "A sixth-century monk told his brothers to sell their goods for less than everyone else.\nBenedict's Rule spread less through charisma than through politics. In 816 and 817, councils at Aachen under Louis the Pious, steered by Benedict of Aniane, pushed it as the standard across the Carolingian empire. Even the original was not wholly original: most scholars think Benedict drew heavily on an older, anonymous text, the Rule of the Master.\nFurther reading: Timothy Fry (ed.), *RB 1980: The Rule of St. Benedict*; C. H. Lawrence, *Medieval Monasticism*\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Date of the Rule: it is not precisely dated. Keep 'sometime in the 530s or 540s' and avoid a single year.",
+    "Originality: commenters may cite the Rule of the Master. The caption already says Benedict probably drew heavily on it. Keep 'most scholars think'.",
+    "Hemina: estimates of its size vary a lot (roughly a quarter litre to half a litre). The slide only says the size is still debated, so stay with that.",
+    "Chapter 57 pricing: the Rule says goods should be sold a little cheaper than seculars sell them, to avoid avarice. If challenged, quote that paraphrase. 'Holiest undercutting' is a joke, not a claim about history.",
+    "Influence: 'shaped Western monastic life for centuries' is safe. Avoid saying 'every monastery'. Irish and Columbanian rules existed alongside it, and the Benedictine Rule became dominant only gradually, through Carolingian policy.",
+    "Chapter 3: the abbot consults everyone but decides alone. The slide says so, so nobody should read it as democracy."
+  ],
+  "engine": "rules",
+  "kicker": "Principles",
+  "coverArt": {
+    "file": "art/commons-57394182.jpg",
+    "key": "commons:57394182",
+    "kind": "painting",
+    "title": "Saint Benedict",
+    "artist": "Segna di Bonaventura",
+    "date": "1320",
+    "museum": "Wikimedia Commons",
+    "license": "CC0",
+    "fit": "fill",
+    "focus": [
+      0.42,
+      0.45
+    ]
+  },
+  "credits": "Images: Segna di Bonaventura, Saint Benedict (1320); Il Sodoma, Life of St Benedict, Scene 1: Benedict Leaves His Parent's House (1505); Christoffer Wilhelm Eckersberg, The Cloisters, San Lorenzo fuori le mura (1824); William Michael Harnett, Just Dessert (1891); Francisco de Zurbarán, Gemäldezyklus für das Kartäuserkloster Nuestra Señora de las Cuevas a Triana, Szene: Der H (1630-1635); Jean Baptiste Camille Corot, Monte Pincio, Rome (1840–50). Via Wikimedia Commons, Art Institute of Chicago. Photos: Europeana, Joao Vitor Marcilio on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "dek",
+        "problem": "\"ran Europe's monasteries for centuries\" overclaims. Eastern monasteries never followed it. In the West it shared ground with Irish, Columbanian and mixed rules until Carolingian policy made it dominant. Your own risk notes say not to imply every monastery.",
+        "severity": "medium",
+        "fix": "\"The sixth-century rulebook that came to shape Western Europe's monasteries for centuries\""
+      },
+      {
+        "where": "caption",
+        "problem": "\"Benedict's Rule spread less through charisma than through politics\" is too absolute. Before Aachen, the Rule had already spread through Gregory the Great's Dialogues, Anglo-Saxon houses and missionaries like Boniface, and through mixed-rule monasteries in Gaul. Aachen made it standard, but it was not the only way it travelled.",
+        "severity": "medium",
+        "fix": "\"Benedict's Rule owed much of its triumph to politics.\" Then keep the Aachen sentence as written."
+      },
+      {
+        "where": "caption",
+        "problem": "The hook \"sell their goods for less than everyone else\" makes ch. 57 sound stronger than it is. The Rule says \"a little cheaper\" than lay sellers.",
+        "severity": "low",
+        "fix": "\"A sixth-century monk told his brothers to sell their goods a little cheaper than everyone else.\""
+      },
+      {
+        "where": "slide 6",
+        "problem": "\"But modern monks cannot be persuaded\" could be read as monks today. The Latin is \"nostris temporibus\", meaning the monks of Benedict's own day. Also, \"Benedict conceded\" leaves out that he is quoting an earlier source (\"we read that\").",
+        "severity": "low",
+        "fix": "\"We read, Benedict noted, that wine is not for monks. But monks of his day could not be persuaded, so a hemina each.\" (Check the word count stays between 22 and 40.)"
+      },
+      {
+        "where": "slide 7",
+        "problem": "\"no pen\": the Latin word is graphium, which means a stylus for wax tablets, not a pen. A pedant might point this out.",
+        "severity": "low",
+        "fix": "Change the body to \"no book, no writing tablet, no stylus\". You can keep \"pen\" in the heading as a loose modern equivalent, or change the heading to \"Own Nothing, Not Even a Stylus\"."
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}
