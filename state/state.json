@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053219,
+  "telegramOffset": 187053220,
   "history": [
     {
       "id": "20261120-075030",
@@ -153,6 +153,13 @@
       "title": "7 Rules of a Benedictine Abbey",
       "engine": "rules",
       "publishedAt": "2026-12-25T11:12:04.918Z",
+      "manual": true
+    },
+    {
+      "id": "20261227-063729",
+      "title": "Where to Start with Ancient Greece",
+      "engine": "reading-path",
+      "publishedAt": "2026-12-27T08:21:02.331Z",
       "manual": true
     }
   ],
@@ -709,11 +716,12 @@
       "approvedAt": "2026-12-25T11:12:04.918Z"
     },
     "20261227-063729": {
-      "status": "pending",
+      "status": "ready",
       "engine": "reading-path",
       "title": "Where to Start with Ancient Greece",
       "createdAt": "2026-12-27T06:40:29.587Z",
-      "telegramMessageId": 670
+      "telegramMessageId": 670,
+      "approvedAt": "2026-12-27T08:21:02.331Z"
     }
   },
   "lastScheduledDraft": "2026-12-27"
