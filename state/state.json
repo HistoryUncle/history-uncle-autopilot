@@ -439,7 +439,16 @@
     "unsplash:xgU_IpzdUCQ",
     "commons:160359",
     "unsplash:2GAtss-9Kgg",
-    "aic:45267"
+    "aic:45267",
+    "unsplash:eDF075Ot1po",
+    "unsplash:iPxBE4iV2aI",
+    "commons:1236621",
+    "unsplash:tHAyLS6AQUI",
+    "unsplash:W6ItsVLnG3Q",
+    "aic:100060",
+    "unsplash:N-qcvpRlNU8",
+    "unsplash:VOidydLVduA",
+    "commons:77297005"
   ],
   "repliedComments": [],
   "drafts": {
@@ -698,7 +707,14 @@
       "createdAt": "2026-12-25T06:40:53.700Z",
       "telegramMessageId": 647,
       "approvedAt": "2026-12-25T11:12:04.918Z"
+    },
+    "20261227-063729": {
+      "status": "pending",
+      "engine": "reading-path",
+      "title": "Where to Start with Ancient Greece",
+      "createdAt": "2026-12-27T06:40:29.587Z",
+      "telegramMessageId": 670
     }
   },
-  "lastScheduledDraft": "2026-12-25"
+  "lastScheduledDraft": "2026-12-27"
 }

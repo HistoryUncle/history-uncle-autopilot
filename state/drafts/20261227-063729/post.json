@@ -1,0 +1,259 @@
+{
+  "title": "Where to Start with Ancient Greece",
+  "dek": "Eight books, from page-turner to seminar room",
+  "visual_style": "photo",
+  "cover_art_query": "Parthenon Acropolis Athens dawn",
+  "art_fallbacks": [
+    "ancient Greek ruins",
+    "Greek marble statue",
+    "Acropolis Athens"
+  ],
+  "slides": [
+    {
+      "heading": "Start with the Persian Wars",
+      "body": "Tom Holland's *Persian Fire* (2005) tells Marathon, Thermopylae and Salamis like a thriller. The twist: Persia is taken seriously, as a sophisticated superpower rather than a cartoon villain. Greece makes more sense seen from Persepolis.",
+      "source": "Holland 2005",
+      "art_query": "Persepolis ruins",
+      "art_alternatives": [
+        "Achaemenid Persian relief",
+        "Thermopylae landscape Greece"
+      ],
+      "art": {
+        "file": "art/unsplash-iPxBE4iV2aI.jpg",
+        "key": "unsplash:iPxBE4iV2aI",
+        "kind": "photo",
+        "title": "a close up of a stone sculpture of a man's head",
+        "artist": "Photo by sina rezakhani",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.55,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Then Read Herodotus Himself",
+      "body": "*The Landmark Herodotus* (2007), edited by Robert Strassler and translated by Andrea Purvis, puts a map on almost every page. Herodotus wanders off to describe Egyptian crocodiles. That is the fun. Cicero called him the father of history.",
+      "source": "Strassler 2007",
+      "art_query": "Herodotus marble bust",
+      "art_alternatives": [
+        "Herodotus statue",
+        "ancient Greek marble bust"
+      ],
+      "art": {
+        "file": "art/commons-1236621.jpg",
+        "key": "commons:1236621",
+        "kind": "photo",
+        "title": "Herodotus Massimo Inv124478",
+        "artist": "Unknown artist",
+        "date": "",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Thucydides, the Exiled General",
+      "body": "Thucydides commanded Athenian ships, failed to save Amphipolis in 424 BC and was exiled for twenty years. So he wrote the war instead. *The Landmark Thucydides* (1996) pairs his grim, brilliant account with clear maps.",
+      "source": "Strassler 1996",
+      "art_query": "Thucydides marble bust",
+      "art_alternatives": [
+        "Amphipolis ancient site",
+        "ancient Greek philosopher bust"
+      ],
+      "art": {
+        "file": "art/unsplash-tHAyLS6AQUI.jpg",
+        "key": "unsplash:tHAyLS6AQUI",
+        "kind": "photo",
+        "title": "Two marble statues of men sitting on steps",
+        "artist": "Photo by David Fucsku",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Kagan Untangles the War",
+      "body": "Donald Kagan spent decades on a four-volume history of the Peloponnesian War, then distilled it into *The Peloponnesian War* (2003). Read it beside Thucydides. Kagan often argues with his source, and sometimes wins.",
+      "source": "Kagan 2003",
+      "art_query": "trireme Olympias reconstruction",
+      "art_alternatives": [
+        "Greek trireme model",
+        "Piraeus harbour Athens"
+      ],
+      "art": {
+        "file": "art/unsplash-W6ItsVLnG3Q.jpg",
+        "key": "unsplash:W6ItsVLnG3Q",
+        "kind": "photo",
+        "title": "a person standing on a boat",
+        "artist": "Photo by Luca Dugaro",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "Keep Going After Alexander",
+      "body": "Most surveys stop when Alexander dies in 323 BC. Peter Green's *Alexander to Actium* (1990) starts there, following Greek kings from Egypt to Afghanistan. It is enormous, opinionated and very funny.",
+      "source": "Green 1990",
+      "art_query": "Alexander the Great marble head",
+      "art_alternatives": [
+        "Pergamon Altar",
+        "Hellenistic marble sculpture"
+      ],
+      "art": {
+        "file": "art/aic-100060.jpg",
+        "key": "aic:100060",
+        "kind": "painting",
+        "title": "Alexander at the Tomb of Cyrus the Great",
+        "artist": "Pierre Henri de Valenciennes",
+        "date": "1796",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.6
+        ]
+      }
+    },
+    {
+      "heading": "Homer Without the Heroes",
+      "body": "Moses Finley's *The World of Odysseus* (1954) reads Homer as evidence for a real society: chiefs, households, and gifts that always came with strings attached. Short and sharp, it taught readers to see epic through an economist's eyes.",
+      "source": "Finley 1954",
+      "art_query": "Homer marble bust",
+      "art_alternatives": [
+        "Odyssey Greek vase painting",
+        "ancient Greek poet bust"
+      ],
+      "art": {
+        "file": "art/unsplash-N-qcvpRlNU8.jpg",
+        "key": "unsplash:N-qcvpRlNU8",
+        "kind": "photo",
+        "title": "Three figures in ancient greek attire on pottery",
+        "artist": "Photo by The New York Public Library",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Let the Pots Talk",
+      "body": "Texts are scarce before Marathon, so Robin Osborne's *Greece in the Making* (1996) rebuilds early Greece from graves, vases and sanctuaries. It shows how much of Greece was made before anyone wrote its history.",
+      "source": "Osborne 1996",
+      "art_query": "Greek geometric amphora",
+      "art_alternatives": [
+        "Dipylon amphora",
+        "Kerameikos cemetery Athens"
+      ],
+      "art": {
+        "file": "art/unsplash-VOidydLVduA.jpg",
+        "key": "unsplash:VOidydLVduA",
+        "kind": "photo",
+        "title": "a black and red vase with a bird on it",
+        "artist": "Photo by Birmingham Museums Trust",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.45,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Why Greece Got Rich",
+      "body": "Josiah Ober's *The Rise and Fall of Classical Greece* (2015) asks an economist's question: how did a rocky, fragmented land grow so prosperous? His answer centres on fair rules, wide citizen participation and competition among hundreds of city states.",
+      "source": "Ober 2015",
+      "art_query": "Athenian owl tetradrachm coin",
+      "art_alternatives": [
+        "Ancient Agora Athens",
+        "ancient Greek silver coin"
+      ],
+      "art": {
+        "file": "art/commons-77297005.jpg",
+        "key": "commons:77297005",
+        "kind": "painting",
+        "title": "Athenian Tetradrachm: Owl (reverse)",
+        "artist": "Unknown artist",
+        "date": "400",
+        "museum": "Wikimedia Commons",
+        "license": "CC0",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "Thucydides lost a battle, got exiled for 20 years, and used the time to write a great war book.\n\nAncient Greece is one of the best documented corners of the ancient world, and that makes it intimidating. The trick is to start with a story, then read the Greeks themselves, then let modern historians argue with them. Save this for when you want a reading list.\n\nFurther reading: Tom Holland, *Persian Fire*; Peter Green, *Alexander to Actium*; Josiah Ober, *The Rise and Fall of Classical Greece*\n\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Holland's sympathetic Persia: some reviewers think he overcorrects. Defend as 'takes Persia seriously', which is how the slide is worded, not that Persia was benign.",
+    "Thucydides' exile: he says himself (5.26) that he was exiled for twenty years after Amphipolis in 424 BC. Exactly why is inferred from his account, so keep the wording to 'failed to save Amphipolis'.",
+    "'Father of history' is Cicero's phrase (De Legibus 1.5). Critics, ancient and modern, also called Herodotus a liar. Say so in a reply if anyone raises it.",
+    "Kagan's volumes: The Outbreak of the Peloponnesian War (1969), The Archidamian War (1974), The Peace of Nicias and the Sicilian Expedition (1981), The Fall of the Athenian Empire (1987).",
+    "Ober's argument is broader than one line (specialisation, innovation, lower transaction costs). Defend the slide as a summary of his main explanation, not the whole of it.",
+    "Finley's Homeric society: his dating of the world of Odysseus is still debated. The slide only claims he read Homer as evidence for a real society."
+  ],
+  "engine": "reading-path",
+  "kicker": "A Reading Path",
+  "coverArt": {
+    "file": "art/unsplash-eDF075Ot1po.jpg",
+    "key": "unsplash:eDF075Ot1po",
+    "kind": "photo",
+    "title": "a large stone structure",
+    "artist": "Photo by Thomas Chizzali",
+    "date": "",
+    "museum": "Unsplash",
+    "fit": "fill",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  "credits": "Images: Unknown artist, Herodotus Massimo Inv124478; Pierre Henri de Valenciennes, Alexander at the Tomb of Cyrus the Great (1796); Unknown artist, Athenian Tetradrachm: Owl (reverse) (400). Via Wikimedia Commons, Art Institute of Chicago. Photos: Thomas Chizzali, sina rezakhani, David Fucsku, Luca Dugaro, The New York Public Library, Birmingham Museums Trust on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 3",
+        "problem": "\"So he wrote the war instead\" suggests exile is why Thucydides started writing. He says (1.1) that he began writing when the war broke out in 431 BC, years before Amphipolis. What exile gave him (5.26) was time and access to sources on both sides, the Peloponnesian side included.",
+        "severity": "medium",
+        "fix": "Replace with \"Exile gave him time, and access to both sides.\" This keeps the slide inside 22 to 40 words."
+      },
+      {
+        "where": "caption",
+        "problem": "\"used the time to write a great war book\" repeats slide 3's suggestion that the book started in exile. Thucydides was already writing it.",
+        "severity": "medium",
+        "fix": "\"Thucydides lost a battle, got exiled for 20 years, and used the time to keep writing his history of the war, with access to both sides.\""
+      },
+      {
+        "where": "slide 6",
+        "problem": "\"taught readers to see epic through an economist's eyes\" gets Finley's method wrong. The World of Odysseus is famous for its anthropology: it draws on Mauss on gift exchange and Polanyi-style substantivism, and it argues against reading modern economic thinking into Homer. The phrase also repeats \"an economist's question\" on the Ober slide.",
+        "severity": "medium",
+        "fix": "\"Short and sharp, it taught readers to see epic through an anthropologist's eyes.\""
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}
