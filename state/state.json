@@ -455,7 +455,15 @@
     "aic:100060",
     "unsplash:N-qcvpRlNU8",
     "unsplash:VOidydLVduA",
-    "commons:77297005"
+    "commons:77297005",
+    "unsplash:IUn1O500LMI",
+    "aic:120172",
+    "unsplash:Nf3ko-k2TPI",
+    "unsplash:oDPc30KxDIg",
+    "unsplash:rLfe8e3L44k",
+    "aic:103139",
+    "unsplash:vzUJugjLvOE",
+    "unsplash:pg_bgl0qk9o"
   ],
   "repliedComments": [],
   "drafts": {
@@ -722,7 +730,14 @@
       "createdAt": "2026-12-27T06:40:29.587Z",
       "telegramMessageId": 670,
       "approvedAt": "2026-12-27T08:21:02.331Z"
+    },
+    "20261228-063750": {
+      "status": "pending",
+      "engine": "free-resources",
+      "title": "7 Free Archives of Old Voices",
+      "createdAt": "2026-12-28T06:40:29.459Z",
+      "telegramMessageId": 692
     }
   },
-  "lastScheduledDraft": "2026-12-27"
+  "lastScheduledDraft": "2026-12-28"
 }

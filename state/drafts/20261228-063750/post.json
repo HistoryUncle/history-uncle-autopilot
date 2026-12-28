@@ -1,0 +1,278 @@
+{
+  "title": "7 Free Archives of Old Voices",
+  "title_lead": "Hear the past:",
+  "dek": "Wax cylinders, war veterans and the oldest recorded voice",
+  "visual_style": "photo",
+  "cover_art_query": "antique phonograph horn",
+  "art_fallbacks": [
+    "vintage gramophone record",
+    "old radio microphone",
+    "sound archive shelves"
+  ],
+  "slides": [
+    {
+      "heading": "A Voice Nobody Could Hear",
+      "body": "In 1860 Édouard-Léon Scott de Martinville traced a singer's voice onto soot-blackened paper. His machine could record, not play back. In 2008, researchers with the First Sounds project finally turned the squiggles into sound. Free to hear online.",
+      "art_query": "phonautograph Scott de Martinville",
+      "art_alternatives": [
+        "phonautogram soot paper",
+        "19th century acoustic instrument"
+      ],
+      "source": "First Sounds, firstsounds.org",
+      "art": {
+        "file": "art/aic-120172.jpg",
+        "key": "aic:120172",
+        "kind": "painting",
+        "title": "Penitent Saint Peter",
+        "artist": "Jusepe de Ribera",
+        "date": "c. 1630",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.4,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "Ten Thousand Wax Cylinders",
+      "body": "The UC Santa Barbara Library has digitized over ten thousand wax cylinder recordings, mostly from the 1890s to the 1920s. Music hall songs, speeches, comic sketches. Stream or download them free. The hiss is part of the charm.",
+      "art_query": "Edison wax cylinder recording",
+      "art_alternatives": [
+        "Edison phonograph cylinder",
+        "antique phonograph"
+      ],
+      "source": "UCSB Cylinder Audio Archive",
+      "art": {
+        "file": "art/unsplash-Nf3ko-k2TPI.jpg",
+        "key": "unsplash:Nf3ko-k2TPI",
+        "kind": "photo",
+        "title": "a black microphone with a blurry background",
+        "artist": "Photo by Yoel J Gonzalez",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "The Library of Congress Jukebox",
+      "body": "The *National Jukebox* streams thousands of early records made by the Victor company between 1900 and 1925, opened through a deal with Sony Music. Opera stars, ragtime, vaudeville. Your great-grandparents' playlist, legally free.",
+      "art_query": "Victor Victrola gramophone",
+      "art_alternatives": [
+        "78 rpm shellac record",
+        "Library of Congress Jefferson Building"
+      ],
+      "source": "Library of Congress, National Jukebox",
+      "art": {
+        "file": "art/unsplash-oDPc30KxDIg.jpg",
+        "key": "unsplash:oDPc30KxDIg",
+        "kind": "photo",
+        "title": "A black vinyl record with a vintage Disque Gramophone label featuring a dog",
+        "artist": "Photo by Samuel Isaacs",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.72,
+          0.37
+        ]
+      }
+    },
+    {
+      "heading": "Voices from the Days of Slavery",
+      "body": "Between 1932 and 1975, folklorists recorded about two dozen people who had been born into slavery in the United States. The Library of Congress puts these interviews online free. Few archives anywhere are more humbling to hear.",
+      "art_query": "Library of Congress reading room",
+      "art_alternatives": [
+        "reel to reel tape recorder",
+        "old audio tape archive"
+      ],
+      "source": "Library of Congress, American Folklife Center",
+      "art": {
+        "file": "art/unsplash-rLfe8e3L44k.jpg",
+        "key": "unsplash:rLfe8e3L44k",
+        "kind": "photo",
+        "title": "Grand library interior with ornate architecture and reading desks",
+        "artist": "Photo by Lukas Souza",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "Veterans Talking, Not Generals",
+      "body": "Since the 1970s the Imperial War Museums in London have recorded thousands of hours of interviews with soldiers, nurses and civilians from the World Wars onward. Many are searchable and playable on its collections site.",
+      "art_query": "Imperial War Museum London",
+      "art_alternatives": [
+        "Imperial War Museum building dome",
+        "First World War memorial"
+      ],
+      "source": "Imperial War Museums",
+      "art": {
+        "file": "art/aic-103139.jpg",
+        "key": "aic:103139",
+        "kind": "painting",
+        "title": "Waterloo Bridge, Gray Weather",
+        "artist": "Claude Monet",
+        "date": "1900",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.45
+        ]
+      }
+    },
+    {
+      "heading": "A Congress-Created Memory Bank",
+      "body": "The Veterans History Project was created by the US Congress in 2000 to collect first-person accounts of American veterans. Letters, photos, filmed interviews. A growing share of its huge collection can be viewed free online.",
+      "art_query": "Library of Congress building",
+      "art_alternatives": [
+        "veteran letters and photographs",
+        "old military letters archive"
+      ],
+      "source": "Library of Congress, Veterans History Project",
+      "art": {
+        "file": "art/unsplash-vzUJugjLvOE.jpg",
+        "key": "unsplash:vzUJugjLvOE",
+        "kind": "photo",
+        "title": "black Nikon camera near song book",
+        "artist": "Photo by Benigno Hoyuela",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "Studs Terkel's Microphone",
+      "body": "Studs Terkel spent decades interviewing people on Chicago's WFMT radio, from famous writers to factory workers. The man behind *Hard Times* and *The Good War* now has a free online radio archive. Pure conversation, decades deep.",
+      "art_query": "vintage radio studio microphone",
+      "art_alternatives": [
+        "Chicago 1960s skyline",
+        "old radio broadcasting microphone"
+      ],
+      "source": "Studs Terkel Radio Archive, WFMT",
+      "art": {
+        "file": "art/unsplash-pg_bgl0qk9o.jpg",
+        "key": "unsplash:pg_bgl0qk9o",
+        "kind": "photo",
+        "title": "a microphone with a red curtain behind it",
+        "artist": "Photo by Tom M",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "The oldest recorded human voice was captured in 1860 and only heard 148 years later.\nOld voices teach you things a transcript can't: accents that are gone, pauses, laughter, the way people talked about money and war. Try listening to one cylinder and one veteran's interview back to back. It does strange things to your sense of time.\nFurther reading: Studs Terkel, *Hard Times*; Studs Terkel, *\"The Good War\"*; Jonathan Sterne, *The Audible Past*\nfirstsounds.org\nlibrary.ucsb.edu\nloc.gov\niwm.org.uk\nstudsterkel.wfmt.com\nComment READ and I will send you the Substack link.",
+  "urls": [
+    "https://www.firstsounds.org",
+    "https://www.library.ucsb.edu",
+    "https://www.loc.gov",
+    "https://www.iwm.org.uk",
+    "https://studsterkel.wfmt.com"
+  ],
+  "risk_notes": [
+    "'Oldest recorded voice': earlier phonautograms exist, and people still argue about what counts. Safer wording: 'one of the oldest recordings of a human voice that can be played back.'",
+    "Collection sizes change all the time. Keep counts loose ('over ten thousand', 'thousands') and don't promise totals.",
+    "Some Imperial War Museums and Veterans History Project items aren't online. The slides say 'many' and 'a growing share' on purpose.",
+    "Voices from the Days of Slavery: the number of speakers is approximate ('about two dozen'). Don't put an exact figure in comments.",
+    "UCSB's cylinder archive web address has moved before. If a link breaks, point people to the library root and the search term 'Cylinder Audio Archive'."
+  ],
+  "engine": "free-resources",
+  "kicker": "Free to Read",
+  "coverArt": {
+    "file": "art/unsplash-IUn1O500LMI.jpg",
+    "key": "unsplash:IUn1O500LMI",
+    "kind": "photo",
+    "title": "closeup photo of gramophone",
+    "artist": "Photo by Sudhith Xavier",
+    "date": "",
+    "museum": "Unsplash",
+    "fit": "fill",
+    "focus": [
+      0.4,
+      0.35
+    ]
+  },
+  "credits": "Images: Jusepe de Ribera, Penitent Saint Peter (c. 1630); Claude Monet, Waterloo Bridge, Gray Weather (1900). Via Art Institute of Chicago. Photos: Sudhith Xavier, Yoel J Gonzalez, Samuel Isaacs, Lukas Souza, Benigno Hoyuela, Tom M on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "caption",
+        "problem": "\"The oldest recorded human voice was captured in 1860\" states a contested claim as settled. Scott made phonautograms of voices before 1860, including ones from 1857 that First Sounds has also played back. The post's own risk notes flag this, but the caption ignores them.",
+        "severity": "medium",
+        "fix": "Change to: \"One of the oldest recordings of a human voice that can be played back was made in 1860, and nobody heard it for 148 years.\""
+      },
+      {
+        "where": "dek",
+        "problem": "\"the oldest recorded voice\" makes the same unhedged superlative claim on the cover.",
+        "severity": "medium",
+        "fix": "Change to: \"Wax cylinders, war veterans and one of the oldest recorded voices\""
+      },
+      {
+        "where": "slide 5",
+        "problem": "\"the Imperial War Museums in London\" is not quite right. IWM has sites outside London (Duxford, IWM North in Manchester), and the sound archive belongs to the whole institution. There is also a grammar clash: plural \"Museums\" is followed by \"its collections site\".",
+        "severity": "low",
+        "fix": "Change to: \"Since the 1970s, London's Imperial War Museum has recorded thousands of hours...\" or keep \"Imperial War Museums\" and change the ending to \"on the IWM collections site.\""
+      },
+      {
+        "where": "slide 5 heading",
+        "problem": "\"Veterans Talking, Not Generals\" hints that senior commanders are left out. The IWM sound archive does include interviews with senior officers. Its strength is ordinary voices, but it doesn't exclude anyone.",
+        "severity": "low",
+        "fix": "Change to: \"Ordinary Voices from the World Wars\" or \"Soldiers, Nurses, Civilians\"."
+      },
+      {
+        "where": "slide 7",
+        "problem": "Terkel's book title has quotation marks as part of it: \"The Good War\". The caption gets this right, but the slide leaves them out.",
+        "severity": "low",
+        "fix": "Change to: \"The man behind *Hard Times* and *\"The Good War\"*...\""
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [
+    {
+      "url": "https://www.firstsounds.org",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.library.ucsb.edu",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.loc.gov",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.iwm.org.uk",
+      "ok": false,
+      "status": 403
+    },
+    {
+      "url": "https://studsterkel.wfmt.com",
+      "ok": false,
+      "status": 403
+    }
+  ],
+  "rev": 1
+}
