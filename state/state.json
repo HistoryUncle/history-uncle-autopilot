@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053220,
+  "telegramOffset": 187053221,
   "history": [
     {
       "id": "20261120-075030",
@@ -160,6 +160,13 @@
       "title": "Where to Start with Ancient Greece",
       "engine": "reading-path",
       "publishedAt": "2026-12-27T08:21:02.331Z",
+      "manual": true
+    },
+    {
+      "id": "20261228-063750",
+      "title": "7 Free Archives of Old Voices",
+      "engine": "free-resources",
+      "publishedAt": "2026-12-28T08:26:06.885Z",
       "manual": true
     }
   ],
@@ -732,11 +739,12 @@
       "approvedAt": "2026-12-27T08:21:02.331Z"
     },
     "20261228-063750": {
-      "status": "pending",
+      "status": "ready",
       "engine": "free-resources",
       "title": "7 Free Archives of Old Voices",
       "createdAt": "2026-12-28T06:40:29.459Z",
-      "telegramMessageId": 692
+      "telegramMessageId": 692,
+      "approvedAt": "2026-12-28T08:26:06.885Z"
     }
   },
   "lastScheduledDraft": "2026-12-28"
