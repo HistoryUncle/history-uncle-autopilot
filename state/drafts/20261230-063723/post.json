@@ -1,0 +1,254 @@
+{
+  "title": "Strategy and Tactics",
+  "title_lead": "The difference between",
+  "dek": "Why winning battles and winning wars are different skills",
+  "visual_style": "painting",
+  "cover_art_query": "Carl von Clausewitz portrait",
+  "art_fallbacks": [
+    "Hannibal Second Punic War painting",
+    "Roman generals painting",
+    "classical military history painting"
+  ],
+  "slides": [
+    {
+      "heading": "Two Words, Two Questions",
+      "body": "Tactics asks how to win the fight in front of you. Strategy asks whether this fight is worth having. Clausewitz put it neatly in *On War*: tactics uses troops in battle, strategy uses battles to win the war.",
+      "art_query": "Carl von Clausewitz portrait",
+      "art_alternatives": [
+        "Clausewitz Karl Wilhelm Wach",
+        "Prussian officer portrait"
+      ],
+      "source": "Clausewitz 1832",
+      "art": {
+        "file": "art/aic-4896.jpg",
+        "key": "aic:4896",
+        "kind": "painting",
+        "title": "Prince Otto von Bismarck",
+        "artist": "Franz Seraph von Lenbach",
+        "date": "1896",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Tactics: The Art of Arrangement",
+      "body": "The word comes from the Greek taktikē, the art of putting men in order. Ancient manuals like Arrian's *Tactical Handbook*, written around AD 136, are mostly about formations, spacing and drill. Tactics is geometry with consequences.",
+      "art_query": "Arrian bust",
+      "art_alternatives": [
+        "Greek hoplite phalanx painting",
+        "ancient Greek soldiers painting"
+      ],
+      "source": "Arrian c. AD 136",
+      "art": {
+        "file": "art/aic-13487.jpg",
+        "key": "aic:13487",
+        "kind": "painting",
+        "title": "Young Spartan Girls Challenging Boys",
+        "artist": "Hilaire Germain Edgar Degas",
+        "date": "c. 1860",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Strategy: A Surprisingly Young Word",
+      "body": "A strategos was a Greek general, yet 'strategy' in our sense took off only in the 1770s. The French officer Joly de Maizeroy helped popularise it, inspired by a Byzantine emperor's military manual.",
+      "art_query": "Emperor Leo VI mosaic",
+      "art_alternatives": [
+        "Leo VI Hagia Sophia mosaic",
+        "Byzantine emperor manuscript"
+      ],
+      "source": "Freedman, Strategy: A History",
+      "art": {
+        "file": "art/commons-24028190.jpg",
+        "key": "commons:24028190",
+        "kind": "photo",
+        "title": "Hagia Sophia Imperial Gate mosaic 2",
+        "artist": "Hagia_Sophia_Imperial_Gate_mosaic.jpg : Photograph: Myrabell",
+        "date": "2013-01",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.45
+        ]
+      }
+    },
+    {
+      "heading": "Cannae: Tactics at Its Peak",
+      "body": "In 216 BC Hannibal let the Roman centre push forward, then closed both wings around it. A much larger army was destroyed in an afternoon. Staff colleges still teach it. Yet Carthage lost the war.",
+      "art_query": "Hannibal bust",
+      "art_alternatives": [
+        "Hannibal crossing Alps Turner",
+        "Hannibal painting"
+      ],
+      "source": "Polybius, Histories",
+      "art": {
+        "file": "art/commons-143554037.jpg",
+        "key": "commons:143554037",
+        "kind": "photo",
+        "title": "Hannibal Barca bust from Capua photo",
+        "artist": "Fratelli Alinari",
+        "date": "1900",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.42,
+          0.25
+        ]
+      }
+    },
+    {
+      "heading": "Fabius: Strategy by Refusal",
+      "body": "Fabius Maximus simply would not give Hannibal a big battle. He shadowed him, starved him and waited. Romans mocked him as Cunctator, the Delayer. After Cannae, they quietly went back to his method.",
+      "art_query": "Quintus Fabius Maximus statue",
+      "art_alternatives": [
+        "Fabius Maximus Schonbrunn statue",
+        "Roman senator statue"
+      ],
+      "source": "Livy, Book 22",
+      "art": {
+        "file": "art/aic-57051.jpg",
+        "key": "aic:57051",
+        "kind": "painting",
+        "title": "The Fountains",
+        "artist": "Hubert Robert",
+        "date": "1787–88",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Pyrrhus: Winning Yourself to Defeat",
+      "body": "Pyrrhus of Epirus beat Rome at Heraclea and Asculum, but lost officers and men he could not replace. Plutarch says he remarked that one more such victory would ruin him. Brilliant tactics, terrible arithmetic.",
+      "art_query": "Pyrrhus of Epirus bust",
+      "art_alternatives": [
+        "Pyrrhus bust Naples",
+        "Hellenistic king marble bust"
+      ],
+      "source": "Plutarch, Life of Pyrrhus",
+      "art": {
+        "file": "art/aic-111618.jpg",
+        "key": "aic:111618",
+        "kind": "painting",
+        "title": "The Battle of Zama",
+        "artist": "After Cornelis Cort",
+        "date": "After 1567",
+        "museum": "Art Institute of Chicago",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "The Missing Middle Floor",
+      "body": "Soviet theorists of the 1920s, notably Alexander Svechin, argued something sits between battle and war: the campaign. They called it operational art. Most modern armies now think in three levels, not two.",
+      "art_query": "Alexander Svechin portrait",
+      "art_alternatives": [
+        "Russian general portrait",
+        "military map study painting"
+      ],
+      "source": "Svechin, Strategy 1927",
+      "art": {
+        "file": "art/aic-89043.jpg",
+        "key": "aic:89043",
+        "kind": "painting",
+        "title": "Portrait of General José Manuel Romero",
+        "artist": "Francisco José de Goya y Lucientes",
+        "date": "c. 1810",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.45,
+          0.25
+        ]
+      }
+    },
+    {
+      "heading": "Why the Distinction Matters",
+      "body": "Harry Summers recalled telling a North Vietnamese colonel that America never lost a battle. The reply, roughly: true, but irrelevant. Tactics wins the day. Strategy decides whether the day mattered.",
+      "art_query": "chess players painting",
+      "art_alternatives": [
+        "The Chess Game Sofonisba Anguissola",
+        "chess game old master"
+      ],
+      "source": "Summers, On Strategy 1982",
+      "art": {
+        "file": "art/aic-867.jpg",
+        "key": "aic:867",
+        "kind": "painting",
+        "title": "The Guardhouse",
+        "artist": "David Teniers the Younger",
+        "date": "c. 1645",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "Hannibal won the most copied battle in history and still lost his war. That gap has a name.\nGenerals have blurred strategy and tactics for centuries, and so do businesses and governments. The tactically brilliant side often runs out of men, money or allies first. Patience, supply and politics rarely make the history paintings, but they decide the endings.\nFurther reading: Lawrence Freedman, *Strategy: A History*; Carl von Clausewitz, *On War*; Adrian Goldsworthy, *Cannae*.\nComment READ and I will send you the Substack link.",
+  "risk_notes": [
+    "Origin of 'strategy': Joly de Maizeroy is usually credited with popularising 'stratégie' in the 1770s, drawing on Leo VI's Tactica. Defend as 'helped popularise', not 'invented', and note earlier scattered uses exist.",
+    "Clausewitz definition is paraphrased from Book 2 of On War. If challenged on wording, say it is a paraphrase of the standard translation.",
+    "Pyrrhus quote: Plutarch reports it, and wording varies by translation. Keep 'Plutarch says' framing.",
+    "Summers anecdote: it is his own account in On Strategy (1982). Keep 'recalled' and 'roughly' since it is paraphrased.",
+    "Operational art: Svechin is commonly credited with the term, and others like Tukhachevsky and Isserson developed it. 'Notably' covers this.",
+    "Cannae army sizes are debated in the ancient sources. 'Much larger army' avoids disputed figures."
+  ],
+  "engine": "difference",
+  "kicker": "A Distinction",
+  "coverArt": {
+    "file": "art/aic-885.jpg",
+    "key": "aic:885",
+    "kind": "painting",
+    "title": "A Mounted Officer",
+    "artist": "Jean Baptiste Édouard Detaille",
+    "date": "1877",
+    "museum": "Art Institute of Chicago",
+    "fit": "fill",
+    "focus": [
+      0.5,
+      0.3
+    ]
+  },
+  "credits": "Images: Jean Baptiste Édouard Detaille, A Mounted Officer (1877); Franz Seraph von Lenbach, Prince Otto von Bismarck (1896); Hilaire Germain Edgar Degas, Young Spartan Girls Challenging Boys (c. 1860); Hagia_Sophia_Imperial_Gate_mosaic.jpg : Photograph: Myrabell, Hagia Sophia Imperial Gate mosaic 2 (2013-01); Fratelli Alinari, Hannibal Barca bust from Capua photo (1900); Hubert Robert, The Fountains (1787–88); After Cornelis Cort, The Battle of Zama (After 1567); Francisco José de Goya y Lucientes, Portrait of General José Manuel Romero (c. 1810); David Teniers the Younger, The Guardhouse (c. 1645). Via Art Institute of Chicago, Wikimedia Commons.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "caption",
+        "problem": "\"Hannibal won the most copied battle in history\" is a superlative with no source behind it. Cannae is famous and much imitated (Schlieffen's obsession with it is well known), but \"most copied\" can't be shown and invites pushback in the comments.",
+        "severity": "medium",
+        "fix": "Reword to: \"Hannibal won one of the most studied battles in history and still lost his war. That gap has a name.\""
+      },
+      {
+        "where": "slide 8",
+        "problem": "The paraphrase \"America never lost a battle\" goes slightly further than Summers' own words (\"You know you never defeated us on the battlefield\"). The paraphrase also isn't clearly attributed to Summers, so it can read as a settled fact, and historians dispute that claim.",
+        "severity": "low",
+        "fix": "Change to: \"Harry Summers recalled telling a North Vietnamese colonel, 'You never defeated us on the battlefield.' The reply: that may be so, but it is also irrelevant.\" This stays within 40 words and keeps the claim as Summers' own."
+      }
+    ],
+    "verdict": "needs_fixes"
+  },
+  "links": [],
+  "rev": 1
+}

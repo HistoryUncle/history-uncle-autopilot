@@ -470,7 +470,16 @@
     "unsplash:rLfe8e3L44k",
     "aic:103139",
     "unsplash:vzUJugjLvOE",
-    "unsplash:pg_bgl0qk9o"
+    "unsplash:pg_bgl0qk9o",
+    "aic:885",
+    "aic:4896",
+    "aic:13487",
+    "commons:24028190",
+    "commons:143554037",
+    "aic:57051",
+    "aic:111618",
+    "aic:89043",
+    "aic:867"
   ],
   "repliedComments": [],
   "drafts": {
@@ -745,7 +754,14 @@
       "createdAt": "2026-12-28T06:40:29.459Z",
       "telegramMessageId": 692,
       "approvedAt": "2026-12-28T08:26:06.885Z"
+    },
+    "20261230-063723": {
+      "status": "pending",
+      "engine": "difference",
+      "title": "Strategy and Tactics",
+      "createdAt": "2026-12-30T06:40:05.227Z",
+      "telegramMessageId": 714
     }
   },
-  "lastScheduledDraft": "2026-12-28"
+  "lastScheduledDraft": "2026-12-30"
 }
