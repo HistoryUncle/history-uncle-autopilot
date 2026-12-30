@@ -1,5 +1,5 @@
 {
-  "telegramOffset": 187053221,
+  "telegramOffset": 187053222,
   "history": [
     {
       "id": "20261120-075030",
@@ -167,6 +167,13 @@
       "title": "7 Free Archives of Old Voices",
       "engine": "free-resources",
       "publishedAt": "2026-12-28T08:26:06.885Z",
+      "manual": true
+    },
+    {
+      "id": "20261230-063723",
+      "title": "Strategy and Tactics",
+      "engine": "difference",
+      "publishedAt": "2026-12-30T09:10:15.548Z",
       "manual": true
     }
   ],
@@ -756,11 +763,12 @@
       "approvedAt": "2026-12-28T08:26:06.885Z"
     },
     "20261230-063723": {
-      "status": "pending",
+      "status": "ready",
       "engine": "difference",
       "title": "Strategy and Tactics",
       "createdAt": "2026-12-30T06:40:05.227Z",
-      "telegramMessageId": 714
+      "telegramMessageId": 714,
+      "approvedAt": "2026-12-30T09:10:15.548Z"
     }
   },
   "lastScheduledDraft": "2026-12-30"
