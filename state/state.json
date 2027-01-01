@@ -486,7 +486,15 @@
     "aic:57051",
     "aic:111618",
     "aic:89043",
-    "aic:867"
+    "aic:867",
+    "commons:15398929",
+    "commons:614563",
+    "commons:2105293",
+    "aic:78506",
+    "unsplash:RS00X4-sH3I",
+    "aic:88632",
+    "commons:64745646",
+    "unsplash:K0NSz-reHt8"
   ],
   "repliedComments": [],
   "drafts": {
@@ -769,7 +777,14 @@
       "createdAt": "2026-12-30T06:40:05.227Z",
       "telegramMessageId": 714,
       "approvedAt": "2026-12-30T09:10:15.548Z"
+    },
+    "20270101-063702": {
+      "status": "pending",
+      "engine": "free-resources",
+      "title": "7 Free Archives of Famous Letters",
+      "createdAt": "2027-01-01T06:39:34.911Z",
+      "telegramMessageId": 736
     }
   },
-  "lastScheduledDraft": "2026-12-30"
+  "lastScheduledDraft": "2027-01-01"
 }

@@ -1,0 +1,270 @@
+{
+  "title": "7 Free Archives of Famous Letters",
+  "title_lead": "Read other people's mail:",
+  "dek": "Darwin, Van Gogh, Cicero and more, free to read online",
+  "visual_style": "painting",
+  "cover_art_query": "Vermeer woman reading letter",
+  "art_fallbacks": [
+    "woman reading letter painting",
+    "Dutch Golden Age letter writer",
+    "old master writing desk"
+  ],
+  "slides": [
+    {
+      "heading": "Darwin's Enormous Inbox",
+      "body": "Darwin wrote letters the way other people breathe. Cambridge University Library's *Darwin Correspondence Project* puts about 15,000 of them online, free and searchable: pigeon breeders, barnacle experts, worried critics and his own family.",
+      "source": "Darwin Correspondence Project",
+      "art_query": "Charles Darwin portrait Richmond",
+      "art_alternatives": [
+        "Charles Darwin portrait painting",
+        "Victorian naturalist portrait"
+      ],
+      "art": {
+        "file": "art/commons-614563.jpg",
+        "key": "commons:614563",
+        "kind": "photo",
+        "title": "Portrait of Charles Darwin",
+        "artist": "George Richmond",
+        "date": "1840",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    },
+    {
+      "heading": "Vincent Writes to Theo",
+      "body": "The Van Gogh Museum and the Huygens Institute publish all of Vincent's surviving letters, most to his brother Theo, with facsimiles, translations and notes. Many carry small sketches, so you watch paintings being planned in ink first.",
+      "source": "Van Gogh Museum, Huygens",
+      "art_query": "Van Gogh self-portrait",
+      "art_alternatives": [
+        "Van Gogh sketch letter",
+        "Van Gogh painting"
+      ],
+      "art": {
+        "file": "art/commons-2105293.jpg",
+        "key": "commons:2105293",
+        "kind": "painting",
+        "title": "Vincent's Bedroom in Arles",
+        "artist": "Vincent van Gogh",
+        "date": "1888",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "frame",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "heading": "The Founders, Unfiltered",
+      "body": "*Founders Online*, hosted by the US National Archives, holds over 185,000 documents from Washington, Franklin, Adams, Jefferson, Hamilton, Jay and Madison. Drawn from the scholarly editions, it includes Jefferson fussing at length over French wine.",
+      "source": "US National Archives",
+      "art_query": "Jefferson portrait Rembrandt Peale",
+      "art_alternatives": [
+        "Benjamin Franklin portrait Duplessis",
+        "American founders portrait"
+      ],
+      "art": {
+        "file": "art/aic-78506.jpg",
+        "key": "aic:78506",
+        "kind": "painting",
+        "title": "John Nicholson",
+        "artist": "Charles Willson Peale",
+        "date": "1790",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "Europe's Intellectual Postal Network",
+      "body": "Oxford's *Early Modern Letters Online* catalogues letters from roughly 1500 to 1800: who wrote to whom, when and from where. It maps the Republic of Letters, the scholars who ran Europe's intellectual life by post.",
+      "source": "Cultures of Knowledge, Oxford",
+      "art_query": "Gabriel Metsu man writing letter",
+      "art_alternatives": [
+        "Dutch scholar writing letter",
+        "seventeenth century scholar study"
+      ],
+      "art": {
+        "file": "art/unsplash-RS00X4-sH3I.jpg",
+        "key": "unsplash:RS00X4-sH3I",
+        "kind": "photo",
+        "title": "A man in dark clothes holds paper and pen",
+        "artist": "Photo by The Metropolitan Museum of Art",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "An Elizabethan Countess Writes",
+      "body": "The University of Glasgow edited over 230 letters to and from Bess of Hardwick, the formidable countess behind Hardwick Hall. Each comes with images, transcriptions and guides to reading Tudor handwriting, which you will need.",
+      "source": "University of Glasgow",
+      "art_query": "Bess of Hardwick portrait",
+      "art_alternatives": [
+        "Hardwick Hall painting",
+        "Elizabethan noblewoman portrait"
+      ],
+      "art": {
+        "file": "art/aic-88632.jpg",
+        "key": "aic:88632",
+        "kind": "painting",
+        "title": "Madame François Buron",
+        "artist": "Jacques Louis David",
+        "date": "1769",
+        "museum": "Art Institute of Chicago",
+        "fit": "fill",
+        "focus": [
+          0.4,
+          0.25
+        ]
+      }
+    },
+    {
+      "heading": "Cicero Can't Stop Writing",
+      "body": "Tufts University's *Perseus Digital Library* has Cicero's *Letters to Atticus* in Latin with an English translation. Gossip, property deals, dread of Caesar: the dying Republic seen by a man who never stopped writing.",
+      "source": "Perseus Digital Library",
+      "art_query": "marble bust of Cicero",
+      "art_alternatives": [
+        "Cicero Capitoline bust",
+        "Roman senator bust"
+      ],
+      "art": {
+        "file": "art/commons-64745646.jpg",
+        "key": "commons:64745646",
+        "kind": "painting",
+        "title": "Drawing, Bust of a Roman Senator (rendering from a plaster cast), April 1910",
+        "artist": "Pietro Montana",
+        "date": "1910",
+        "museum": "Wikimedia Commons",
+        "license": "Public domain",
+        "fit": "fill",
+        "focus": [
+          0.35,
+          0.3
+        ]
+      }
+    },
+    {
+      "heading": "A Family Through the Roses",
+      "body": "The Pastons, a Norfolk gentry family, kept their letters through the fifteenth century: lawsuits, marriages, a siege of Caister Castle. James Gairdner's classic edition of *The Paston Letters* is free on the Internet Archive.",
+      "source": "Gairdner, Paston Letters",
+      "art_query": "Caister Castle ruins",
+      "art_alternatives": [
+        "medieval scribe writing",
+        "fifteenth century English manuscript"
+      ],
+      "art": {
+        "file": "art/unsplash-K0NSz-reHt8.jpg",
+        "key": "unsplash:K0NSz-reHt8",
+        "kind": "photo",
+        "title": "an old stone castle surrounded by trees and hills",
+        "artist": "Photo by David Ford",
+        "date": "",
+        "museum": "Unsplash",
+        "fit": "fill",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    }
+  ],
+  "caption": "Thomas Jefferson once wrote detailed letters about which French wines to buy. You can read them free tonight.\n\nLetters are the closest history gets to eavesdropping. People wrote them for one reader, not for us, so they complain, flatter and gossip. Start with one writer you already like, then follow who they answered.\n\nFurther reading: Janet Browne, *Charles Darwin: The Power of Place*; Helen Castor, *Blood and Roses*\n\ndarwinproject.ac.uk\nvangoghletters.org\nfounders.archives.gov\nemlo.bodleian.ox.ac.uk\nbessofhardwick.org\nperseus.tufts.edu\narchive.org\n\nComment READ and I will send you the Substack link.",
+  "urls": [
+    "https://www.darwinproject.ac.uk",
+    "https://vangoghletters.org",
+    "https://founders.archives.gov",
+    "http://emlo.bodleian.ox.ac.uk",
+    "https://www.bessofhardwick.org",
+    "http://www.perseus.tufts.edu",
+    "https://archive.org"
+  ],
+  "risk_notes": [
+    "Darwin letter count: the project cites roughly 15,000 letters; keep 'about'.",
+    "Founders Online document count grows over time; 'over 185,000' is a floor, not an exact figure.",
+    "EMLO is mainly a catalogue of letter metadata, with full transcriptions for only some letters; don't suggest every letter can be read in full.",
+    "Bess of Hardwick corpus: 'over 230' letters; if challenged, say 'more than two hundred'.",
+    "Perseus's English translation of the Atticus letters is the older Shuckburgh version, not a modern one."
+  ],
+  "engine": "free-resources",
+  "kicker": "Free to Read",
+  "coverArt": {
+    "file": "art/commons-15398929.jpg",
+    "key": "commons:15398929",
+    "kind": "photo",
+    "title": "Woman in Blue Reading a Letter",
+    "artist": "Johannes Vermeer",
+    "date": "1663",
+    "museum": "Wikimedia Commons",
+    "license": "Public domain",
+    "fit": "fill",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  "credits": "Images: Johannes Vermeer, Woman in Blue Reading a Letter (1663); George Richmond, Portrait of Charles Darwin (1840); Vincent van Gogh, Vincent's Bedroom in Arles (1888); Charles Willson Peale, John Nicholson (1790); Jacques Louis David, Madame François Buron (1769); Pietro Montana, Drawing, Bust of a Roman Senator (rendering from a plaster cast), April 1910 (1910). Via Wikimedia Commons, Art Institute of Chicago. Photos: The Metropolitan Museum of Art, David Ford on Unsplash.",
+  "renderDir": "r1",
+  "review": {
+    "issues": [
+      {
+        "where": "slide 4",
+        "problem": "The dek promises letters 'free to read online', but EMLO is mostly a catalogue of letter details (writer, recipient, date, place). Only some entries have full texts. The phrase 'catalogues letters' is accurate, but some readers will still expect to read every letter in full.",
+        "severity": "low",
+        "fix": "Add a short clarifier, e.g. 'Oxford's *Early Modern Letters Online* catalogues letters from roughly 1500 to 1800, with full texts for some: who wrote to whom, when and from where.'"
+      }
+    ],
+    "verdict": "publishable"
+  },
+  "links": [
+    {
+      "url": "https://www.darwinproject.ac.uk",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://vangoghletters.org",
+      "ok": false,
+      "status": "fetch failed"
+    },
+    {
+      "url": "https://founders.archives.gov",
+      "ok": true,
+      "status": 202
+    },
+    {
+      "url": "http://emlo.bodleian.ox.ac.uk",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://www.bessofhardwick.org",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "http://www.perseus.tufts.edu",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "url": "https://archive.org",
+      "ok": true,
+      "status": 200
+    }
+  ],
+  "rev": 1
+}
